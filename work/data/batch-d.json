@@ -1,0 +1,2733 @@
+{
+ "artists": [
+  {
+   "id": "james-jamerson",
+   "name": "James Jamerson",
+   "ko": "제임스 제머슨",
+   "alias": [
+    "jamerson",
+    "제머슨",
+    "funk brothers",
+    "펑크 브라더스",
+    "motown",
+    "모타운"
+   ],
+   "role": "베이스 · 모타운 펑크 브라더스",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "1960년대 모타운 히트곡 상당수에서 베이스를 연주한 디트로이트의 세션 베이시스트다.",
+   "eras": [
+    {
+     "title": "What's Going On (Marvin Gaye)",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1971,
+     "where": "디트로이트 히츠빌 U.S.A. 스튜디오 A",
+     "note": "모타운 시절 제머슨은 몇몇 예외를 빼면 앰프를 마이킹하지 않고 모타운 자체 제작 DI를 거쳐 콘솔에 직접 녹음했다. 플랫와운드 줄을 거의 갈지 않았고 볼륨·톤 노브를 끝까지 올려 썼다고 전해진다.",
+     "chain": [
+      "jamerson-funk-machine",
+      "motown-di"
+     ],
+     "other": []
+    },
+    {
+     "title": "Motortown Revue",
+     "kind": "live",
+     "from": 1962,
+     "to": 1967,
+     "where": "미국 순회 공연 및 디트로이트 클럽",
+     "note": "클럽 공연에서는 앰페그 B-15 포터플렉스를 썼고 베이스 노브는 최대, 트레블은 중간에 맞췄다고 한다. 모타운 투어에서는 Kustom 200 앰프를 썼다는 기록도 있어 공연마다 장비가 달랐던 것으로 보인다.",
+     "chain": [
+      "jamerson-funk-machine",
+      "ampeg-b15"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "A Tribute to James Jamerson and His Lost Funk Machine (Reverb)",
+     "url": "https://reverb.com/news/a-tribute-to-james-jamerson-and-his-stolen-funk-machine"
+    },
+    {
+     "title": "Bass legends: Motown session giant James Jamerson (MusicRadar)",
+     "url": "https://www.musicradar.com/news/bass/bass-legends-motown-session-giant-james-jamerson-508816"
+    },
+    {
+     "title": "James Jamerson's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/james-jamerson"
+    },
+    {
+     "title": "James Jamerson (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/James_Jamerson"
+    }
+   ]
+  },
+  {
+   "id": "carol-kaye",
+   "name": "Carol Kaye",
+   "ko": "캐롤 케이",
+   "alias": [
+    "kaye",
+    "캐럴 케이",
+    "wrecking crew",
+    "레킹 크루"
+   ],
+   "role": "베이스 · 레킹 크루 세션",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "1960년대 로스앤젤레스 세션계에서 기타리스트로 시작해 베이시스트로 수많은 히트곡에 참여한 연주자다.",
+   "eras": [
+    {
+     "title": "Pet Sounds (The Beach Boys)",
+     "kind": "studio",
+     "from": 1966,
+     "to": 1966,
+     "where": "로스앤젤레스 웨스턴 레코더스·골드 스타 등",
+     "note": "피크와 플랫와운드 줄, 손 뮤트를 조합한 펜더 프레시전 소리가 핵심이다. 앰프는 펜더 슈퍼 리버브였다는 자료가 있으나 DI 사용 여부는 확인되지 않아 증언이 엇갈린다.",
+     "chain": [
+      "fender-precision-bass",
+      "fender-super-reverb"
+     ],
+     "other": []
+    },
+    {
+     "title": "Good Vibrations (The Beach Boys, single)",
+     "kind": "studio",
+     "from": 1966,
+     "to": 1966,
+     "where": "로스앤젤레스 여러 스튜디오에서 분할 녹음",
+     "note": "브라이언 윌슨의 세션에서 펜더 프레시전을 피크로 연주했다. 일부 곡에서는 업라이트 베이스와 함께 겹쳐 녹음하기도 했다고 본인이 회고했다.",
+     "chain": [
+      "fender-precision-bass"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Forgotten Heroes: Carol Kaye (Premier Guitar)",
+     "url": "https://www.premierguitar.com/artists/forgotten-heroes-carol-kaye"
+    },
+    {
+     "title": "Carol Kaye on Pet Sounds (Guitar World)",
+     "url": "https://www.guitarworld.com/artists/bassists/carol-kaye-beach-boys-pet-sounds"
+    },
+    {
+     "title": "Carol Kaye's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/carol-kaye"
+    }
+   ]
+  },
+  {
+   "id": "paul-mccartney",
+   "name": "Paul McCartney",
+   "ko": "폴 매카트니",
+   "alias": [
+    "mccartney",
+    "매카트니",
+    "the beatles",
+    "beatles",
+    "비틀즈",
+    "wings",
+    "윙스"
+   ],
+   "role": "베이스·보컬 · 비틀스, 윙스",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "비틀스의 베이시스트이자 송라이터로, 회프너 바이올린 베이스로 잘 알려져 있다.",
+   "eras": [
+    {
+     "title": "The Beatles at Shea Stadium",
+     "kind": "live",
+     "from": 1965,
+     "to": 1965,
+     "where": "뉴욕 셰이 스타디움, 1965년 8월 15일",
+     "note": "초기 비틀스 공연의 주력은 회프너 500/1 바이올린 베이스였다. 이 시기 앰프 구성은 자료가 엇갈려 생략했다.",
+     "chain": [
+      "hofner-500-1"
+     ],
+     "other": []
+    },
+    {
+     "title": "Sgt. Pepper's Lonely Hearts Club Band",
+     "kind": "studio",
+     "from": 1966,
+     "to": 1967,
+     "where": "런던 애비 로드 스튜디오",
+     "note": "1965~66년 무렵부터 쓰기 시작한 리켄배커 4001S로 많은 곡을 녹음했고, 이 베이스는 사이키델릭 도장을 입고 홍보 영상에도 등장했다. 녹음 체인의 세부 사항은 공개 자료로 확인되지 않았다.",
+     "chain": [
+      "rickenbacker-4001s"
+     ],
+     "other": [
+      "hofner-500-1"
+     ]
+    },
+    {
+     "title": "Get Back / Let It Be sessions",
+     "kind": "studio",
+     "from": 1969,
+     "to": 1969,
+     "where": "런던 트위크넘 필름 스튜디오, 애플 스튜디오",
+     "note": "1963년형 회프너 500/1을 주로 썼고 리켄배커는 예비용이었다. 앰프는 50와트 실버페이스 펜더 베이스맨 헤드와 전용 캐비닛이었다.",
+     "chain": [
+      "hofner-500-1",
+      "bassman"
+     ],
+     "other": [
+      "rickenbacker-4001s"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "The history of Paul McCartney and the Höfner 500/1 (Guitar World)",
+     "url": "https://guitarworld.com/features/paul-mccartney-hofner-bass"
+    },
+    {
+     "title": "The guitar gear behind the Beatles' Let It Be sessions (Guitar World)",
+     "url": "https://guitarworld.com/features/the-guitar-gear-behind-the-beatles-let-it-be-sessions"
+    },
+    {
+     "title": "List of the Beatles' instruments (Wikipedia)",
+     "url": "https://en.wikipedia.com/wiki/The_Beatles%27_instrumentation"
+    }
+   ]
+  },
+  {
+   "id": "john-entwistle",
+   "name": "John Entwistle",
+   "ko": "존 엔트위슬",
+   "alias": [
+    "entwistle",
+    "엔트위슬",
+    "the ox",
+    "the who",
+    "더 후"
+   ],
+   "role": "베이스 · 더 후",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "더 후의 베이시스트로, 큰 음량과 빠른 손가락 연주로 록 베이스의 역할을 넓힌 연주자다.",
+   "eras": [
+    {
+     "title": "Live at Leeds",
+     "kind": "live",
+     "from": 1970,
+     "to": 1970,
+     "where": "영국 리즈 대학교, 1970년 2월 14일",
+     "note": "여러 펜더 프레시전의 부품을 조합한 '프랑켄슈타인' 베이스를 하이와트 앰프에 연결했다. 당시 마감 색상은 자료마다 다르다.",
+     "chain": [
+      "entwistle-frankenstein",
+      "hiwatt"
+     ],
+     "other": []
+    },
+    {
+     "title": "Who's Next",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1971,
+     "where": "영국 올림픽 스튜디오 등",
+     "note": "팬 사이트 Whotabs에 따르면 'Tommy'부터 'Who's Next'까지 프랑켄슈타인과 하이와트 조합을 유지했다.",
+     "chain": [
+      "entwistle-frankenstein",
+      "hiwatt"
+     ],
+     "other": []
+    },
+    {
+     "title": "Quadrophenia",
+     "kind": "studio",
+     "from": 1973,
+     "to": 1973,
+     "where": "런던 램포트 스튜디오 등",
+     "note": "이 무렵 주력 베이스가 깁슨 썬더버드로 바뀌었다. 앰프 구성은 확인되지 않아 생략했다.",
+     "chain": [
+      "gibson-thunderbird-iv"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "John Entwistle's Gear: 1968–1971 (Whotabs)",
+     "url": "https://thewho.net/whotabs/gear/bass/bass6871.html"
+    },
+    {
+     "title": "John Entwistle's Gear (Equipboard)",
+     "url": "https://equipboard.com/john-entwistle"
+    },
+    {
+     "title": "Listen to John Entwistle's isolated bass on My Generation (Guitar World)",
+     "url": "https://guitarworld.com/features/bewildering-technique-that-went-way-beyond-any-standard-root5th-ideas-listen-to-john-entwistles-isolated-bass-on-my-generation"
+    }
+   ]
+  },
+  {
+   "id": "jack-bruce",
+   "name": "Jack Bruce",
+   "ko": "잭 브루스",
+   "alias": [
+    "bruce",
+    "브루스",
+    "cream",
+    "크림"
+   ],
+   "role": "베이스·보컬 · 크림",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "크림의 베이시스트이자 보컬로, 즉흥 연주 중심의 록 베이스를 이끈 연주자다.",
+   "eras": [
+    {
+     "title": "Fresh Cream",
+     "kind": "studio",
+     "from": 1966,
+     "to": 1966,
+     "where": "런던",
+     "note": "위키백과는 디즈레일리 기어 이전에 펜더 베이스 VI에서 깁슨 EB-3로 옮겼다고 적고 있어, 이 시기에는 베이스 VI를 쓴 것으로 본다. 곡별 사용 악기는 확인되지 않았다.",
+     "chain": [
+      "fender-bass-vi"
+     ],
+     "other": []
+    },
+    {
+     "title": "Disraeli Gears",
+     "kind": "studio",
+     "from": 1967,
+     "to": 1967,
+     "where": "뉴욕 애틀랜틱 스튜디오",
+     "note": "깁슨 EB-3를 쓰기 시작한 시기다. 전환 시점이 녹음 전인지 이어진 투어부터인지는 자료가 엇갈린다.",
+     "chain": [
+      "gibson-eb-3",
+      "marshall-100w-bass-head",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Wheels of Fire (Live at the Fillmore)",
+     "kind": "live",
+     "from": 1968,
+     "to": 1968,
+     "where": "샌프란시스코 필모어 웨스트·윈터랜드, 1968년 3월",
+     "note": "공식 사이트에 따르면 1960년대에는 EB-3를 마샬 100와트 헤드와 4x12 캐비닛 스택에 연결했다.",
+     "chain": [
+      "gibson-eb-3",
+      "marshall-100w-bass-head",
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Jack Bruce Gear (jackbruce.com)",
+     "url": "https://jackbruce.com/gear"
+    },
+    {
+     "title": "Jack Bruce talks beloved basses (MusicRadar)",
+     "url": "https://www.musicradar.com/news/bass/jack-bruce-talks-beloved-basses-baker-and-blowing-speakers-596528"
+    },
+    {
+     "title": "Jack Bruce (Wikipedia)",
+     "url": "https://www.wikipedia.org/wiki/Jack_Bruce"
+    }
+   ]
+  },
+  {
+   "id": "john-paul-jones",
+   "name": "John Paul Jones",
+   "ko": "존 폴 존스",
+   "alias": [
+    "jpj",
+    "jones",
+    "led zeppelin",
+    "레드 제플린",
+    "레드 재플린"
+   ],
+   "role": "베이스·키보드 · 레드 제플린",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "세션 연주자 출신으로 레드 제플린의 베이스와 키보드를 맡은 멀티 연주자다.",
+   "eras": [
+    {
+     "title": "Led Zeppelin",
+     "kind": "studio",
+     "from": 1968,
+     "to": 1968,
+     "where": "런던 올림픽 스튜디오",
+     "note": "세션 시절 250달러에 산 선버스트 1962년형 재즈 베이스가 레드 제플린 시기의 주력이었다. 구입 연도를 1963년으로 적은 자료도 있다.",
+     "chain": [
+      "jpj-1962-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Song Remains the Same (Madison Square Garden)",
+     "kind": "live",
+     "from": 1973,
+     "to": 1973,
+     "where": "뉴욕 매디슨 스퀘어 가든, 1973년 7월",
+     "note": "레드 제플린 시기 공연에서는 주로 어쿠스틱 360 헤드와 361 캐비닛을 썼다. 재즈 베이스는 1975~76년 무렵 투어에서 은퇴했다.",
+     "chain": [
+      "jpj-1962-jazz-bass",
+      "acoustic-360",
+      "acoustic-361"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gear Rundown: John Paul Jones (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/rig-rundown-john-paul-jones/"
+    },
+    {
+     "title": "The 10 most famous bass guitars of John Paul Jones (Guitar World)",
+     "url": "https://www.guitarworld.com/features/the-10-most-famous-bass-guitars-of-led-zeppelins-john-paul-jones"
+    },
+    {
+     "title": "John-Paul Jones Gear Deep Dive (Bass Bros)",
+     "url": "https://bassbros.co.uk/blog/john-paul-jones-led-zeppelin-and-the-fender-jazz-bass/"
+    }
+   ]
+  },
+  {
+   "id": "geddy-lee",
+   "name": "Geddy Lee",
+   "ko": "게디 리",
+   "alias": [
+    "geddy",
+    "게디",
+    "rush",
+    "러시"
+   ],
+   "role": "베이스·보컬·키보드 · 러시",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "캐나다 밴드 러시의 베이시스트 겸 보컬로, 리켄배커와 펜더 재즈 베이스를 오가며 연주했다.",
+   "eras": [
+    {
+     "title": "2112",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1976,
+     "where": "토론토 토론토 사운드 스튜디오",
+     "note": "1975~84년 대부분의 녹음과 공연에 젯글로 리켄배커 4001을 썼다. 스테레오 출력을 나눠 앰페그 SVT와 Sunn 캐비닛 쪽으로 보냈다는 설명은 팬 자료 기반이라 확정적이지 않다.",
+     "chain": [
+      "rickenbacker-4001",
+      "ampeg-svt",
+      "sunn-215"
+     ],
+     "other": []
+    },
+    {
+     "title": "Moving Pictures",
+     "kind": "studio",
+     "from": 1980,
+     "to": 1981,
+     "where": "퀘벡 르 스튜디오",
+     "note": "본인 인터뷰에 따르면 리켄배커 4001과 함께 앨범 절반가량은 재즈 베이스로 녹음했다. 재즈 베이스만 썼다는 다른 주장도 있다.",
+     "chain": [
+      [
+       "rickenbacker-4001",
+       "fender-jazz-bass"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Counterparts",
+     "kind": "studio",
+     "from": 1993,
+     "to": 1993,
+     "where": "퀘벡 르 스튜디오, 토론토 맥클리어 플레이스",
+     "note": "본인은 이 앨범에서 앰페그 SVT로 돌아가 펜더의 저음을 재발견했다고 말했다. 같은 시기 투어 장비 목록에는 트레이스 엘리엇 GP12 SMX 프리앰프가 있다.",
+     "chain": [
+      "fender-jazz-bass",
+      "ampeg-svt"
+     ],
+     "other": [
+      "trace-elliot-gp12-smx"
+     ]
+    },
+    {
+     "title": "R40 Live Tour",
+     "kind": "live",
+     "from": 2015,
+     "to": 2015,
+     "where": "북미 투어",
+     "note": "후기 공연에서는 테크 21과 함께 만든 시그니처 SansAmp DI-2112를 써서 무대 앰프 없이 직접 송출하는 방식을 택했다. 어느 투어부터 썼는지는 자료로 확인되지 않았다.",
+     "chain": [
+      "fender-jazz-bass",
+      "tech21-di-2112"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Geddy Lee on his Rickenbacker tone (Guitar World)",
+     "url": "https://guitarworld.com/features/geddy-lee-on-his-rickenbacker-tone"
+    },
+    {
+     "title": "Rickenbacker 4001 (rush.com)",
+     "url": "https://www.rush.com/gear/rickenbacker-4001/"
+    },
+    {
+     "title": "Geddy Lee's Gear (Equipboard)",
+     "url": "https://equipboard.com/geddy-lee"
+    },
+    {
+     "title": "Geddy Lee equipment (Rush Wiki)",
+     "url": "https://rush.fandom.com/wiki/Geddy_Lee_equipment"
+    }
+   ]
+  },
+  {
+   "id": "chris-squire",
+   "name": "Chris Squire",
+   "ko": "크리스 스콰이어",
+   "alias": [
+    "squire",
+    "스콰이어",
+    "yes",
+    "예스"
+   ],
+   "role": "베이스 · 예스",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "프로그레시브 록 밴드 예스의 창립 멤버로, 날카로운 리켄배커 톤으로 유명하다.",
+   "eras": [
+    {
+     "title": "Fragile",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1971,
+     "where": "런던 어드비전 스튜디오",
+     "note": "1964년 로즈 모리스 수입품 RM1999(4001의 수출형)를 썼고, 프로듀서 에디 오퍼드가 UREI 컴프레서를 걸어 베이스를 믹스 앞쪽에 두었다. 로토사운드 스윙 베이스 라운드와운드 줄도 소리의 일부였다.",
+     "chain": [
+      "squire-rm1999",
+      "urei-compressor"
+     ],
+     "other": []
+    },
+    {
+     "title": "Yessongs",
+     "kind": "live",
+     "from": 1972,
+     "to": 1972,
+     "where": "1972년 영국·북미 투어",
+     "note": "1970년대 초 이 베이스를 픽업별 스테레오 출력으로 개조했다. 가장 선호한 앰프는 마샬 슈퍼 베이스 100W였지만, 이 공연에 정확히 어떤 앰프를 썼는지는 확인되지 않았다.",
+     "chain": [
+      "squire-rm1999",
+      "marshall-super-bass"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "How Chris Squire got his iconic bass tone (Guitar World)",
+     "url": "https://guitarworld.com/features/chris-squire-bass-tone"
+    },
+    {
+     "title": "Rig Rundown: Yes' Steve Howe and Chris Squire (Premier Guitar)",
+     "url": "https://www.premierguitar.com/articles/Rig_Rundown_Yes_Steve_Howe_and_Chris_Squire"
+    },
+    {
+     "title": "Chris Squire's Gear (Equipboard)",
+     "url": "https://equipboard.com/chris-squire"
+    }
+   ]
+  },
+  {
+   "id": "geezer-butler",
+   "name": "Geezer Butler",
+   "ko": "기저 버틀러",
+   "alias": [
+    "geezer",
+    "기저",
+    "black sabbath",
+    "블랙 사바스"
+   ],
+   "role": "베이스·작사 · 블랙 사바스",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "블랙 사바스의 베이시스트이자 주요 작사가로, 무겁게 일그러진 베이스 톤을 들려줬다.",
+   "eras": [
+    {
+     "title": "Black Sabbath",
+     "kind": "studio",
+     "from": 1969,
+     "to": 1970,
+     "where": "런던 리젠트 사운드 스튜디오",
+     "note": "본인은 70와트 레이니 기타 앰프와 스피커가 세 개만 살아 있던 Park 4x12 캐비닛을 썼다고 회고했고, 레이니는 LA100BL 헤드라고 소개해 모델은 증언이 엇갈린다.",
+     "chain": [
+      "fender-precision-bass",
+      "laney-supergroup",
+      "park-4x12"
+     ],
+     "other": []
+    },
+    {
+     "title": "Paranoid",
+     "kind": "studio",
+     "from": 1970,
+     "to": 1970,
+     "where": "런던 리젠트 사운드·아일랜드 스튜디오",
+     "note": "두 번째로 산 1968년형 프레시전 베이스로 녹음했고 플랫와운드 줄을 썼다.",
+     "chain": [
+      "fender-precision-bass",
+      "laney-supergroup"
+     ],
+     "other": []
+    },
+    {
+     "title": "Master of Reality",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1971,
+     "where": "런던 아일랜드 스튜디오",
+     "note": "본인이 가장 좋아하는 베이스 톤으로 꼽은 앨범이다. 와와 페달을 썼다는 이야기가 있지만 모델은 확인되지 않았다.",
+     "chain": [
+      "fender-precision-bass",
+      "laney-supergroup"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Geezer Butler names his favorite bass tone (Guitar World)",
+     "url": "https://www.guitarworld.com/features/geezer-butler-names-his-favorite-bass-tone"
+    },
+    {
+     "title": "How Geezer Butler's P-Bass survived (Guitar World)",
+     "url": "https://guitarworld.com/artists/bassists/how-geezer-butler-p-bass-survived-a-black-sabbath-haters-attack"
+    },
+    {
+     "title": "Hit the Tone! Black Sabbath's Paranoid (Thomann)",
+     "url": "https://www.thomann.de/blog/en/hit-the-tone-black-sabbaths-paranoid"
+    },
+    {
+     "title": "Black Sabbath & Tony Iommi Guitar Gear (GuitarGuitar)",
+     "url": "https://www.guitarguitar.co.uk/tag/black-sabbath-gear/"
+    }
+   ]
+  },
+  {
+   "id": "steve-harris",
+   "name": "Steve Harris",
+   "ko": "스티브 해리스",
+   "alias": [
+    "harris",
+    "해리스",
+    "iron maiden",
+    "아이언 메이든"
+   ],
+   "role": "베이스·작곡 · 아이언 메이든",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "아이언 메이든의 창립자이자 베이시스트로, 질주하는 '갤럽' 리듬의 프레시전 베이스로 유명하다.",
+   "eras": [
+    {
+     "title": "World Slavery Tour",
+     "kind": "live",
+     "from": 1984,
+     "to": 1985,
+     "where": "세계 투어",
+     "note": "테크 21은 해리스의 1980년대 톤을 맞춤 제작 Alectron 프리앰프와 EV 스피커를 넣은 빈티지 마샬 캐비닛 조합으로 설명한다. 파워 앰프는 확인되지 않아 생략했다.",
+     "chain": [
+      "fender-precision-bass",
+      "alectron-preamp",
+      "marshall-4x12-ev"
+     ],
+     "other": []
+    },
+    {
+     "title": "Run For Your Lives World Tour",
+     "kind": "live",
+     "from": 2025,
+     "to": 2026,
+     "where": "세계 투어 (미국 뉴저지 해리슨 공연 기준)",
+     "note": "1971년 무렵의 프레시전을 쓰며, 선택기에서 하이와트 NCA108 프리앰프(무대)와 테크 21 SH1(FOH 직결)으로 나뉜다. 무대 쪽은 Cambridge Audio 파워 앰프와 EVM 12L을 넣은 마샬 800 시리즈 4x12로 간다.",
+     "chain": [
+      "fender-precision-bass",
+      "cornish-selector",
+      [
+       "hiwatt-nca108",
+       "tech21-sh1"
+      ],
+      "cambridge-audio-sr707",
+      "marshall-4x12-ev"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rig Rundown: Iron Maiden (Premier Guitar)",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/rig-rundown-iron-maiden"
+    },
+    {
+     "title": "Tech 21's Steve Harris SH1 Signature SansAmp (MusicRadar)",
+     "url": "https://musicradar.com/news/raise-a-gallop-in-your-basslines-with-tech-21s-steve-harris-sh1-signature-sansamp"
+    },
+    {
+     "title": "Gear Rundown: Steve Harris (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/gear-rundown-steve-harris-of-iron-maiden/"
+    }
+   ]
+  },
+  {
+   "id": "cliff-burton",
+   "name": "Cliff Burton",
+   "ko": "클리프 버튼",
+   "alias": [
+    "cliff",
+    "클리프",
+    "metallica",
+    "메탈리카"
+   ],
+   "role": "베이스 · 메탈리카",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "메탈리카의 초기 베이시스트로, 와와와 퍼즈를 건 리드 베이스 연주로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Kill 'Em All",
+     "kind": "studio",
+     "from": 1983,
+     "to": 1983,
+     "where": "뉴욕 로체스터 뮤직 아메리카 스튜디오",
+     "note": "넥 픽업을 깁슨 EB 계열 험버커로 바꾼 빨간 리켄배커 4001로 녹음했다. 'Anesthesia (Pulling Teeth)'의 퍼즈는 모를리 파워 와와 퍼즈와 빅 머프에서 나왔다고 전해지며, 앰프는 확인되지 않았다.",
+     "chain": [
+      "rickenbacker-4001",
+      "morley-power-wah-fuzz",
+      "bigmuff"
+     ],
+     "other": []
+    },
+    {
+     "title": "Damage, Inc. Tour",
+     "kind": "live",
+     "from": 1986,
+     "to": 1986,
+     "where": "북미·유럽 투어",
+     "note": "후기에는 아리아 프로 II SB-1000을 주로 썼고, 메사 부기 헤드를 밀어붙이기 위해 모를리 파워 와와 부스트로 바꿨다고 한다. 페달 세부 모델은 자료마다 다르다.",
+     "chain": [
+      "aria-pro-ii-sb1000",
+      "morley-power-wah-boost"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "#CliffBurtonDay – 5 Essential Pieces of Gear (Thomann)",
+     "url": "https://www.thomann.de/blog/en/gear/cliffburtonday-5-essential-cliff-burton-gear"
+    },
+    {
+     "title": "Gear Rundown: Cliff Burton (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/rig-rundown-cliff-burton-of-metallica/"
+    },
+    {
+     "title": "Cliff Burton's Gear (Equipboard)",
+     "url": "https://equipboard.com/cliff-burton"
+    }
+   ]
+  },
+  {
+   "id": "flea",
+   "name": "Flea",
+   "ko": "플리",
+   "alias": [
+    "flea",
+    "플리",
+    "red hot chili peppers",
+    "rhcp",
+    "레드 핫 칠리 페퍼스",
+    "레드핫칠리페퍼스"
+   ],
+   "role": "베이스 · 레드 핫 칠리 페퍼스",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "레드 핫 칠리 페퍼스의 베이시스트로, 슬랩과 펑크 리듬을 록에 녹여낸 연주자다.",
+   "eras": [
+    {
+     "title": "Stadium Arcadium",
+     "kind": "studio",
+     "from": 2005,
+     "to": 2006,
+     "where": "로스앤젤레스 더 맨션 등",
+     "note": "셸 핑크 1961년형 재즈 베이스로 녹음했으며, 이 악기는 이후 펜더 시그니처 모델의 기준이 되었다.",
+     "chain": [
+      "flea-1961-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "I'm With You World Tour",
+     "kind": "live",
+     "from": 2011,
+     "to": 2013,
+     "where": "세계 투어 (2012년 Rig Rundown 기준)",
+     "note": "Aguilar 프리앰프를 단 모듈러스 베이스가 주력이다. 갈리엔-크루거 2001RB 세 대 중 한 대가 나머지 두 대를 슬레이브로 구동해 410·115 캐비닛 각 세 대를 울렸다.",
+     "chain": [
+      "modulus-flea-bass",
+      [
+       "malekko-bassmaster",
+       "mxr-micro-amp",
+       "ehx-qtron",
+       "moog-mf103"
+      ],
+      "gk-2001rb",
+      [
+       "gk-410",
+       "gk-115"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rig Rundown: Red Hot Chili Peppers' Flea (Premier Guitar)",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-red-hot-chili-peppers-flea"
+    },
+    {
+     "title": "Gear Rundown: Flea (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/columns/gear-rundown-flea/"
+    },
+    {
+     "title": "Flea's Gear (Equipboard)",
+     "url": "https://equipboard.com/flea"
+    }
+   ]
+  },
+  {
+   "id": "les-claypool",
+   "name": "Les Claypool",
+   "ko": "레스 클레이풀",
+   "alias": [
+    "claypool",
+    "클레이풀",
+    "primus",
+    "프라이머스"
+   ],
+   "role": "베이스·보컬 · 프라이머스",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "프라이머스의 베이시스트 겸 보컬로, 칼 톰슨 베이스와 독특한 태핑·슬랩 연주로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Sailing the Seas of Cheese",
+     "kind": "studio",
+     "from": 1991,
+     "to": 1991,
+     "where": "캘리포니아 샌프란시스코 일대",
+     "note": "여러 목재를 겹친 칼 톰슨 6현 프렛리스 '레인보우 베이스'를 처음 녹음에 쓴 메이저 데뷔작이다. 주력 4현도 칼 톰슨이었다.",
+     "chain": [
+      [
+       "carl-thompson-4-string",
+       "claypool-rainbow-bass"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Lollapalooza 1993",
+     "kind": "live",
+     "from": 1993,
+     "to": 1993,
+     "where": "미국 순회 페스티벌",
+     "note": "1990년대 내내 메사 부기 Bass 400+ 헤드와 디젤 2x15 캐비닛 두 대를 썼다는 기록을 이 시기 라이브에 적용했다. 이 투어만의 세부 구성은 확인되지 않았다.",
+     "chain": [
+      "carl-thompson-4-string",
+      "mesa-bass-400-plus",
+      "mesa-diesel-215"
+     ],
+     "other": []
+    },
+    {
+     "title": "Green Naugahyde",
+     "kind": "studio",
+     "from": 2011,
+     "to": 2011,
+     "where": "캘리포니아, 클레이풀의 개인 스튜디오 랜초 릴랙소",
+     "note": "2011년 무렵 칼 톰슨에서 댄 말로니와 함께 설계한 '파키덤' 베이스로 주력을 바꿨다. 볼륨 노브 하나뿐인 단순한 악기다.",
+     "chain": [
+      "maloney-pachyderm"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gear Rundown: Les Claypool (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/rig-rundown-les-claypool/"
+    },
+    {
+     "title": "Les Claypool: The Pachyderm bass has one knob (Guitar World)",
+     "url": "https://guitarworld.com/features/les-claypool-the-pachyderm-bass-has-one-knob-on-it-a-volume-knob-i-dont-want-any-tone"
+    },
+    {
+     "title": "Les Claypool (Carl Thompson Basses)",
+     "url": "https://ctbasses.com/players/les-claypool"
+    }
+   ]
+  },
+  {
+   "id": "victor-wooten",
+   "name": "Victor Wooten",
+   "ko": "빅터 우튼",
+   "alias": [
+    "wooten",
+    "우튼",
+    "bela fleck and the flecktones",
+    "flecktones",
+    "플렉톤스"
+   ],
+   "role": "베이스 · 벨라 플렉 앤드 더 플렉톤스, 솔로",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "벨라 플렉 앤드 더 플렉톤스의 베이시스트로, 더블 썸 등 독자적 테크닉으로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Show of Hands",
+     "kind": "studio",
+     "from": 1996,
+     "to": 1996,
+     "where": "미국",
+     "note": "대표 악기는 EMG 픽업과 케일러 트레몰로를 단 1983년형 포데라 모나크 디럭스다. 녹음 체인은 공개 자료로 확인되지 않았다.",
+     "chain": [
+      "wooten-1983-fodera"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rocket Science Tour (Béla Fleck and the Flecktones)",
+     "kind": "live",
+     "from": 2011,
+     "to": 2012,
+     "where": "북미 투어",
+     "note": "2009년 하트키 엔도스 이후 LH1000 헤드와 HyDrive 410·115 캐비닛을 썼다는 장비 목록을 이 시기에 적용했다. 그 전에는 앰페그를 썼다.",
+     "chain": [
+      "fodera-yin-yang",
+      "hartke-lh1000",
+      [
+       "hartke-hydrive-410",
+       "hartke-hydrive-115"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Victor Wooten's bass gear (Uberproaudio)",
+     "url": "https://www.uberproaudio.com/who-plays-what/106-victor-wootens-bass-gear-rig-and-equipment"
+    },
+    {
+     "title": "Victor Wooten's Gear (Equipboard)",
+     "url": "https://equipboard.com/victor-wooten"
+    },
+    {
+     "title": "Interview: Victor Wooten (Premier Guitar)",
+     "url": "https://www.premierguitar.com/artists/interview-victor-wooten-zen-and-the-art-of-playing-to-infinity"
+    }
+   ]
+  },
+  {
+   "id": "marcus-miller",
+   "name": "Marcus Miller",
+   "ko": "마커스 밀러",
+   "alias": [
+    "miller",
+    "마커스",
+    "miles davis",
+    "마일스 데이비스"
+   ],
+   "role": "베이스·프로듀서 · 마일스 데이비스, 솔로",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "뉴욕 세션 베이시스트 출신으로 마일스 데이비스의 1980년대 작품을 함께 만든 연주자 겸 프로듀서다.",
+   "eras": [
+    {
+     "title": "The Man with the Horn (Miles Davis)",
+     "kind": "studio",
+     "from": 1980,
+     "to": 1981,
+     "where": "뉴욕",
+     "note": "1977년형 재즈 베이스에는 1979년 로저 사도스키가 Stars Guitars 프리앰프를 달았다. 본인은 프로듀서들이 다이렉트 녹음을 하면서 연주자들이 베이스에 프리앰프를 달게 됐다고 설명했다.",
+     "chain": [
+      "miller-1977-jazz-bass",
+      "direct-box"
+     ],
+     "other": []
+    },
+    {
+     "title": "Tutu (Miles Davis)",
+     "kind": "studio",
+     "from": 1986,
+     "to": 1986,
+     "where": "로스앤젤레스·뉴욕 여러 스튜디오",
+     "note": "1983년 DI 서지로 프리앰프가 망가진 뒤 바르톨리니 TCT 프리앰프로 교체했다. 이 앨범에 같은 베이스를 썼는지는 공개 자료로 확인되지 않아 추정이다.",
+     "chain": [
+      "miller-1977-jazz-bass",
+      "direct-box"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The story behind Marcus Miller's 1977 Fender Jazz Bass (Guitar World)",
+     "url": "https://guitarworld.com/features/the-story-behind-marcus-millers-1977-fender-jazz-bass"
+    },
+    {
+     "title": "Interview: Marcus Miller (Premier Guitar)",
+     "url": "https://www.premierguitar.com/artists/interview-marcus-miller"
+    },
+    {
+     "title": "Marcus Miller in depth (MusicRadar)",
+     "url": "https://www.musicradar.com/news/marcus-miller-in-depth-miles-luther-gear-playing-tips-and-more"
+    }
+   ]
+  },
+  {
+   "id": "stanley-clarke",
+   "name": "Stanley Clarke",
+   "ko": "스탠리 클라크",
+   "alias": [
+    "clarke",
+    "클라크",
+    "return to forever",
+    "리턴 투 포에버"
+   ],
+   "role": "베이스 · 리턴 투 포에버, 솔로",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "리턴 투 포에버 출신으로 업라이트와 일렘빅 일렉트릭 베이스를 모두 연주하는 퓨전 베이시스트다.",
+   "eras": [
+    {
+     "title": "Romantic Warrior (Return to Forever)",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1976,
+     "where": "콜로라도 카리부 랜치",
+     "note": "앨범 크레디트에 일렘빅 베이스와 인스턴트 플랜저, 피콜로 베이스, 어쿠스틱 베이스가 함께 적혀 있다.",
+     "chain": [
+      "clarke-alembic",
+      "eventide-instant-flanger"
+     ],
+     "other": [
+      "carl-thompson-piccolo-bass"
+     ]
+    },
+    {
+     "title": "School Days",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1976,
+     "where": "미국",
+     "note": "1970년대 초부터 맞춤 제작한 일렘빅이 주력이었고, 칼 톰슨 피콜로 베이스가 세 곡에 쓰였다. 앰프 구성은 확인되지 않았다.",
+     "chain": [
+      [
+       "clarke-alembic",
+       "carl-thompson-piccolo-bass"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Why Stanley Clarke's School Days remains iconic (Guitar World)",
+     "url": "https://guitarworld.com/features/why-stanley-clarkes-school-days-remains-an-iconic-moment-in-bass-playing-history"
+    },
+    {
+     "title": "Stanley Clarke bass gear past and present (Guitar World)",
+     "url": "https://www.guitarworld.com/artists/bassists/stanley-clarke-bass-gear-past-and-present"
+    },
+    {
+     "title": "Stanley Clarke: A Bass Man and His Upright Desires (Premier Guitar)",
+     "url": "https://www.premierguitar.com/stanley-clarke-a-bass-man-and-his-upright-desires"
+    }
+   ]
+  },
+  {
+   "id": "bootsy-collins",
+   "name": "Bootsy Collins",
+   "ko": "부치 콜린스",
+   "alias": [
+    "bootsy",
+    "부치",
+    "부트시 콜린스",
+    "parliament",
+    "funkadelic",
+    "팔리아먼트",
+    "펑카델릭",
+    "james brown",
+    "제임스 브라운"
+   ],
+   "role": "베이스·보컬 · 제임스 브라운, 팔리아먼트-펑카델릭, 부치스 러버 밴드",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "제임스 브라운 밴드와 팔리아먼트-펑카델릭을 거친 펑크 베이시스트로, 별 모양 '스페이스 베이스'로 유명하다.",
+   "eras": [
+    {
+     "title": "Get Up (I Feel Like Being a) Sex Machine (James Brown)",
+     "kind": "studio",
+     "from": 1970,
+     "to": 1970,
+     "where": "테네시 내슈빌 스타데이-킹 스튜디오",
+     "note": "제임스 브라운에게 받은 펜더 재즈 베이스를 쓰던 시기다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Stretchin' Out in Bootsy's Rubber Band",
+     "kind": "studio",
+     "from": 1975,
+     "to": 1976,
+     "where": "미국",
+     "note": "1975년 래리 플레스가 만든 첫 스페이스 베이스가 이 앨범 사진 촬영에 맞춰 완성됐다. 뮤트론 III 엔벨로프 필터는 그의 소리를 상징하는 장비다.",
+     "chain": [
+      "bootsy-space-bass",
+      "mutron-iii"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bootsy Collins: Bass from Outer Space (Premier Guitar)",
+     "url": "https://www.premierguitar.com/artists/bootsy-collins-bass-from-outer-space"
+    },
+    {
+     "title": "The Mu-Tron III: Without it, there ain't no Bootsy (Guitar World)",
+     "url": "https://www.guitarworld.com/features/the-mu-tron-iii-without-it-there-aint-no-bootsy"
+    },
+    {
+     "title": "Bootsy Collins' Space Bass design (Guitar World)",
+     "url": "https://www.guitarworld.com/artists/bassists/bootsy-collins-space-bass-design-was-turned-down-everywhere-he-went-his-last-straw-proved-the-winner"
+    }
+   ]
+  },
+  {
+   "id": "larry-graham",
+   "name": "Larry Graham",
+   "ko": "래리 그레이엄",
+   "alias": [
+    "graham",
+    "그레이엄",
+    "sly and the family stone",
+    "슬라이 앤드 더 패밀리 스톤",
+    "graham central station",
+    "그레이엄 센트럴 스테이션"
+   ],
+   "role": "베이스·보컬 · 슬라이 앤드 더 패밀리 스톤, 그레이엄 센트럴 스테이션",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "슬라이 앤드 더 패밀리 스톤에서 엄지로 줄을 때리는 '썸핑' 주법을 알린 베이시스트다.",
+   "eras": [
+    {
+     "title": "Stand! (Sly and the Family Stone)",
+     "kind": "studio",
+     "from": 1969,
+     "to": 1969,
+     "where": "미국 캘리포니아",
+     "note": "이 시기 주력은 펜더 재즈 베이스였다. 앰프 구성은 확인되지 않았다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Graham Central Station",
+     "kind": "studio",
+     "from": 1973,
+     "to": 1974,
+     "where": "캘리포니아 오클랜드 일대",
+     "note": "커뮤니티 장비 목록에는 슬라이 시절과 그레이엄 센트럴 스테이션 시기에 어쿠스틱 360 앰프를 썼다고 되어 있으나 1차 자료로는 확인되지 않았다. 나중에 이 시기의 재즈 베이스를 바탕으로 문(Moon) 시그니처를 설계했다.",
+     "chain": [
+      "fender-jazz-bass",
+      "acoustic-360"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Larry Graham's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/larry-graham"
+    },
+    {
+     "title": "When Bootsy Collins met Larry Graham (Guitar World)",
+     "url": "https://www.guitarworld.com/features/when-bootsy-collins-met-larry-graham"
+    },
+    {
+     "title": "Larry Graham (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Larry_Graham"
+    }
+   ]
+  },
+  {
+   "id": "pino-palladino",
+   "name": "Pino Palladino",
+   "ko": "피노 팔라디노",
+   "alias": [
+    "pino",
+    "피노",
+    "팔라디노",
+    "d'angelo",
+    "디안젤로",
+    "the who",
+    "john mayer trio",
+    "존 메이어 트리오"
+   ],
+   "role": "베이스 · 세션, 디안젤로, 더 후, 존 메이어 트리오",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "웨일스 출신 세션 베이시스트로, 1980년대 프렛리스 연주와 2000년대 네오 소울 그루브로 알려져 있다.",
+   "eras": [
+    {
+     "title": "I, Assassin (Gary Numan)",
+     "kind": "studio",
+     "from": 1982,
+     "to": 1982,
+     "where": "영국",
+     "note": "1979년형 뮤직맨 스팅레이 프렛리스로 이름을 알린 첫 작업 중 하나다. 이 베이스는 이후 시그니처 모델의 원형이 됐다.",
+     "chain": [
+      "palladino-1979-stingray-fretless"
+     ],
+     "other": []
+    },
+    {
+     "title": "Voodoo (D'Angelo)",
+     "kind": "studio",
+     "from": 1997,
+     "to": 2000,
+     "where": "뉴욕 일렉트릭 레이디 스튜디오",
+     "note": "1963년형 선버스트 프레시전에 굵은 라벨라 플랫와운드를 걸고 DGCF로 낮춰 튜닝했으며 폼 뮤트를 썼다. 마이킹한 앰페그 B-15 소리만 받았고 DI는 쓰지 않았다고 본인이 말했다.",
+     "chain": [
+      "palladino-1963-precision",
+      "ampeg-b15"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Low-End Legacy of D'Angelo's Voodoo (Reverb)",
+     "url": "https://reverb.com/news/the-low-end-legacy-of-dangelos-voodoo"
+    },
+    {
+     "title": "Living in the Pocket: A Pino Palladino Bass Retrospective (Reverb)",
+     "url": "https://reverb.com/news/living-in-the-pocket-a-pino-palladino-bass-retrospective"
+    },
+    {
+     "title": "Gear Rundown: Pino Palladino (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/rig-rundown-pino-palladino/"
+    },
+    {
+     "title": "Pino Palladino (Ernie Ball Music Man)",
+     "url": "https://www.music-man.com/instruments/basses/pino-palladino"
+    }
+   ]
+  },
+  {
+   "id": "lemmy-kilmister",
+   "name": "Lemmy Kilmister",
+   "ko": "레미 킬미스터",
+   "alias": [
+    "lemmy",
+    "레미",
+    "motorhead",
+    "motörhead",
+    "모터헤드",
+    "hawkwind",
+    "호크윈드"
+   ],
+   "role": "베이스·보컬 · 모터헤드, 호크윈드",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "모터헤드의 리더로, 리켄배커 베이스를 마샬 앰프에 물려 코드 위주로 연주한 베이시스트다.",
+   "eras": [
+    {
+     "title": "Space Ritual (Hawkwind)",
+     "kind": "live",
+     "from": 1972,
+     "to": 1972,
+     "where": "리버풀·런던, 1972년 12월",
+     "note": "호크윈드 시절에는 내추럴 마감 리켄배커 4001과 셀머 앰프를 썼다. 일부 공연에서는 깁슨 썬더버드도 들었다.",
+     "chain": [
+      "rickenbacker-4001",
+      "selmer-treble-n-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "No Sleep 'til Hammersmith",
+     "kind": "live",
+     "from": 1981,
+     "to": 1981,
+     "where": "영국 투어 (리즈·뉴캐슬 공연 녹음)",
+     "note": "1976년형 마샬 슈퍼 베이스 Mk2 '머더 원' 헤드에 4x15와 4x12 캐비닛을 함께 썼다. 게인·트레블·미드는 높이고 저음은 낮춘 설정이었다.",
+     "chain": [
+      "rickenbacker-4001",
+      "marshall-murder-one",
+      [
+       "marshall-4x15",
+       "m412"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lemmy (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lemmy"
+    },
+    {
+     "title": "Lemmy Kilmister's Gear (Equipboard)",
+     "url": "https://www.equipboard.com/pros/lemmy-kilmister"
+    }
+   ]
+  },
+  {
+   "id": "thundercat",
+   "name": "Thundercat",
+   "ko": "썬더캣",
+   "alias": [
+    "thundercat",
+    "썬더캣",
+    "stephen bruner",
+    "스티븐 브루너"
+   ],
+   "role": "베이스·보컬 · 솔로, 세션",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "6현 베이스로 재즈·펑크·R&B를 오가는 로스앤젤레스의 베이시스트 겸 싱어송라이터다.",
+   "eras": [
+    {
+     "title": "Drunk",
+     "kind": "studio",
+     "from": 2016,
+     "to": 2017,
+     "where": "로스앤젤레스",
+     "note": "주력은 아이바니즈 LA 커스텀숍에서 2012년에 만든 6현 베이스다. 본인 말로는 무그푸거 MF-101이 'Apocalypse'와 'Drunk' 전반에 쓰였다.",
+     "chain": [
+      "thundercat-ibanez-custom-6",
+      "moog-mf101"
+     ],
+     "other": []
+    },
+    {
+     "title": "Distracted Tour",
+     "kind": "live",
+     "from": 2026,
+     "to": 2026,
+     "where": "미국 투어 (버밍엄 공연 기준)",
+     "note": "이번 투어용으로 만든 무광 검정 6현 'The Crow'가 주력이다. 디지테크 와미는 주로 옥타브용이며 앰프는 아길라 DB 751과 4x10 캐비닛 두 대이다.",
+     "chain": [
+      "thundercat-the-crow",
+      [
+       "boss-ch1",
+       "digitech-whammy",
+       "moog-mf101",
+       "ebs-dphaser"
+      ],
+      "aguilar-db751"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rig Rundown: Thundercat (Premier Guitar)",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/rig-rundown-thundercat"
+    },
+    {
+     "title": "Gear Rundown: Thundercat (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/gear-rundown-thundercat/"
+    },
+    {
+     "title": "Thundercat: Astral Traveler (Bass Player)",
+     "url": "https://www.bassplayer.com/artists/thundercat-astral-traveler"
+    }
+   ]
+  },
+  {
+   "id": "tim-commerford",
+   "name": "Tim Commerford",
+   "ko": "팀 커머포드",
+   "alias": [
+    "timmy c",
+    "commerford",
+    "커머포드",
+    "rage against the machine",
+    "ratm",
+    "레이지 어게인스트 더 머신",
+    "audioslave",
+    "오디오슬레이브"
+   ],
+   "role": "베이스 · 레이지 어게인스트 더 머신, 오디오슬레이브",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "레이지 어게인스트 더 머신과 오디오슬레이브의 베이시스트로, 앰페그 SVT를 고집해 온 연주자다.",
+   "eras": [
+    {
+     "title": "Evil Empire Tour (Rage Against the Machine)",
+     "kind": "live",
+     "from": 1996,
+     "to": 1997,
+     "where": "세계 투어",
+     "note": "레이지 시절에는 앰페그 SVT-2PRO 헤드 두 대와 8x10 캐비닛 두 대를 썼다. 펜더 재즈 베이스와 뮤직맨 스팅레이를 썼다는 기록이 있으나 시기별 구분은 확인되지 않아 체인에서 베이스는 생략했다.",
+     "chain": [
+      "ampeg-svt-2pro",
+      "ampeg-svt-810e"
+     ],
+     "other": []
+    },
+    {
+     "title": "Audioslave Tour",
+     "kind": "live",
+     "from": 2003,
+     "to": 2005,
+     "where": "세계 투어",
+     "note": "SVT-2PRO 세 대를 묶어 한 대는 클린으로 8x10에, 두 대는 드라이브를 걸어 4x10 캐비닛으로 보냈다.",
+     "chain": [
+      "ampeg-svt-2pro",
+      [
+       "ampeg-svt-810e",
+       "ampeg-svt-410"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Prophets of Rage Tour",
+     "kind": "live",
+     "from": 2016,
+     "to": 2018,
+     "where": "북미·유럽 투어",
+     "note": "1970~71년형 빈티지 SVT 두 대를 수리해 투어에 썼다. 레이지 재결성 공연에서는 SVT-VR을 썼다.",
+     "chain": [
+      "ampeg-svt",
+      "ampeg-svt-cab"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Why Tim Commerford Will Never Give Up His Ampeg SVTs (Ampeg)",
+     "url": "https://ampeg.com/news/Why-Tim-Commerford-Will-Never-Give-Up-His-Ampeg-SVTs.html"
+    },
+    {
+     "title": "Rig Rundown: Tim Commerford (Premier Guitar)",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-tim-commerford"
+    },
+    {
+     "title": "Tim Commerford's Gear (Equipboard)",
+     "url": "https://equipboard.com/tim-commerford"
+    }
+   ]
+  },
+  {
+   "id": "duff-mckagan",
+   "name": "Duff McKagan",
+   "ko": "더프 맥케이건",
+   "alias": [
+    "duff",
+    "더프",
+    "guns n' roses",
+    "guns n roses",
+    "gnr",
+    "건즈 앤 로지스",
+    "건스 앤 로지스",
+    "velvet revolver"
+   ],
+   "role": "베이스 · 건즈 앤 로지스",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "건즈 앤 로지스의 베이시스트로, 펑크 배경에서 나온 피크 연주로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Appetite for Destruction",
+     "kind": "studio",
+     "from": 1987,
+     "to": 1987,
+     "where": "로스앤젤레스 럼보 레코더스",
+     "note": "1980년대 펄 화이트 재즈 베이스 스페셜(프레시전 바디에 P·J 픽업)을 로토사운드 줄과 갈리엔-크루거 앰프로 썼다고 본인이 말했다. 앰프 모델은 확인되지 않았다.",
+     "chain": [
+      "fender-jazz-bass-special",
+      "gk-head"
+     ],
+     "other": []
+    },
+    {
+     "title": "Appetite for Destruction Tour",
+     "kind": "live",
+     "from": 1987,
+     "to": 1988,
+     "where": "세계 투어",
+     "note": "본인 말로는 처음 산 그 베이스 한 대만 이 투어에 가져갔다.",
+     "chain": [
+      "fender-jazz-bass-special",
+      "gk-head"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "How Duff McKagan recorded Sweet Child O' Mine (Guitar World)",
+     "url": "https://www.guitarworld.com/features/duff-mckagan-guns-n-roses-sweet-child-o-mine"
+    },
+    {
+     "title": "Fender celebrates Duff McKagan with signature bass (Fender)",
+     "url": "https://www.fender.com/newsroom/271856-fender-celebrates-guns-n-roses-bassist-duff-mckagan-with-latest-artist-signature-bass-collaboration/"
+    },
+    {
+     "title": "Duff McKagan: Whenever I play live, I play in anger (MusicRadar)",
+     "url": "https://www.musicradar.com/news/duff-mckagan-whenever-i-play-live-i-play-in-anger-and-i-dive-in"
+    }
+   ]
+  },
+  {
+   "id": "krist-novoselic",
+   "name": "Krist Novoselic",
+   "ko": "크리스 노보셀릭",
+   "alias": [
+    "krist",
+    "novoselic",
+    "노보셀릭",
+    "nirvana",
+    "너바나"
+   ],
+   "role": "베이스 · 너바나",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "너바나의 창립 멤버이자 베이시스트로, 단순하고 무게감 있는 라인으로 그런지 사운드를 받쳤다.",
+   "eras": [
+    {
+     "title": "Bleach",
+     "kind": "studio",
+     "from": 1988,
+     "to": 1989,
+     "where": "시애틀 레시프로컬 레코딩",
+     "note": "본인 사이트에 따르면 이 시기에는 MXR 디스토션+를 레이니 Pro-Bass 헤드와 피비 2x15 캐비닛에 연결했다. 이 앨범에 쓴 베이스는 특정되지 않았다.",
+     "chain": [
+      "mxr-distortion-plus",
+      "laney-pro-bass",
+      "peavey-215"
+     ],
+     "other": []
+    },
+    {
+     "title": "Nevermind",
+     "kind": "studio",
+     "from": 1991,
+     "to": 1991,
+     "where": "캘리포니아 밴 나이스 사운드 시티",
+     "note": "블론드 깁슨 리퍼가 주력이었고, 녹음에는 앰페그 SVT 400T를 쓴 것으로 보인다고 본인 사이트가 적고 있다. SVT II였다는 다른 기록도 있다.",
+     "chain": [
+      "gibson-ripper",
+      "ampeg-svt-400t"
+     ],
+     "other": []
+    },
+    {
+     "title": "In Utero Tour",
+     "kind": "live",
+     "from": 1993,
+     "to": 1994,
+     "where": "북미·유럽 투어",
+     "note": "펠햄 블루 깁슨 EB-2를 들고 갈리엔-크루거 800RB에 앰페그 SVT 캐비닛을 여러 대 연결했다.",
+     "chain": [
+      "gibson-eb-2",
+      "gk-800rb",
+      "ampeg-svt-cab"
+     ],
+     "other": []
+    },
+    {
+     "title": "MTV Unplugged in New York",
+     "kind": "live",
+     "from": 1993,
+     "to": 1993,
+     "where": "뉴욕 소니 뮤직 스튜디오, 1993년 11월 18일",
+     "note": "어쿠스틱 베이스가 없어서 길드 B30E를 빌려 연주했다.",
+     "chain": [
+      "guild-b30e"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Krist's Equipment (novoselic.com)",
+     "url": "https://www.novoselic.com/?p=743"
+    },
+    {
+     "title": "Nirvana's Gear in the Nevermind Era (Ask.Audio)",
+     "url": "https://ask.audio/articles/nirvana-s-gear-in-the-nevermind-era"
+    },
+    {
+     "title": "Krist Novoselic: I'm never in any bass magazines (Guitar World)",
+     "url": "https://www.guitarworld.com/artists/nirvanas-krist-novoselic-im-never-in-any-bass-magazines"
+    }
+   ]
+  },
+  {
+   "id": "verdine-white",
+   "name": "Verdine White",
+   "ko": "버딘 화이트",
+   "alias": [
+    "verdine",
+    "버딘",
+    "earth wind & fire",
+    "earth wind and fire",
+    "ewf",
+    "어스 윈드 앤 파이어"
+   ],
+   "role": "베이스 · 어스 윈드 앤 파이어",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "어스 윈드 앤 파이어의 창립 멤버로, 피크 없이 손가락으로 연주하는 펑크 베이시스트다.",
+   "eras": [
+    {
+     "title": "That's the Way of the World",
+     "kind": "studio",
+     "from": 1974,
+     "to": 1975,
+     "where": "미국",
+     "note": "1970년대에는 올림픽 화이트 1965년형 재즈 베이스를 주로 썼고 초기 앨범도 이 베이스로 녹음했을 것으로 본다. 첫 앰프는 앰페그 B-15였다고 회고했지만 이 앨범의 녹음 체인은 확인되지 않았다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": [
+      "ampeg-b15"
+     ]
+    },
+    {
+     "title": "Earth, Wind & Fire 2017 Tour",
+     "kind": "live",
+     "from": 2017,
+     "to": 2017,
+     "where": "미국 투어 (내슈빌 공연 Rig Rundown 기준)",
+     "note": "사도스키와 함께 만든 시그니처 베이스를 쓴다. Rig Rundown에는 SWR 앰프가 언급되지만 모델은 확인되지 않아 체인에서 생략했다.",
+     "chain": [
+      "sadowsky-verdine-white"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rig Rundown: Earth, Wind & Fire's Verdine White (Premier Guitar)",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-earth-wind-fires-verdine-white"
+    },
+    {
+     "title": "Verdine White: Shining Star (All About Jazz)",
+     "url": "https://www.allaboutjazz.com/verdine-white-shining-star-verdine-white-by-scott-mitchell"
+    },
+    {
+     "title": "Verdine White classic interview (Guitar World)",
+     "url": "https://www.guitarworld.com/features/verdine-white-classic-interview"
+    }
+   ]
+  },
+  {
+   "id": "billy-sheehan",
+   "name": "Billy Sheehan",
+   "ko": "빌리 시헌",
+   "alias": [
+    "sheehan",
+    "시헌",
+    "mr. big",
+    "mr big",
+    "미스터 빅",
+    "talas",
+    "david lee roth"
+   ],
+   "role": "베이스 · 미스터 빅, 데이비드 리 로스 밴드",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "미스터 빅의 베이시스트로, 고속 태핑과 픽업별 분리 출력 rig으로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Mr. Big Summer Tour (What If...)",
+     "kind": "live",
+     "from": 2011,
+     "to": 2011,
+     "where": "투어 (2011년 Rig Rundown 기준)",
+     "note": "야마하 애티튜드 3세대는 픽업마다 출력이 따로 있다. 피어스 BC1 프리앰프를 거쳐 저음용 하트키 LH1000, 페달용 LH1000, 고음용 HA5500으로 나뉜다.",
+     "chain": [
+      "yamaha-attitude",
+      "pearce-bc1",
+      [
+       "hartke-lh1000",
+       "hartke-ha5500"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Defying Gravity Tour",
+     "kind": "live",
+     "from": 2017,
+     "to": 2017,
+     "where": "세계 투어 (2017년 Rig Rundown 기준)",
+     "note": "여전히 애티튜드 베이스 한 대로 공연 전체를 소화했고, 저음과 페달 쪽에 각각 LH1000을 썼다고 한다. 페달 세부 배선은 확인되지 않았다.",
+     "chain": [
+      "yamaha-attitude",
+      "hartke-lh1000",
+      "hartke-hydrive-115"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rig Rundown: Mr. Big's Billy Sheehan (Premier Guitar, 2011)",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-mr-bigs-billy-sheehan-2651078899"
+    },
+    {
+     "title": "Rig Rundown: Mr. Big's Paul Gilbert & Billy Sheehan (Premier Guitar, 2017)",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-mr-bigs-paul-gilbert-billy-sheehan-2017?rebelltitem=9"
+    },
+    {
+     "title": "Billy Sheehan's bass gear (Uberproaudio)",
+     "url": "https://www.uberproaudio.com/who-plays-what/122-billy-sheehans-bass-gear-rig-and-equipment"
+    }
+   ]
+  },
+  {
+   "id": "mark-king",
+   "name": "Mark King",
+   "ko": "마크 킹",
+   "alias": [
+    "mark king",
+    "마크 킹",
+    "level 42",
+    "레벨 42"
+   ],
+   "role": "베이스·보컬 · 레벨 42",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "레벨 42의 베이시스트 겸 보컬로, 1980년대 슬랩 베이스 붐을 이끈 연주자다.",
+   "eras": [
+    {
+     "title": "Level 42",
+     "kind": "studio",
+     "from": 1981,
+     "to": 1981,
+     "where": "런던",
+     "note": "폴리도어 계약금으로 산 제이디 슈퍼내추럴(시리얼 0003SA)을 밴드 초기 4년 동안 썼다.",
+     "chain": [
+      "jaydee-supernatural"
+     ],
+     "other": []
+    },
+    {
+     "title": "Running in the Family",
+     "kind": "studio",
+     "from": 1986,
+     "to": 1987,
+     "where": "영국",
+     "note": "미국 투어 중 일렘빅이 제안해 만든 마크 킹 시그니처를 1994년 밴드 해체 때까지 썼다. 1990년대 인터뷰에서는 트레이스 엘리엇 AH500 헤드와 4x10 캐비닛을 썼다고 했지만 이 앨범의 녹음 체인은 확인되지 않았다.",
+     "chain": [
+      "king-alembic-signature"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Level 42 legend Mark King on his 5 most famous bass guitars (Guitar World)",
+     "url": "https://www.guitarworld.com/features/level-42-mark-kings-5-most-famous-bass-guitars"
+    },
+    {
+     "title": "Mark King (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mark_King_(musician)"
+    },
+    {
+     "title": "Mark King: Biografie, Equipment & Style (Bonedo)",
+     "url": "https://www.bonedo.de/?p=582282"
+    }
+   ]
+  },
+  {
+   "id": "rocco-prestia",
+   "name": "Francis \"Rocco\" Prestia",
+   "ko": "로코 프레스티아",
+   "alias": [
+    "rocco",
+    "로코",
+    "prestia",
+    "tower of power",
+    "타워 오브 파워"
+   ],
+   "role": "베이스 · 타워 오브 파워",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "타워 오브 파워의 베이시스트로, 촘촘한 16분음표 핑거 펑크 주법으로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Tower of Power",
+     "kind": "studio",
+     "from": 1973,
+     "to": 1973,
+     "where": "캘리포니아",
+     "note": "주력 악기는 펜더 프레시전 베이스였다. 녹음 체인은 확인되지 않았다.",
+     "chain": [
+      "fender-precision-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Live and in Living Color",
+     "kind": "live",
+     "from": 1976,
+     "to": 1976,
+     "where": "캘리포니아 새크라멘토",
+     "note": "본인은 1970년대 초에 앰페그 SVT 헤드와 Sunn 캐비닛 두 대 조합을 즐겨 썼다고 회고했다. 이 공연에 같은 구성을 썼는지는 확정할 수 없다.",
+     "chain": [
+      "fender-precision-bass",
+      "ampeg-svt",
+      "sunn-cab"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rocco Prestia interview (MusicRadar)",
+     "url": "https://www.musicradar.com/news/rocco-prestia-if-you-attack-everything-like-its-the-first-time-you-ever-played-it-itll-stay-fresh-and-will-lead-to-new-ideas"
+    },
+    {
+     "title": "Profiles in Tone: Francis Rocco Prestia (No Treble)",
+     "url": "https://www.notreble.com/?p=34798"
+    },
+    {
+     "title": "Rocco Prestia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Rocco_Prestia"
+    }
+   ]
+  },
+  {
+   "id": "esperanza-spalding",
+   "name": "Esperanza Spalding",
+   "ko": "에스페란자 스폴딩",
+   "alias": [
+    "esperanza",
+    "에스페란자",
+    "spalding",
+    "스폴딩"
+   ],
+   "role": "베이스·보컬 · 솔로",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "업라이트와 일렉트릭 베이스를 모두 연주하며 노래하는 재즈 베이시스트 겸 작곡가다.",
+   "eras": [
+    {
+     "title": "Emily's D+Evolution Tour",
+     "kind": "live",
+     "from": 2016,
+     "to": 2016,
+     "where": "세계 투어",
+     "note": "바르톨리니 픽업을 단 사이먼 프로퍼트 사우스포 5현 프렛리스를 주로 썼고, 모든 소리가 앰페그 SVT-4PRO를 거친다고 본인이 말했다.",
+     "chain": [
+      "propert-southpaw-5",
+      "ampeg-svt-4pro",
+      "ampeg-pn-410hlf"
+     ],
+     "other": [
+      "fender-jaco-fretless-jazz"
+     ]
+    },
+    {
+     "title": "12 Little Spells Tour",
+     "kind": "live",
+     "from": 2018,
+     "to": 2019,
+     "where": "북미 투어 (2018년 11월 시작)",
+     "note": "셴 트래블 업라이트는 래디얼 DI와 DPA 4099 마이크로 동시에 받았다. 사우스포 일렉트릭은 아발론 U5 DI와 베이어 M88 마이크로 받았다.",
+     "chain": [
+      "shen-travel-bass",
+      [
+       "radial-di",
+       "dpa-4099"
+      ]
+     ],
+     "other": [
+      "propert-southpaw-5",
+      "avalon-u5",
+      "beyer-m88"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Esperanza Spalding: Soul Mining (Premier Guitar)",
+     "url": "https://www.premierguitar.com/artists/esperanza-spalding-soul-mining?page=2"
+    },
+    {
+     "title": "Esperanza Spalding's 12 Little Spells (Mix)",
+     "url": "https://www.mixonline.com/recording/esperanza-spaldings-12-little-spells"
+    },
+    {
+     "title": "Esperanza Spalding's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/esperanza-spalding"
+    }
+   ]
+  },
+  {
+   "id": "robert-trujillo",
+   "name": "Robert Trujillo",
+   "ko": "로버트 트루히요",
+   "alias": [
+    "trujillo",
+    "트루히요",
+    "트루질로",
+    "metallica",
+    "메탈리카",
+    "suicidal tendencies",
+    "수어사이덜 텐던시스"
+   ],
+   "role": "베이스 · 메탈리카, 수어사이덜 텐던시스",
+   "part": "bass",
+   "country": "intl",
+   "blurb": "수어사이덜 텐던시스와 오지 오스본 밴드를 거쳐 2003년부터 메탈리카에서 활동하는 베이시스트다.",
+   "eras": [
+    {
+     "title": "Death Magnetic",
+     "kind": "studio",
+     "from": 2007,
+     "to": 2008,
+     "where": "로스앤젤레스 사운드 시티 등",
+     "note": "메탈리카에서는 주로 워윅 스트리머 4·5현을 쓴다. 커뮤니티 장비 목록에는 이 앨범 관련으로 SansAmp 베이스 드라이버 DI, EHX Q-Tron+, 보스 OC-2가 올라 있으나 곡별 사용은 확인되지 않았다.",
+     "chain": [
+      "warwick-streamer-trujillo"
+     ],
+     "other": [
+      "tech21-sansamp-bdi",
+      "ehx-qtron",
+      "boss-oc2"
+     ]
+    },
+    {
+     "title": "World Magnetic Tour",
+     "kind": "live",
+     "from": 2008,
+     "to": 2010,
+     "where": "세계 투어",
+     "note": "메탈리카 공식 사이트 기준으로 앰페그 SVT-2PRO 헤드를 쓰며, 메사 부기 측 자료는 랙 듀얼 렉티파이어로 만든 디스토션을 클린 앰프와 섞는다고 설명했다. 시기 대응은 대략적이다.",
+     "chain": [
+      "warwick-streamer-trujillo",
+      [
+       "ampeg-svt-2pro",
+       "mesa-dual-rectifier-rack"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Robert Trujillo's Gear (Equipboard)",
+     "url": "https://equipboard.com/robert-trujillo"
+    },
+    {
+     "title": "Metallica's Robert Trujillo bass gear (Uberproaudio)",
+     "url": "https://www.uberproaudio.com/who-plays-what/177-metallicas-robert-trujillo-bass-gear-rig-and-equipment"
+    },
+    {
+     "title": "Robert Trujillo on his bass journey with Metallica (MusicRadar)",
+     "url": "https://www.musicradar.com/news/robert-trujillo-on-his-bass-journey-with-metallica-ive-always-felt-challenged"
+    }
+   ]
+  }
+ ],
+ "gear": {
+  "jamerson-funk-machine": {
+   "name": "Fender Precision Bass 1962 \"The Funk Machine\"",
+   "cat": "bass",
+   "color": "#7a3b1c",
+   "maker": "Fender · 1962",
+   "desc": "제머슨의 주력 선버스트 프레시전으로, 도난당한 뒤 끝내 찾지 못했다."
+  },
+  "motown-di": {
+   "name": "Motown custom DI",
+   "cat": "other",
+   "color": "#5a5a5a",
+   "maker": "모타운 사내 제작 · 1960년대",
+   "desc": "히츠빌 스튜디오에서 베이스와 기타를 콘솔에 직접 연결하려고 자체 제작한 다이렉트 박스다."
+  },
+  "ampeg-b15": {
+   "name": "Ampeg B-15 Portaflex",
+   "cat": "amp",
+   "color": "#2b4a7a",
+   "maker": "Ampeg · 1960년 출시",
+   "desc": "앰프 헤드가 캐비닛 안으로 뒤집혀 들어가는 구조의 1x15 진공관 베이스 콤보다. 스튜디오 녹음용으로 널리 쓰였다."
+  },
+  "fender-precision-bass": {
+   "name": "Fender Precision Bass",
+   "cat": "bass",
+   "color": "#8b3a1a",
+   "maker": "Fender · 1951년 출시",
+   "desc": "프렛이 있는 일렉트릭 베이스를 대중화한 모델이다. 1957년 이후 스플릿 코일 픽업 하나를 단 형태가 표준이 됐다."
+  },
+  "fender-super-reverb": {
+   "name": "Fender Super Reverb",
+   "cat": "amp",
+   "color": "#1c1c1c",
+   "maker": "Fender · 1963년 출시",
+   "desc": "10인치 스피커 4개를 단 진공관 기타 콤보 앰프다."
+  },
+  "hofner-500-1": {
+   "name": "Höfner 500/1 Violin Bass",
+   "cat": "bass",
+   "color": "#9a4a1e",
+   "maker": "Höfner(독일) · 1956년 출시",
+   "desc": "바이올린 모양의 할로우 바디 베이스로, 가볍고 좌우 대칭이라 왼손잡이도 쓰기 쉽다."
+  },
+  "rickenbacker-4001s": {
+   "name": "Rickenbacker 4001S",
+   "cat": "bass",
+   "color": "#c8a24a",
+   "maker": "Rickenbacker · 1960년대 수출형",
+   "desc": "바인딩과 삼각 인레이를 뺀 4001의 간소화 모델이다. 매카트니의 것은 1965년 무렵 받은 왼손잡이용이다."
+  },
+  "bassman": {
+   "name": "Fender Bassman",
+   "cat": "amp",
+   "color": "#c0c0c0",
+   "maker": "Fender · 1952년 출시",
+   "desc": "원래 베이스용으로 만든 진공관 앰프다. 비틀스는 1969년 실버페이스 50W 헤드를 썼다."
+  },
+  "entwistle-frankenstein": {
+   "name": "\"Frankenstein\" Fender Precision Bass",
+   "cat": "bass",
+   "color": "#e8a0a0",
+   "maker": "Fender 부품 조합 · 1960년대 후반",
+   "desc": "엔트위슬이 부서진 여러 프레시전의 부품을 모아 조립한 베이스로, 1970년대 초까지 주력 무대 악기였다."
+  },
+  "gibson-thunderbird-iv": {
+   "name": "Gibson Thunderbird IV",
+   "cat": "bass",
+   "color": "#3a2418",
+   "maker": "Gibson · 1963년 출시",
+   "desc": "넥 스루 구조와 비대칭 '리버스' 바디를 가진 험버커 두 개짜리 베이스다."
+  },
+  "gibson-eb-3": {
+   "name": "Gibson EB-3",
+   "cat": "bass",
+   "color": "#8b1a1a",
+   "maker": "Gibson · 1961년 출시",
+   "desc": "SG 모양 바디에 험버커 두 개를 단 쇼트 스케일 베이스다."
+  },
+  "fender-bass-vi": {
+   "name": "Fender Bass VI",
+   "cat": "bass",
+   "color": "#7a3b1c",
+   "maker": "Fender · 1961년 출시",
+   "desc": "기타보다 한 옥타브 낮게 조율하는 6현 베이스다."
+  },
+  "marshall-100w-bass-head": {
+   "name": "Marshall 100W head",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1960년대 후반",
+   "desc": "잭 브루스 공식 사이트에 '마샬 100와트 헤드'로만 기록된 앰프다. 정확한 모델명은 자료로 확인되지 않았다."
+  },
+  "m412": {
+   "name": "Marshall 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Marshall",
+   "desc": "12인치 스피커 4개를 넣은 마샬 캐비닛이다."
+  },
+  "jpj-1962-jazz-bass": {
+   "name": "Fender Jazz Bass 1962 (John Paul Jones)",
+   "cat": "bass",
+   "color": "#6b3a1a",
+   "maker": "Fender · 1962",
+   "desc": "존 폴 존스가 세션 시절 250달러에 산 선버스트 재즈 베이스로, 레드 제플린 시기의 주력이었다."
+  },
+  "acoustic-360": {
+   "name": "Acoustic 360",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Acoustic Control Corp. · 1968년 출시",
+   "desc": "프리앰프 헤드와 파워 앰프 내장 361 캐비닛을 짝지어 쓰는 베이스 앰프 시스템이다."
+  },
+  "acoustic-361": {
+   "name": "Acoustic 361 cabinet",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Acoustic Control Corp.",
+   "desc": "18인치 스피커 하나를 폴디드 혼 구조에 넣고 파워 앰프를 내장한 캐비닛이다."
+  },
+  "rickenbacker-4001": {
+   "name": "Rickenbacker 4001",
+   "cat": "bass",
+   "color": "#111111",
+   "maker": "Rickenbacker · 1961년 출시",
+   "desc": "넥 스루 구조와 두 개의 싱글 코일 픽업, 스테레오 출력(Rick-O-Sound)을 갖춘 베이스다."
+  },
+  "ampeg-svt": {
+   "name": "Ampeg SVT",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Ampeg · 1969년 출시",
+   "desc": "300W 진공관 베이스 헤드로, 8x10 캐비닛과 함께 록 베이스 앰프의 표준이 됐다."
+  },
+  "sunn-215": {
+   "name": "Sunn 2x15 bass cabinet",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Sunn · 1970년대",
+   "desc": "15인치 스피커 2개를 넣은 Sunn 베이스 캐비닛이다."
+  },
+  "fender-jazz-bass": {
+   "name": "Fender Jazz Bass",
+   "cat": "bass",
+   "color": "#6b3a1a",
+   "maker": "Fender · 1960년 출시",
+   "desc": "가는 넥과 싱글 코일 픽업 두 개를 단 베이스로, 프레시전보다 밝고 중음역이 두드러진다."
+  },
+  "trace-elliot-gp12-smx": {
+   "name": "Trace Elliot GP12 SMX",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Trace Elliot(영국) · 1990년대",
+   "desc": "12밴드 그래픽 EQ를 갖춘 랙형 베이스 프리앰프다."
+  },
+  "tech21-di-2112": {
+   "name": "Tech 21 SansAmp Geddy Lee DI-2112",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Tech 21 · 2010년대",
+   "desc": "게디 리와 함께 만든 SansAmp 시그니처 아날로그 프리앰프·DI다."
+  },
+  "squire-rm1999": {
+   "name": "Rickenbacker RM1999 (Chris Squire)",
+   "cat": "bass",
+   "color": "#f2efe6",
+   "maker": "Rickenbacker · 1964 (Rose Morris 수입)",
+   "desc": "영국 로즈 모리스가 수입한 4001 계열 수출형으로, 스콰이어가 스테레오 출력으로 개조해 평생 썼다."
+  },
+  "urei-compressor": {
+   "name": "UREI compressor",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "UREI · 1970년대",
+   "desc": "프로듀서 에디 오퍼드가 예스 초기 앨범에서 베이스에 건 컴프레서다. 정확한 모델은 확인되지 않았다."
+  },
+  "marshall-super-bass": {
+   "name": "Marshall Super Bass 100W",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1967년 무렵 출시",
+   "desc": "슈퍼 리드와 같은 구조를 베이스용으로 조정한 100W 진공관 헤드다."
+  },
+  "laney-supergroup": {
+   "name": "Laney Supergroup LA100BL",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Laney(영국) · 1960년대 후반",
+   "desc": "블랙 사바스 초기 앨범에서 기저 버틀러와 토니 아이오미가 함께 쓴 100W 진공관 헤드다."
+  },
+  "park-4x12": {
+   "name": "Park 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Park(마샬 계열) · 1960년대",
+   "desc": "짐 마샬이 별도 브랜드로 만든 Park의 12인치 4발 캐비닛이다."
+  },
+  "alectron-preamp": {
+   "name": "Alectron preamp (custom)",
+   "cat": "rack",
+   "color": "#2a2a2a",
+   "maker": "Alectron · 1980년대 맞춤 제작",
+   "desc": "스티브 해리스의 1980년대 톤의 바탕이 된 맞춤 제작 프리앰프다."
+  },
+  "marshall-4x12-ev": {
+   "name": "Marshall 800-series 4x12 (EVM 12L)",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 개조",
+   "desc": "기타용 마샬 4x12를 보강하고 일렉트로보이스 EVM 12L 스피커를 넣어 베이스용으로 쓰는 캐비닛이다."
+  },
+  "cornish-selector": {
+   "name": "Cornish custom selector",
+   "cat": "pedal",
+   "color": "#2a2a2a",
+   "maker": "Pete Cornish · 맞춤 제작",
+   "desc": "여러 베이스 중 쓸 악기를 고르고 게인을 맞춰 주는 맞춤 셀렉터다."
+  },
+  "hiwatt-nca108": {
+   "name": "Hiwatt NCA108 preamp",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Hiwatt · 랙 개조",
+   "desc": "Mark Dunn이 랙 장착형으로 다시 만든 하이와트 프리앰프다."
+  },
+  "tech21-sh1": {
+   "name": "Tech 21 SansAmp SH1 Steve Harris",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Tech 21",
+   "desc": "스티브 해리스의 1980년대 톤을 바탕으로 만든 SansAmp 시그니처 프리앰프·DI다."
+  },
+  "cambridge-audio-sr707": {
+   "name": "Cambridge Audio SR707",
+   "cat": "rack",
+   "color": "#c0c0c0",
+   "maker": "Cambridge Audio",
+   "desc": "아이언 메이든 투어 rig에서 해리스의 캐비닛을 구동하는 파워 앰프다."
+  },
+  "morley-power-wah-fuzz": {
+   "name": "Morley Power Wah Fuzz",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Morley · 1970년대",
+   "desc": "광학식 와와와 퍼즈를 한 대에 담은 크롬 마감 페달이다."
+  },
+  "morley-power-wah-boost": {
+   "name": "Morley Power Wah Boost",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Morley · 1970년대",
+   "desc": "광학식 와와에 부스트 회로를 더한 크롬 마감 페달이다."
+  },
+  "bigmuff": {
+   "name": "Electro-Harmonix Big Muff Pi",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Electro-Harmonix",
+   "desc": "두텁고 서스테인이 긴 퍼즈 페달이다."
+  },
+  "aria-pro-ii-sb1000": {
+   "name": "Aria Pro II SB-1000",
+   "cat": "bass",
+   "color": "#111111",
+   "maker": "Aria(일본) · 1979년 출시",
+   "desc": "넥 스루 구조와 액티브 회로를 갖춘 일본산 베이스로, 클리프 버튼의 후기 주력이었다."
+  },
+  "flea-1961-jazz-bass": {
+   "name": "Fender Jazz Bass 1961 Shell Pink (Flea)",
+   "cat": "bass",
+   "color": "#e9b7b0",
+   "maker": "Fender · 1961",
+   "desc": "플리의 셸 핑크 재즈 베이스로, 펜더 플리 시그니처 재즈 베이스의 원형이다."
+  },
+  "modulus-flea-bass": {
+   "name": "Modulus Flea Bass",
+   "cat": "bass",
+   "color": "#2a2a2a",
+   "maker": "Modulus Guitars · 1990년대 후반~",
+   "desc": "스팅레이를 바탕으로 한 그래파이트 넥의 플리 시그니처 베이스다."
+  },
+  "malekko-bassmaster": {
+   "name": "Malekko Bassmaster",
+   "cat": "pedal",
+   "color": "#d0d0d0",
+   "maker": "Malekko",
+   "desc": "베이스용 퍼즈·디스토션 페달이다."
+  },
+  "mxr-micro-amp": {
+   "name": "MXR Micro Amp",
+   "cat": "pedal",
+   "color": "#e8e8e8",
+   "maker": "MXR",
+   "desc": "음색을 크게 바꾸지 않고 신호를 키우는 클린 부스트 페달이다."
+  },
+  "ehx-qtron": {
+   "name": "Electro-Harmonix Q-Tron",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Electro-Harmonix",
+   "desc": "뮤트론 III 설계자 마이크 바이겔이 설계에 참여한 엔벨로프 필터 페달이다."
+  },
+  "moog-mf103": {
+   "name": "Moogerfooger MF-103 12-Stage Phaser",
+   "cat": "pedal",
+   "color": "#6b4a2a",
+   "maker": "Moog",
+   "desc": "나무 측판을 두른 무그의 아날로그 12단 페이저다."
+  },
+  "gk-2001rb": {
+   "name": "Gallien-Krueger 2001RB",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Gallien-Krueger",
+   "desc": "바이앰핑 기능을 갖춘 고출력 솔리드 스테이트 베이스 헤드다."
+  },
+  "gk-410": {
+   "name": "Gallien-Krueger 410 cabinet",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Gallien-Krueger",
+   "desc": "10인치 스피커 4개를 넣은 베이스 캐비닛이다."
+  },
+  "gk-115": {
+   "name": "Gallien-Krueger 115 cabinet",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Gallien-Krueger",
+   "desc": "15인치 스피커 1개를 넣은 베이스 캐비닛이다."
+  },
+  "carl-thompson-4-string": {
+   "name": "Carl Thompson 4-string",
+   "cat": "bass",
+   "color": "#8a5a2b",
+   "maker": "Carl Thompson(뉴욕) · 수제",
+   "desc": "여러 목재를 겹친 칼 톰슨의 수제 베이스로, 클레이풀의 것은 원래 피콜로 베이스였다고 한다."
+  },
+  "claypool-rainbow-bass": {
+   "name": "Carl Thompson \"Rainbow\" 6-string fretless",
+   "cat": "bass",
+   "color": "#a0522d",
+   "maker": "Carl Thompson · 수제",
+   "desc": "월넛·메이플·파두크·퍼플하트 등을 겹쳐 무지개처럼 보이는 6현 프렛리스다."
+  },
+  "mesa-bass-400-plus": {
+   "name": "Mesa/Boogie Bass 400+",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie · 1980년대 후반",
+   "desc": "진공관 12개를 쓴 고출력 올튜브 베이스 헤드다."
+  },
+  "mesa-diesel-215": {
+   "name": "Mesa/Boogie Diesel 2x15",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie",
+   "desc": "15인치 스피커 2개를 넣은 베이스 캐비닛이다."
+  },
+  "maloney-pachyderm": {
+   "name": "Dan Maloney Pachyderm",
+   "cat": "bass",
+   "color": "#6b5a4a",
+   "maker": "Dan Maloney · 2010년대",
+   "desc": "클레이풀과 루시어 댄 말로니가 함께 설계한 베이스로, 볼륨 노브 하나만 있다."
+  },
+  "wooten-1983-fodera": {
+   "name": "Fodera Monarch Deluxe 1983 (Victor Wooten)",
+   "cat": "bass",
+   "color": "#8a5a2b",
+   "maker": "Fodera(뉴욕) · 1983",
+   "desc": "EMG 픽업과 케일러 트레몰로를 단 빅터 우튼의 대표 베이스다."
+  },
+  "fodera-yin-yang": {
+   "name": "Fodera Yin Yang",
+   "cat": "bass",
+   "color": "#d8c8a8",
+   "maker": "Fodera",
+   "desc": "상판에 음양 문양을 새긴 빅터 우튼 시그니처 베이스다."
+  },
+  "hartke-lh1000": {
+   "name": "Hartke LH1000",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Hartke",
+   "desc": "진공관 프리앰프와 1000W 파워부를 갖춘 베이스 헤드다."
+  },
+  "hartke-hydrive-410": {
+   "name": "Hartke HyDrive 410",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Hartke",
+   "desc": "종이와 알루미늄을 합친 하이브리드 콘 10인치 스피커 4개를 넣은 캐비닛이다."
+  },
+  "hartke-hydrive-115": {
+   "name": "Hartke HyDrive 115",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Hartke",
+   "desc": "하이브리드 콘 15인치 스피커 1개를 넣은 캐비닛이다."
+  },
+  "hartke-ha5500": {
+   "name": "Hartke HA5500",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Hartke",
+   "desc": "진공관·솔리드 스테이트 프리앰프를 섞어 쓸 수 있는 베이스 헤드다."
+  },
+  "miller-1977-jazz-bass": {
+   "name": "Fender Jazz Bass 1977 (Marcus Miller)",
+   "cat": "bass",
+   "color": "#e8dcc0",
+   "maker": "Fender · 1977",
+   "desc": "애시 바디와 메이플 지판의 1977년형 재즈 베이스로, 액티브 프리앰프를 달아 펜더 시그니처의 원형이 됐다."
+  },
+  "direct-box": {
+   "name": "Studio DI box",
+   "cat": "other",
+   "color": "#5a5a5a",
+   "maker": "스튜디오 장비 · 모델 미상",
+   "desc": "베이스 신호를 앰프 없이 믹싱 콘솔에 직접 보내는 다이렉트 박스다."
+  },
+  "clarke-alembic": {
+   "name": "Alembic bass (Stanley Clarke)",
+   "cat": "bass",
+   "color": "#8a5a2b",
+   "maker": "Alembic · 1970년대 맞춤 제작",
+   "desc": "1970년대 초부터 스탠리 클라크를 위해 만든 액티브 회로 일렘빅 베이스다. 1988년 시그니처 모델로 이어졌다."
+  },
+  "carl-thompson-piccolo-bass": {
+   "name": "Carl Thompson piccolo bass",
+   "cat": "bass",
+   "color": "#8a5a2b",
+   "maker": "Carl Thompson · 1970년대",
+   "desc": "일반 베이스보다 한 옥타브 높게 조율하는 피콜로 베이스다."
+  },
+  "eventide-instant-flanger": {
+   "name": "Eventide Instant Flanger",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Eventide · 1970년대",
+   "desc": "테이프 플랜징을 전자적으로 재현한 랙형 이펙터다."
+  },
+  "bootsy-space-bass": {
+   "name": "Space Bass (Bootsy Collins)",
+   "cat": "bass",
+   "color": "#c0c0c0",
+   "maker": "Larry Pless(Gus Zoppi Music) · 1975",
+   "desc": "부치 콜린스가 직접 디자인한 별 모양 베이스로, 마호가니 바디와 메이플 넥, 듀얼 출력을 갖췄다."
+  },
+  "mutron-iii": {
+   "name": "Musitronics Mu-Tron III",
+   "cat": "pedal",
+   "color": "#2a4a7a",
+   "maker": "Musitronics · 1972년 출시",
+   "desc": "마이크 바이겔이 만든 엔벨로프 필터로, 연주 세기에 따라 필터가 열리는 '꽉꽉' 소리를 낸다."
+  },
+  "palladino-1979-stingray-fretless": {
+   "name": "Music Man StingRay 1979 fretless (Pino Palladino)",
+   "cat": "bass",
+   "color": "#7a3b1c",
+   "maker": "Music Man · 1979",
+   "desc": "피노 팔라디노가 1980년대 프렛리스 소리를 낸 베이스로, 뮤직맨 시그니처 모델의 원형이다."
+  },
+  "palladino-1963-precision": {
+   "name": "Fender Precision Bass 1963 (Pino Palladino)",
+   "cat": "bass",
+   "color": "#6b3a1a",
+   "maker": "Fender · 1963",
+   "desc": "선버스트 1963년형 프레시전으로, 굵은 플랫와운드와 폼 뮤트로 디안젤로 'Voodoo'를 녹음했다."
+  },
+  "selmer-treble-n-bass": {
+   "name": "Selmer Treble 'n' Bass",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Selmer(영국) · 1960년대",
+   "desc": "레미가 호크윈드 시절 쓴 영국 셀머의 진공관 헤드다."
+  },
+  "marshall-murder-one": {
+   "name": "Marshall Super Bass Mk2 \"Murder One\"",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1976",
+   "desc": "레미가 오래 쓴 개조 슈퍼 베이스 헤드로, 마샬 1992LEM 시그니처의 바탕이 됐다."
+  },
+  "marshall-4x15": {
+   "name": "Marshall 4x15",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Marshall",
+   "desc": "15인치 스피커 4개를 넣은 마샬 베이스 캐비닛이다."
+  },
+  "thundercat-ibanez-custom-6": {
+   "name": "Ibanez LA Custom Shop 6-string (Thundercat)",
+   "cat": "bass",
+   "color": "#8a1a1a",
+   "maker": "Ibanez LA Custom Shop · 2012",
+   "desc": "아트코어 계열을 바탕으로 썬더캣을 위해 만든 할로우 바디 6현 베이스다."
+  },
+  "thundercat-the-crow": {
+   "name": "Ibanez \"The Crow\" 6-string (Thundercat)",
+   "cat": "bass",
+   "color": "#111111",
+   "maker": "Ibanez · 2020년대",
+   "desc": "'Distracted' 투어를 위해 무광 검정으로 만든 썬더캣의 6현 베이스다."
+  },
+  "moog-mf101": {
+   "name": "Moogerfooger MF-101 Lowpass Filter",
+   "cat": "pedal",
+   "color": "#6b4a2a",
+   "maker": "Moog",
+   "desc": "무그 신디사이저의 래더 필터를 페달로 옮긴 아날로그 로우패스 필터다."
+  },
+  "boss-ch1": {
+   "name": "Boss CH-1 Super Chorus",
+   "cat": "pedal",
+   "color": "#4a8ad0",
+   "maker": "Boss · 1989년 출시",
+   "desc": "스테레오 출력을 갖춘 하늘색 코러스 페달이다."
+  },
+  "digitech-whammy": {
+   "name": "DigiTech Whammy",
+   "cat": "pedal",
+   "color": "#b01a1a",
+   "maker": "DigiTech",
+   "desc": "익스프레션 페달로 음정을 실시간으로 올리고 내리는 피치 시프터다."
+  },
+  "ebs-dphaser": {
+   "name": "EBS DPhaser",
+   "cat": "pedal",
+   "color": "#d0d0d0",
+   "maker": "EBS(스웨덴)",
+   "desc": "엔벨로프로도 움직일 수 있는 베이스용 페이저다."
+  },
+  "aguilar-db751": {
+   "name": "Aguilar DB 751",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Aguilar",
+   "desc": "진공관 프리앰프와 MOSFET 파워부를 결합한 975W 베이스 헤드다."
+  },
+  "ampeg-svt-2pro": {
+   "name": "Ampeg SVT-2PRO",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Ampeg · 1990년대",
+   "desc": "랙 마운트형 올튜브 300W 베이스 헤드다."
+  },
+  "ampeg-svt-810e": {
+   "name": "Ampeg SVT-810E",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Ampeg",
+   "desc": "10인치 스피커 8개를 넣은 대형 베이스 캐비닛이다."
+  },
+  "ampeg-svt-410": {
+   "name": "Ampeg 4x10 cabinet",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Ampeg",
+   "desc": "10인치 스피커 4개를 넣은 앰페그 베이스 캐비닛이다."
+  },
+  "fender-jazz-bass-special": {
+   "name": "Fender Jazz Bass Special",
+   "cat": "bass",
+   "color": "#f2efe6",
+   "maker": "Fender Japan · 1980년대",
+   "desc": "프레시전 바디에 P·J 픽업을 단 1980년대 모델로, 더프의 것은 펄 화이트였다."
+  },
+  "gk-head": {
+   "name": "Gallien-Krueger bass amp",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Gallien-Krueger · 1980년대",
+   "desc": "더프가 'Appetite' 시기에 썼다고 말한 갈리엔-크루거 앰프다. 정확한 모델은 확인되지 않았다."
+  },
+  "mxr-distortion-plus": {
+   "name": "MXR Distortion+",
+   "cat": "pedal",
+   "color": "#e8c020",
+   "maker": "MXR · 1970년대",
+   "desc": "노란색 케이스의 단순한 디스토션 페달이다."
+  },
+  "laney-pro-bass": {
+   "name": "Laney Pro-Bass",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Laney(영국)",
+   "desc": "노보셀릭이 'Bleach' 시기에 쓴 레이니 베이스 헤드다."
+  },
+  "peavey-215": {
+   "name": "Peavey 2x15",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Peavey",
+   "desc": "15인치 스피커 2개를 넣은 피비 베이스 캐비닛이다."
+  },
+  "gibson-ripper": {
+   "name": "Gibson Ripper",
+   "cat": "bass",
+   "color": "#e0c89a",
+   "maker": "Gibson · 1973년 출시",
+   "desc": "롱 스케일 메이플 바디에 험버커 두 개를 단 1970년대 깁슨 베이스다."
+  },
+  "ampeg-svt-400t": {
+   "name": "Ampeg SVT-400T",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Ampeg · 1980년대 후반",
+   "desc": "스테레오 200W x 2 출력의 솔리드 스테이트 베이스 헤드다."
+  },
+  "gibson-eb-2": {
+   "name": "Gibson EB-2",
+   "cat": "bass",
+   "color": "#7a9ab8",
+   "maker": "Gibson · 1958년 출시",
+   "desc": "ES-335 모양의 세미 할로우 쇼트 스케일 베이스로, 노보셀릭의 것은 펠햄 블루였다."
+  },
+  "gk-800rb": {
+   "name": "Gallien-Krueger 800RB",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Gallien-Krueger · 1980년대",
+   "desc": "저음과 고음을 나눠 출력할 수 있는 솔리드 스테이트 베이스 헤드다."
+  },
+  "guild-b30e": {
+   "name": "Guild B-30E",
+   "cat": "acoustic",
+   "color": "#c89a5a",
+   "maker": "Guild",
+   "desc": "점보 바디에 픽업을 단 어쿠스틱 베이스 기타다."
+  },
+  "sadowsky-verdine-white": {
+   "name": "Sadowsky Verdine White Signature",
+   "cat": "bass",
+   "color": "#f2efe6",
+   "maker": "Sadowsky",
+   "desc": "버딘 화이트와 함께 설계한 사도스키 시그니처 베이스다."
+  },
+  "yamaha-attitude": {
+   "name": "Yamaha Attitude Limited (Billy Sheehan)",
+   "cat": "bass",
+   "color": "#c01a1a",
+   "maker": "Yamaha · 1990년 첫 출시",
+   "desc": "빌리 시헌 시그니처로, 픽업마다 출력이 따로 있어 신호를 나눠 앰프에 보낼 수 있다."
+  },
+  "pearce-bc1": {
+   "name": "Pearce BC1",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Pearce · 1980년대",
+   "desc": "시헌이 디스토션과 클린 양쪽에 쓰는 랙형 프리앰프로, 단종돼 몇 대만 남았다고 한다."
+  },
+  "jaydee-supernatural": {
+   "name": "Jaydee Supernatural",
+   "cat": "bass",
+   "color": "#8a5a2b",
+   "maker": "Jaydee(영국) · 1980년대 초",
+   "desc": "마크 킹이 레벨 42 초기 4년간 쓴 영국제 수제 베이스다."
+  },
+  "king-alembic-signature": {
+   "name": "Alembic Mark King Signature",
+   "cat": "bass",
+   "color": "#7a3b1c",
+   "maker": "Alembic · 1980년대",
+   "desc": "코코볼로와 플레임 메이플로 만든 마크 킹 시그니처 일렘빅이다."
+  },
+  "propert-southpaw-5": {
+   "name": "Simon Propert South Paw 5-string fretless",
+   "cat": "bass",
+   "color": "#8a5a2b",
+   "maker": "Simon Propert · 맞춤 제작",
+   "desc": "바르톨리니 5현 픽업을 단 에스페란자 스폴딩의 맞춤 프렛리스 베이스다."
+  },
+  "ampeg-svt-4pro": {
+   "name": "Ampeg SVT-4PRO",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Ampeg",
+   "desc": "진공관 프리앰프와 MOSFET 파워부를 갖춘 랙형 베이스 헤드다."
+  },
+  "ampeg-pn-410hlf": {
+   "name": "Ampeg PN-410HLF",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Ampeg",
+   "desc": "네오디뮴 10인치 스피커 4개를 넣은 경량 캐비닛이다."
+  },
+  "fender-jaco-fretless-jazz": {
+   "name": "Fender Jaco Pastorius Jazz Bass (fretless)",
+   "cat": "bass",
+   "color": "#6b3a1a",
+   "maker": "Fender",
+   "desc": "자코 패스토리어스의 프렛리스 재즈 베이스를 재현한 시그니처 모델이다."
+  },
+  "shen-travel-bass": {
+   "name": "Shen travel upright bass",
+   "cat": "bass",
+   "color": "#9a5a2a",
+   "maker": "Shen",
+   "desc": "투어용으로 분해·운반이 쉬운 업라이트 베이스다."
+  },
+  "radial-di": {
+   "name": "Radial DI",
+   "cat": "other",
+   "color": "#2a5aa0",
+   "maker": "Radial Engineering · 모델 미상",
+   "desc": "악기 신호를 콘솔로 보내는 래디얼의 다이렉트 박스다."
+  },
+  "dpa-4099": {
+   "name": "DPA 4099",
+   "cat": "mic",
+   "color": "#1a1a1a",
+   "maker": "DPA(덴마크)",
+   "desc": "악기에 클립으로 고정하는 초지향성 콘덴서 마이크다."
+  },
+  "avalon-u5": {
+   "name": "Avalon U5",
+   "cat": "other",
+   "color": "#c0c0c0",
+   "maker": "Avalon Design",
+   "desc": "베이스 녹음에 자주 쓰이는 클래스 A 액티브 DI·프리앰프다."
+  },
+  "beyer-m88": {
+   "name": "Beyerdynamic M 88",
+   "cat": "mic",
+   "color": "#1a1a1a",
+   "maker": "Beyerdynamic(독일)",
+   "desc": "저음 응답이 좋은 하이퍼카디오이드 다이내믹 마이크다."
+  },
+  "warwick-streamer-trujillo": {
+   "name": "Warwick Streamer (Robert Trujillo)",
+   "cat": "bass",
+   "color": "#2a4a8a",
+   "maker": "Warwick(독일)",
+   "desc": "로버트 트루히요가 메탈리카에서 주로 쓰는 워윅 스트리머 4·5현 베이스다."
+  },
+  "tech21-sansamp-bdi": {
+   "name": "Tech 21 SansAmp Bass Driver DI",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Tech 21",
+   "desc": "앰프 시뮬레이션과 DI 출력을 겸하는 아날로그 베이스 프리앰프 페달이다."
+  },
+  "boss-oc2": {
+   "name": "Boss OC-2 Octave",
+   "cat": "pedal",
+   "color": "#2a4ab0",
+   "maker": "Boss · 1982년 출시",
+   "desc": "원음 아래로 한 옥타브, 두 옥타브 음을 더하는 옥타버다."
+  },
+  "mesa-dual-rectifier-rack": {
+   "name": "Mesa/Boogie Dual Rectifier (rackmount)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie",
+   "desc": "고게인 기타 헤드로, 베이스의 디스토션 성분만 따로 만드는 데 쓰였다."
+  },
+  "ampeg-svt-cab": {
+   "name": "Ampeg SVT cabinet",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Ampeg · 모델 미상",
+   "desc": "SVT 헤드와 짝을 이루는 앰페그 베이스 캐비닛이다. 자료에 정확한 모델은 나오지 않는다."
+  },
+  "sunn-cab": {
+   "name": "Sunn bass cabinet",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Sunn · 1970년대",
+   "desc": "1970년대 미국 Sunn의 베이스 캐비닛이다. 자료에 정확한 모델은 나오지 않는다."
+  }
+ }
+}

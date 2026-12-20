@@ -1,0 +1,246 @@
+{
+ "part": "mixed",
+ "country": "jp",
+ "artists": [
+  {
+   "name": "Masami Tsuchiya",
+   "ja": "土屋昌巳",
+   "part": "guitar",
+   "band": "一風堂",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akira Takasaki",
+   "ja": "高崎晃",
+   "part": "guitar",
+   "band": "LOUDNESS",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Masayoshi Yamashita",
+   "ja": "山下昌良",
+   "part": "bass",
+   "band": "LOUDNESS",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Munetaka Higuchi",
+   "ja": "樋口宗孝",
+   "part": "drums",
+   "band": "LOUDNESS",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tomoyasu Hotei",
+   "ja": "布袋寅泰",
+   "part": "guitar",
+   "band": "BOØWY / COMPLEX / ソロ",
+   "era": "1980s",
+   "source": "famous band (ギター・マガジン「ニッポンの偉大なギタリスト100」1位)"
+  },
+  {
+   "name": "Tsunematsu Matsui",
+   "ja": "松井常松",
+   "part": "bass",
+   "band": "BOØWY",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Makoto Takahashi",
+   "ja": "高橋まこと",
+   "part": "drums",
+   "band": "BOØWY",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tetsuya Komuro",
+   "ja": "小室哲哉",
+   "part": "keys",
+   "band": "TM NETWORK",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Michiya Haruhata",
+   "ja": "春畑道哉",
+   "part": "guitar",
+   "band": "TUBE",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tak Matsumoto",
+   "ja": "松本孝弘",
+   "part": "guitar",
+   "band": "B'z",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hide",
+   "ja": "hide (松本秀人)",
+   "part": "guitar",
+   "band": "X JAPAN",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Pata",
+   "ja": "PATA (石塚智昭)",
+   "part": "guitar",
+   "band": "X JAPAN",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Taiji",
+   "ja": "TAIJI (沢田泰司)",
+   "part": "bass",
+   "band": "X JAPAN",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yoshiki",
+   "ja": "YOSHIKI (林佳樹)",
+   "part": "drums",
+   "band": "X JAPAN",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Heath",
+   "ja": "HEATH (森江博)",
+   "part": "bass",
+   "band": "X JAPAN",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Sugizo",
+   "ja": "SUGIZO",
+   "part": "guitar",
+   "band": "LUNA SEA",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Inoran",
+   "ja": "INORAN",
+   "part": "guitar",
+   "band": "LUNA SEA",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "J",
+   "ja": "J (小野瀬潤)",
+   "part": "bass",
+   "band": "LUNA SEA",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Shinya",
+   "ja": "真矢",
+   "part": "drums",
+   "band": "LUNA SEA",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ken",
+   "ja": "ken (北村健)",
+   "part": "guitar",
+   "band": "L'Arc~en~Ciel",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tetsuya",
+   "ja": "tetsuya (小林哲也)",
+   "part": "bass",
+   "band": "L'Arc~en~Ciel",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yukihiro",
+   "ja": "yukihiro (淡路幸宏)",
+   "part": "drums",
+   "band": "L'Arc~en~Ciel",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takuro",
+   "ja": "TAKURO",
+   "part": "guitar",
+   "band": "GLAY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hisashi",
+   "ja": "HISASHI",
+   "part": "guitar",
+   "band": "GLAY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Jiro",
+   "ja": "JIRO",
+   "part": "bass",
+   "band": "GLAY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Emma",
+   "ja": "EMMA (菊地英昭)",
+   "part": "guitar",
+   "band": "THE YELLOW MONKEY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Heesey",
+   "ja": "HEESEY (廣瀬洋一)",
+   "part": "bass",
+   "band": "THE YELLOW MONKEY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Annie",
+   "ja": "ANNIE (菊地英二)",
+   "part": "drums",
+   "band": "THE YELLOW MONKEY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tetsuya Miwa",
+   "ja": "三輪テツヤ",
+   "part": "guitar",
+   "band": "スピッツ",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akihiro Tamura",
+   "ja": "田村明浩",
+   "part": "bass",
+   "band": "スピッツ",
+   "era": "1990s",
+   "source": "famous band"
+  }
+ ]
+}

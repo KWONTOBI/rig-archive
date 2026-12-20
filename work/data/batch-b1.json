@@ -1,0 +1,1691 @@
+{
+ "artists": [
+  {
+   "id": "charles-mingus",
+   "name": "Charles Mingus",
+   "ko": "찰스 밍거스",
+   "alias": [
+    "mingus",
+    "밍거스",
+    "charles mingus jazz workshop",
+    "재즈 워크숍"
+   ],
+   "role": "더블 베이스 · 재즈 작곡가·밴드리더",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #2",
+   "blurb": "더블 베이스 연주자이자 작곡가로, 1950~70년대 자신의 재즈 워크숍 밴드를 이끌었다.",
+   "eras": [
+    {
+     "title": "Jazz at Massey Hall",
+     "kind": "live",
+     "from": 1953,
+     "to": 1953,
+     "where": "캐나다 토론토 매시 홀 · 1953년 5월 15일",
+     "note": "길레스피·파커·파월·로치와 함께한 공연이다. 녹음에서 베이스가 거의 들리지 않아 밍거스가 뉴욕에서 베이스 파트를 다시 오버더빙했다. 이 공연에서 쓴 악기의 제작자는 기록에서 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Mingus Ah Um",
+     "kind": "studio",
+     "from": 1959,
+     "to": 1959,
+     "where": "뉴욕 컬럼비아 30번가 스튜디오 · 1959년 5월 5일·12일",
+     "note": "위키백과는 밍거스가 경력 대부분 동안 독일 제작자 에른스트 하인리히 로트가 1927년에 만든 베이스를 썼다고 적고 있으나, 이 앨범과 특정해 연결한 기록은 없다.",
+     "chain": [
+      "mingus-roth-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Black Saint and the Sinner Lady",
+     "kind": "studio",
+     "from": 1963,
+     "to": 1963,
+     "where": "뉴욕 애틀랜틱 스튜디오 · 1963년 1월 20일",
+     "note": "밍거스는 더블 베이스와 피아노를 맡았다. 악기는 경력 대부분 쓴 로트 베이스로 전해지지만 세션 기록으로 확인된 것은 아니다.",
+     "chain": [
+      "mingus-roth-bass"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Charles Mingus (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Charles_Mingus"
+    },
+    {
+     "title": "Mingus Ah Um (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mingus_Ah_Um"
+    },
+    {
+     "title": "The Black Saint and the Sinner Lady (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/The_Black_Saint_and_the_Sinner_Lady"
+    },
+    {
+     "title": "Charles Mingus's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/charles-mingus"
+    }
+   ]
+  },
+  {
+   "id": "ron-carter",
+   "name": "Ron Carter",
+   "ko": "론 카터",
+   "alias": [
+    "ron carter",
+    "카터",
+    "miles davis quintet",
+    "마일스 데이비스 퀸텟"
+   ],
+   "role": "더블 베이스 · 마일스 데이비스 퀸텟, 세션",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #10",
+   "blurb": "1963~1968년 마일스 데이비스 2기 퀸텟에서 활동한 더블 베이스 연주자로, 수많은 재즈 녹음에 참여했다.",
+   "eras": [
+    {
+     "title": "E.S.P. (Miles Davis)",
+     "kind": "studio",
+     "from": 1965,
+     "to": 1965,
+     "where": "로스앤젤레스 컬럼비아 할리우드 스튜디오 · 1965년 1월 20~22일",
+     "note": "퀸텟 정규 멤버만으로 녹음한 첫 앨범으로, 카터의 곡 세 곡이 실렸다. 사용한 베이스의 제작자는 자료에서 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "뉴욕 클럽 공연·클리닉 (2000년대)",
+     "kind": "live",
+     "from": 2005,
+     "to": 2007,
+     "where": "뉴욕",
+     "note": "2005년 데이비드 게이지 베이스 숍 클리닉에서 Clarus 헤드를 썼다는 목격담과, 2007년 Bass Player 기사를 인용해 Acoustic Image Clarus와 Epifani UL-110 캐비닛을 쓴다는 TalkBass 게시물이 있다. 2000년대 이후로는 더블 베이스만 연주한다.",
+     "chain": [
+      "double-bass",
+      "acoustic-image-clarus",
+      "epifani-ul-110"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ron Carter (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Ron_Carter"
+    },
+    {
+     "title": "E.S.P. (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/E.S.P._(Miles_Davis_album)"
+    },
+    {
+     "title": "Ron Carter's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/ron-carter"
+    }
+   ]
+  },
+  {
+   "id": "phil-lesh",
+   "name": "Phil Lesh",
+   "ko": "필 레시",
+   "alias": [
+    "phil lesh",
+    "레시",
+    "grateful dead",
+    "그레이트풀 데드",
+    "phil lesh and friends"
+   ],
+   "role": "베이스 · 그레이트풀 데드",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #11",
+   "blurb": "그레이트풀 데드 창립 멤버로, 즉흥 연주 중심의 베이스 라인으로 알려졌다.",
+   "eras": [
+    {
+     "title": "Wall of Sound (1974 투어)",
+     "kind": "live",
+     "from": 1974,
+     "to": 1974,
+     "where": "1974년 3월 23일 카우 팰리스 데뷔 ~ 10월 윈터랜드",
+     "note": "레시의 베이스는 쿼드러포닉 인코더를 거쳐 줄마다 별도의 채널과 스피커 세트로 나뉘어 출력됐다. 이 시기 사용한 베이스 본체는 자료마다 달라 표시하지 않았다.",
+     "chain": [
+      "grateful-dead-wall-of-sound"
+     ],
+     "other": []
+    },
+    {
+     "title": "Grateful Dead 투어 (1981~1982)",
+     "kind": "live",
+     "from": 1981,
+     "to": 1982,
+     "where": "1981년 12월 26일 ~ 1982년 11월 26일",
+     "note": "밴드가 1981년 10월 28일 구입한 G&L L2000을 61회 공연 동안 단독으로 연주했다고 Equipboard가 정리하고 있다.",
+     "chain": [
+      "gl-l2000"
+     ],
+     "other": []
+    },
+    {
+     "title": "Fare Thee Well",
+     "kind": "live",
+     "from": 2015,
+     "to": 2015,
+     "where": "미국 산타클라라·시카고 · 2015년 6~7월",
+     "note": "Eden WT-800 헤드 두 대를 썼고, 페달보드에는 MXR 베이스 컴프레서·옥타브·코러스·엔벨로프 필터·블로토치, Bearfoot 미니 바이브·모델 H 오버드라이브가 있었다고 한다. 페달 순서와 베이스 모델은 자료에서 확인되지 않는다.",
+     "chain": [
+      "eden-wt800"
+     ],
+     "other": [
+      "mxr-m87-bass-comp",
+      "mxr-m288-bass-octave",
+      "bearfoot-mini-vibe",
+      "bearfoot-model-h",
+      "mxr-m82-bass-envelope",
+      "mxr-m83-bass-chorus",
+      "mxr-m181-bass-blowtorch"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Phil Lesh (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Phil_Lesh"
+    },
+    {
+     "title": "Wall of Sound (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Wall_of_Sound_(Grateful_Dead)"
+    },
+    {
+     "title": "Phil Lesh's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/phil-lesh"
+    }
+   ]
+  },
+  {
+   "id": "willie-dixon",
+   "name": "Willie Dixon",
+   "ko": "윌리 딕슨",
+   "alias": [
+    "willie dixon",
+    "딕슨",
+    "chess records",
+    "체스 레코드"
+   ],
+   "role": "더블 베이스 · 체스 레코드 세션·작곡가",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #12",
+   "blurb": "1950년대 체스 레코드에서 프로듀서·세션 연주자·전속 작곡가로 일한 시카고 블루스의 핵심 인물이다.",
+   "eras": [
+    {
+     "title": "Maybellene (Chuck Berry)",
+     "kind": "studio",
+     "from": 1955,
+     "to": 1955,
+     "where": "시카고 유니버설 레코딩 · 1955년 5월 21일",
+     "note": "척 베리의 데뷔 싱글로, 딕슨이 더블 베이스를 연주했다. 악기 제작자는 기록에서 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Willie Dixon (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Willie_Dixon"
+    },
+    {
+     "title": "Maybellene (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Maybellene"
+    }
+   ]
+  },
+  {
+   "id": "duck-dunn",
+   "name": "Donald \"Duck\" Dunn",
+   "ko": "도널드 '덕' 던",
+   "alias": [
+    "duck dunn",
+    "덕 던",
+    "booker t. & the m.g.'s",
+    "부커 티 앤 더 엠지스",
+    "stax",
+    "스택스",
+    "blues brothers",
+    "블루스 브라더스"
+   ],
+   "role": "베이스 · 부커 티 앤 더 MG's, 스택스 세션",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #15",
+   "blurb": "1965년부터 부커 티 앤 더 MG's의 베이시스트로 스택스 레코드의 수많은 소울 히트에 참여했다.",
+   "eras": [
+    {
+     "title": "Stax 세션 (Respect · Hold On, I'm Comin' · Born Under a Bad Sign)",
+     "kind": "studio",
+     "from": 1965,
+     "to": 1967,
+     "where": "미국 멤피스 스택스 스튜디오",
+     "note": "1960년대에는 로즈우드 지판의 1959년 프레시전 베이스를 썼고, 라벨라 플랫와운드 줄을 굵게 걸었다. B-15 플립톱·Kustom 200 등 앰프 기록은 있으나 특정 녹음과 연결되지는 않는다.",
+     "chain": [
+      "fender-precision-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Blues Brothers",
+     "kind": "live",
+     "from": 1980,
+     "to": 1980,
+     "where": "영화 촬영 및 블루스 브라더스 밴드 공연",
+     "note": "1970년대 초 선버스트 프레시전과, 재즈 베이스 넥을 단 1966년 빨간 프레시전('Jazzision')을 썼다. 가장 잘 알려진 셋업은 앰페그 SVT 헤드와 8x10 캐비닛이지만 이 시기와 직접 연결한 기록은 없다.",
+     "chain": [
+      "fender-precision-bass"
+     ],
+     "other": [
+      "dunn-jazzision"
+     ]
+    },
+    {
+     "title": "Steve Cropper & Duck Dunn 일본 공연",
+     "kind": "live",
+     "from": 2012,
+     "to": 2012,
+     "where": "일본 도쿄 · 2012년 5월",
+     "note": "'Jazzision'을 바탕으로 만든 레이크랜드 시그니처 44-64 커스텀으로 마지막 공연을 했다.",
+     "chain": [
+      "lakland-44-64-dunn"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Donald \"Duck\" Dunn (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Donald_%22Duck%22_Dunn"
+    }
+   ]
+  },
+  {
+   "id": "charlie-haden",
+   "name": "Charlie Haden",
+   "ko": "찰리 헤이든",
+   "alias": [
+    "charlie haden",
+    "헤이든",
+    "liberation music orchestra",
+    "리버레이션 뮤직 오케스트라",
+    "quartet west",
+    "쿼텟 웨스트",
+    "ornette coleman quartet"
+   ],
+   "role": "더블 베이스 · 오넷 콜먼 쿼텟, 리버레이션 뮤직 오케스트라",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #16",
+   "blurb": "오넷 콜먼 쿼텟으로 이름을 알린 더블 베이스 연주자로, 리버레이션 뮤직 오케스트라와 쿼텟 웨스트를 이끌었다.",
+   "eras": [
+    {
+     "title": "The Shape of Jazz to Come (Ornette Coleman)",
+     "kind": "studio",
+     "from": 1959,
+     "to": 1959,
+     "where": "할리우드 라디오 레코더스 · 1959년 5월 22일",
+     "note": "오넷 콜먼 쿼텟의 앨범으로 헤이든이 더블 베이스를 맡았다. 악기 제작자는 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Liberation Music Orchestra",
+     "kind": "studio",
+     "from": 1969,
+     "to": 1969,
+     "where": "뉴욕 저드슨 홀 · 1969년 4월 27~29일",
+     "note": "칼라 블레이가 편곡한 대편성 앨범이다. 사용 악기는 기록에서 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Beyond the Missouri Sky (with Pat Metheny)",
+     "kind": "studio",
+     "from": 1996,
+     "to": 1996,
+     "where": "1996년 말 녹음 · 1997년 발매",
+     "note": "헤이든은 3/4 사이즈와 7/8 사이즈 베이스를 한 대씩 가졌고, 큰 쪽은 19세기 장바티스트 뷔욤 제작이었다고 한다. 이 앨범에서 어느 쪽을 썼는지는 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Charlie Haden (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Charlie_Haden"
+    },
+    {
+     "title": "The Shape of Jazz to Come (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/The_Shape_of_Jazz_to_Come"
+    },
+    {
+     "title": "Liberation Music Orchestra (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Liberation_Music_Orchestra_(album)"
+    }
+   ]
+  },
+  {
+   "id": "robbie-shakespeare",
+   "name": "Robbie Shakespeare",
+   "ko": "로비 셰익스피어",
+   "alias": [
+    "robbie shakespeare",
+    "셰익스피어",
+    "sly and robbie",
+    "슬라이 앤 로비",
+    "black uhuru",
+    "블랙 우후루",
+    "compass point all stars"
+   ],
+   "role": "베이스 · 슬라이 앤 로비",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #17",
+   "blurb": "드러머 슬라이 던바와 '슬라이 앤 로비'로 활동한 자메이카 베이시스트로, 블랙 우후루·피터 토시·그레이스 존스 등의 녹음에 참여했다.",
+   "eras": [
+    {
+     "title": "Sly & Robbie 세션 (Black Uhuru · Peter Tosh · Grace Jones)",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1987,
+     "where": "자메이카 킹스턴·바하마 컴퍼스 포인트 등",
+     "note": "펜더 재즈 베이스가 대부분의 사진에 등장하는 주력 베이스이고, 회프너 500/1은 스튜디오에서 즐겨 쓴 베이스로 알려져 있다. 특정 앨범과 악기를 연결한 기록은 없다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": [
+      "hofner-500-1"
+     ]
+    },
+    {
+     "title": "Sly & Robbie 공연 (2000년대 이후)",
+     "kind": "live",
+     "from": 2001,
+     "to": 2021,
+     "where": "세계 투어",
+     "note": "마크베이스 아티스트 페이지에 SA450·TA503 헤드와 Standard 104HF 캐비닛이 올라 있다. 사용 연도는 명시돼 있지 않아 기간은 대략적이다.",
+     "chain": [
+      "fender-jazz-bass",
+      "markbass-sa450",
+      "markbass-std-104hf"
+     ],
+     "other": [
+      "markbass-ta503"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Robbie Shakespeare (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Robbie_Shakespeare"
+    },
+    {
+     "title": "Robbie Shakespeare's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/robbie-shakespeare"
+    }
+   ]
+  },
+  {
+   "id": "rick-danko",
+   "name": "Rick Danko",
+   "ko": "릭 댄코",
+   "alias": [
+    "rick danko",
+    "댄코",
+    "the band",
+    "더 밴드",
+    "the hawks",
+    "호크스"
+   ],
+   "role": "베이스·보컬 · 더 밴드",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #20",
+   "blurb": "더 밴드의 베이시스트이자 보컬로, 1966년 밥 딜런의 월드 투어에도 참여했다.",
+   "eras": [
+    {
+     "title": "Bob Dylan 1966 World Tour",
+     "kind": "live",
+     "from": 1966,
+     "to": 1966,
+     "where": "북미·호주·유럽 순회",
+     "note": "1960년대 중반 선버스트 펜더 재즈 베이스를 썼다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Music from Big Pink / The Band",
+     "kind": "studio",
+     "from": 1968,
+     "to": 1969,
+     "where": "미국",
+     "note": "같은 선버스트 재즈 베이스를 두 앨범과 우드스톡·와이트섬 페스티벌 등 초기 공연에서 썼다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Stage Fright / Cahoots",
+     "kind": "studio",
+     "from": 1970,
+     "to": 1971,
+     "where": "미국 우드스톡 등",
+     "note": "1969년 말 앰페그가 밴드에 준 프렛리스 AMUB에 프레시전 베이스 픽업을 달아 오랫동안 주력으로 썼다. 모델명은 AUB-1로 표기되기도 한다.",
+     "chain": [
+      "ampeg-amub-1"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Last Waltz",
+     "kind": "live",
+     "from": 1976,
+     "to": 1976,
+     "where": "샌프란시스코 윈터랜드 볼룸 · 1976년 11월 25일",
+     "note": "선버스트 깁슨 리퍼를 썼고, 영상에서 뒤쪽에 앰페그 B-15가 보인다. 평소 즐겨 쓴 앰프는 앰페그 SVT로 알려져 있다.",
+     "chain": [
+      "gibson-ripper",
+      "ampeg-b15"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rick Danko (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Rick_Danko"
+    },
+    {
+     "title": "Rick Danko's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/rick-danko"
+    }
+   ]
+  },
+  {
+   "id": "bill-wyman",
+   "name": "Bill Wyman",
+   "ko": "빌 와이먼",
+   "alias": [
+    "bill wyman",
+    "와이먼",
+    "rolling stones",
+    "롤링 스톤스",
+    "the rolling stones",
+    "rhythm kings"
+   ],
+   "role": "베이스 · 롤링 스톤스",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #23",
+   "blurb": "1962년부터 1993년까지 롤링 스톤스의 베이시스트로 활동했다.",
+   "eras": [
+    {
+     "title": "The Rolling Stones 영국 공연 (1964)",
+     "kind": "live",
+     "from": 1964,
+     "to": 1964,
+     "where": "영국 · 1964년",
+     "note": "1963~1965년(특히 1964년)에 프라무스 스타 베이스를 썼다. 1964년 사진에서 Vox AC100에 베이스를 연결했고, 같은 해 말 공연에서는 Vox Foundation Bass 1x18 캐비닛도 보인다.",
+     "chain": [
+      "framus-star-bass",
+      "vox-ac100"
+     ],
+     "other": [
+      "vox-foundation-bass"
+     ]
+    },
+    {
+     "title": "Brown Sugar (Sticky Fingers)",
+     "kind": "studio",
+     "from": 1969,
+     "to": 1969,
+     "where": "앨라배마 머슬 숄스 사운드 스튜디오 · 1969년 12월",
+     "note": "엔지니어 지미 존슨에 따르면 와이먼은 스튜디오 베이시스트 데이비드 후드의 펜더 베이스맨 셋업으로 연주했다. 이 곡에 쓴 베이스는 확인되지 않는다.",
+     "chain": [
+      "bassman"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Rolling Stones American Tour 1981",
+     "kind": "live",
+     "from": 1981,
+     "to": 1982,
+     "where": "1981년 미국 투어 · 1982년 유럽 투어",
+     "note": "커스텀 쇼트 스케일 스타인버거 XL 베이스를 썼다. 1980년대 말부터는 주로 스타인버거를 썼다.",
+     "chain": [
+      "steinberger-xl"
+     ],
+     "other": []
+    },
+    {
+     "title": "Steel Wheels",
+     "kind": "studio",
+     "from": 1989,
+     "to": 1990,
+     "where": "1989년 녹음 및 1989~1990년 투어",
+     "note": "커스텀 왈 MB4 MIDI 베이스를 녹음과 이어진 투어에서 썼다.",
+     "chain": [
+      "wal-mb4-midi"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bill Wyman (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bill_Wyman"
+    },
+    {
+     "title": "Bill Wyman's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/bill-wyman"
+    }
+   ]
+  },
+  {
+   "id": "cachao",
+   "name": "Israel \"Cachao\" López",
+   "ko": "카차오 (이스라엘 로페스)",
+   "alias": [
+    "cachao",
+    "카차오",
+    "israel lopez",
+    "이스라엘 로페스",
+    "arcaño y sus maravillas"
+   ],
+   "role": "더블 베이스 · 작곡가 (쿠바)",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #26",
+   "blurb": "쿠바의 더블 베이스 연주자이자 작곡가로, 맘보의 원형과 '데스카르가' 잼 세션 녹음으로 알려졌다.",
+   "eras": [
+    {
+     "title": "Cuban Jam Sessions in Miniature (Descargas)",
+     "kind": "studio",
+     "from": 1957,
+     "to": 1957,
+     "where": "쿠바 아바나 · 1957년 (Panart 발매)",
+     "note": "새벽에 연주자들을 모아 녹음한 즉흥 잼 세션이다. 카차오는 1930~1960년 아바나 필하모닉에서도 콘트라베이스를 연주했다. 악기 제작자는 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Master Sessions, Volume 1",
+     "kind": "studio",
+     "from": 1994,
+     "to": 1994,
+     "where": "미국 마이애미 · 1994년 발매",
+     "note": "1992년 마이애미 공연 이후 녹음한 앨범으로 그래미상을 받았다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cachao (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cachao"
+    }
+   ]
+  },
+  {
+   "id": "david-hood",
+   "name": "David Hood",
+   "ko": "데이비드 후드",
+   "alias": [
+    "david hood",
+    "후드",
+    "muscle shoals rhythm section",
+    "머슬 숄스 리듬 섹션",
+    "the swampers",
+    "스웜퍼스"
+   ],
+   "role": "베이스 · 머슬 숄스 리듬 섹션",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #27",
+   "blurb": "머슬 숄스 사운드 스튜디오를 공동 설립한 세션 베이시스트로, 스테이플 싱어스·트래픽 등의 녹음에 참여했다.",
+   "eras": [
+    {
+     "title": "I'll Take You There (The Staple Singers)",
+     "kind": "studio",
+     "from": 1972,
+     "to": 1972,
+     "where": "앨라배마 머슬 숄스 사운드 스튜디오",
+     "note": "후드는 이 곡에 자신의 빈티지 펜더 베이스맨 셋업이 쓰였다고 기억한다. 당시 베이스는 1973년 도난당한 첫 베이스인 1961년 재즈 베이스였던 것으로 보이나 곡 단위 기록은 없다.",
+     "chain": [
+      "fender-jazz-bass",
+      "bassman"
+     ],
+     "other": []
+    },
+    {
+     "title": "Traffic 1973 투어 (On the Road)",
+     "kind": "live",
+     "from": 1973,
+     "to": 1973,
+     "where": "유럽 투어",
+     "note": "1961년 재즈 베이스는 이 투어 도중 도난당했다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "머슬 숄스 세션 (1976~1988)",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1988,
+     "where": "앨라배마 머슬 숄스",
+     "note": "2013년 Bass Player 인터뷰에 따르면 1976년부터 1988년까지 알렘빅 시리즈 I을 많은 세션에서 썼다.",
+     "chain": [
+      "alembic-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Modern Blues (The Waterboys)",
+     "kind": "studio",
+     "from": 2015,
+     "to": 2015,
+     "where": "미국 내슈빌",
+     "note": "레이크랜드 스카이라인 44-60을 주로 썼고 'I Can See Elvis'만 1957년 프레시전으로 녹음했다. GK Fusion 550 헤드와 410RBH 캐비닛, Demeter 진공관 DI가 언급된다.",
+     "chain": [
+      "lakland-skyline-4460",
+      "gk-fusion-550",
+      "gk-410rbh"
+     ],
+     "other": [
+      "fender-precision-bass",
+      "tc-polytune"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "David Hood (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/David_Hood"
+    },
+    {
+     "title": "David Hood's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/david-hood"
+    }
+   ]
+  },
+  {
+   "id": "aston-barrett",
+   "name": "Aston \"Family Man\" Barrett",
+   "ko": "애스턴 '패밀리 맨' 배럿",
+   "alias": [
+    "aston barrett",
+    "family man",
+    "패밀리 맨",
+    "배럿",
+    "the wailers",
+    "더 웨일러스",
+    "bob marley and the wailers",
+    "밥 말리 앤 더 웨일러스"
+   ],
+   "role": "베이스 · 밥 말리 앤 더 웨일러스",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #28",
+   "blurb": "밥 말리 앤 더 웨일러스의 베이시스트이자 편곡자로, 1970년대 레게 베이스 사운드를 만든 인물이다.",
+   "eras": [
+    {
+     "title": "Bob Marley and the Wailers 앨범 (Catch a Fire ~ Confrontation)",
+     "kind": "studio",
+     "from": 1973,
+     "to": 1983,
+     "where": "자메이카 킹스턴 등",
+     "note": "선버스트 펜더 재즈 베이스를 Catch a Fire(1973)부터 Confrontation(1983)까지 거의 모든 웨일러스 앨범에서 썼다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Bob Marley and the Wailers 투어",
+     "kind": "live",
+     "from": 1973,
+     "to": 1980,
+     "where": "세계 투어",
+     "note": "위키백과는 그가 Acoustic 370과 앰페그 SVT를 썼다고 적고 있으나 연도별 구분은 없다.",
+     "chain": [
+      "fender-jazz-bass",
+      "acoustic-370"
+     ],
+     "other": [
+      "ampeg-svt"
+     ]
+    },
+    {
+     "title": "The Wailers 공연 (1990년대 이후)",
+     "kind": "live",
+     "from": 1990,
+     "to": 2012,
+     "where": "세계 투어",
+     "note": "1990년대부터 호너 B-Bass를 라이브에서 썼고, Eden WT-800 헤드와 410XLT 캐비닛, SansAmp를 쓴 기록이 있다.",
+     "chain": [
+      "hohner-b-bass",
+      "eden-wt800",
+      "eden-410"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Aston Barrett (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Aston_Barrett"
+    },
+    {
+     "title": "Aston Barrett's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/aston-barrett"
+    }
+   ]
+  },
+  {
+   "id": "tina-weymouth",
+   "name": "Tina Weymouth",
+   "ko": "티나 웨이머스",
+   "alias": [
+    "tina weymouth",
+    "웨이머스",
+    "talking heads",
+    "토킹 헤즈",
+    "tom tom club",
+    "톰 톰 클럽"
+   ],
+   "role": "베이스 · 토킹 헤즈, 톰 톰 클럽",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #29",
+   "blurb": "토킹 헤즈의 베이시스트이자 남편 크리스 프란츠와 톰 톰 클럽을 결성한 연주자다.",
+   "eras": [
+    {
+     "title": "Talking Heads: 77",
+     "kind": "studio",
+     "from": 1977,
+     "to": 1977,
+     "where": "미국 뉴욕",
+     "note": "초기 토킹 헤즈 공연과 이 앨범에서 펜더 뮤직마스터 베이스를 썼다.",
+     "chain": [
+      "fender-musicmaster-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Stop Making Sense (Speaking in Tongues Tour)",
+     "kind": "live",
+     "from": 1983,
+     "to": 1983,
+     "where": "로스앤젤레스 판테이지스 극장 · 1983년 12월",
+     "note": "1983년 투어 사진에 틸 그린 베이예트-시트론 넥스루 베이스가 보이고, Maxon AF-9 오토 필터와 MXR 플랜저를 썼다고 한다. 이펙터 연결 순서는 확인되지 않는다.",
+     "chain": [
+      "veillette-citron-standard",
+      "maxon-af9",
+      "mxr-flanger"
+     ],
+     "other": []
+    },
+    {
+     "title": "Tom Tom Club 공연 (1988)",
+     "kind": "live",
+     "from": 1988,
+     "to": 1988,
+     "where": "미국",
+     "note": "1988년 인터뷰에서 갈리엔-크루거 400B 앰프와 트레이스 엘리엇 2x15 캐비닛을 쓴다고 말했다. 톰 톰 클럽 라이브에서는 펜더 재즈 베이스를 썼다.",
+     "chain": [
+      "fender-jazz-bass",
+      "gk-400b",
+      "trace-elliot-2x15"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tina Weymouth (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Tina_Weymouth"
+    },
+    {
+     "title": "Tina Weymouth's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/tina-weymouth"
+    },
+    {
+     "title": "Remain in Light (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Remain_in_Light"
+    }
+   ]
+  },
+  {
+   "id": "bob-moore",
+   "name": "Bob Moore",
+   "ko": "밥 무어",
+   "alias": [
+    "bob moore",
+    "밥 무어",
+    "nashville a-team",
+    "내슈빌 a팀"
+   ],
+   "role": "더블 베이스 · 내슈빌 세션",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #30",
+   "blurb": "1950~60년대 내슈빌 'A팀' 세션 연주자로, 엘비스 프레슬리·패치 클라인 등의 녹음에서 더블 베이스를 연주했다.",
+   "eras": [
+    {
+     "title": "Elvis Presley RCA Studio B 세션",
+     "kind": "studio",
+     "from": 1958,
+     "to": 1960,
+     "where": "내슈빌 RCA 스튜디오 B",
+     "note": "1958년 엘비스의 첫 세션에 참여한 뒤 여러 세션에서 연주했다. 악기 제작자는 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Crazy (Patsy Cline)",
+     "kind": "studio",
+     "from": 1961,
+     "to": 1961,
+     "where": "내슈빌 브래들리 스튜디오(퀀셋 헛) · 1961년 8~9월",
+     "note": "오언 브래들리 프로듀스로, 무어가 어쿠스틱 베이스를 맡았고 해럴드 브래들리가 6현 일렉트릭 베이스를 겹쳐 연주했다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bob Moore (musician) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bob_Moore_(musician)"
+    },
+    {
+     "title": "Crazy (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Crazy_(Willie_Nelson_song)"
+    }
+   ]
+  },
+  {
+   "id": "bernard-edwards",
+   "name": "Bernard Edwards",
+   "ko": "버나드 에드워즈",
+   "alias": [
+    "bernard edwards",
+    "에드워즈",
+    "chic",
+    "시크",
+    "나일 로저스"
+   ],
+   "role": "베이스 · 시크",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #31",
+   "blurb": "나일 로저스와 함께 시크를 이끈 베이시스트이자 프로듀서로, 'Good Times' 베이스 라인으로 유명하다.",
+   "eras": [
+    {
+     "title": "Chic",
+     "kind": "studio",
+     "from": 1977,
+     "to": 1977,
+     "where": "미국 뉴욕",
+     "note": "시크의 첫 앨범에서는 펜더 프레시전과 재즈 베이스를 썼다.",
+     "chain": [
+      "fender-precision-bass"
+     ],
+     "other": [
+      "fender-jazz-bass"
+     ]
+    },
+    {
+     "title": "C'est Chic (Le Freak)",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "미국 뉴욕 · 1978년 8월 발매",
+     "note": "뮤직맨 스팅레이를 처음 녹음에 쓴 앨범으로, 녹음할 때는 주로 콘솔에 직접 연결했다. 스팅레이의 날카로운 소리를 줄이려 플랫와운드 줄을 썼다고 알려져 있다.",
+     "chain": [
+      "musicman-stingray",
+      "direct-box"
+     ],
+     "other": []
+    },
+    {
+     "title": "Risqué (Good Times)",
+     "kind": "studio",
+     "from": 1979,
+     "to": 1979,
+     "where": "미국 뉴욕 (파워 스테이션이라는 2차 자료가 있음)",
+     "note": "'Good Times'도 스팅레이로 녹음했다는 데 자료가 일치하지만, 줄이 플랫와운드였는지 오래된 라운드와운드였는지는 증언이 엇갈린다.",
+     "chain": [
+      "musicman-stingray",
+      "direct-box"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Lowlist: Chic's C'est Chic was pure groove genius (Guitar World)",
+     "url": "https://guitarworld.com/features/the-lowlist-chics-cest-chic-was-pure-groove-genius"
+    },
+    {
+     "title": "The 10 most iconic StingRay bass players of all time (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/the-ten-most-iconic-stingray-bass-players-of-all-time/"
+    },
+    {
+     "title": "Bernard Edwards's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/bernard-edwards"
+    },
+    {
+     "title": "Bernard Edwards (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bernard_Edwards"
+    }
+   ]
+  },
+  {
+   "id": "sting",
+   "name": "Sting",
+   "ko": "스팅",
+   "alias": [
+    "sting",
+    "스팅",
+    "the police",
+    "폴리스",
+    "더 폴리스",
+    "gordon sumner",
+    "last exit"
+   ],
+   "role": "베이스·보컬 · 폴리스, 솔로",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #32",
+   "blurb": "폴리스의 베이시스트이자 보컬로, 1985년부터 솔로 활동을 이어 왔다.",
+   "eras": [
+    {
+     "title": "Outlandos d'Amour",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "영국",
+     "note": "1970년 뉴캐슬에서 약 150파운드에 산 1962년형 재즈 베이스가 라스트 엑시트(1974~1977)와 폴리스(1977~1984)의 주력이었다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Reggatta de Blanc",
+     "kind": "studio",
+     "from": 1979,
+     "to": 1980,
+     "where": "영국 · 앨범과 이어진 투어",
+     "note": "1979년 6월 무렵 구한 프렛리스 아이바니즈 뮤지션 베이스를 이 시기 주력으로 썼다(직접 프렛을 뽑았는지, 처음부터 프렛리스였는지는 확인되지 않는다)('Message in a Bottle' 뮤직비디오에도 등장).",
+     "chain": [
+      "ibanez-musician-fretless"
+     ],
+     "other": []
+    },
+    {
+     "title": "Synchronicity Tour",
+     "kind": "live",
+     "from": 1983,
+     "to": 1984,
+     "where": "북미·유럽 등",
+     "note": "스펙터 NS-2가 주력이었다. 보스 CE-2 코러스를 썼고, 앰페그 SVT 외에 크라운 DC-300A 파워 앰프가 베이스의 중고역을 담당했다고 테크가 증언했다. 무그 타우루스 페달 베이스도 폴리스 시절 썼다.",
+     "chain": [
+      "spector-ns2",
+      "boss-ce-2",
+      [
+       "ampeg-svt",
+       "crown-dc300a"
+      ]
+     ],
+     "other": [
+      "moog-taurus"
+     ]
+    },
+    {
+     "title": "...Nothing Like the Sun",
+     "kind": "studio",
+     "from": 1987,
+     "to": 1987,
+     "where": "영국",
+     "note": "1987년 이 앨범부터 다시 1962년형 재즈 베이스로 돌아갔다고 한다. 현재 주력은 1957년 프레시전이다.",
+     "chain": [
+      "fender-jazz-bass"
+     ],
+     "other": [
+      "fender-precision-bass"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sting's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/sting"
+    },
+    {
+     "title": "Sting (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Sting_(musician)"
+    }
+   ]
+  },
+  {
+   "id": "richard-davis",
+   "name": "Richard Davis",
+   "ko": "리처드 데이비스",
+   "alias": [
+    "richard davis",
+    "리처드 데이비스",
+    "astral weeks",
+    "애스트럴 위크스"
+   ],
+   "role": "더블 베이스 · 재즈·세션",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #34",
+   "blurb": "에릭 돌피와의 작업과 밴 모리슨의 'Astral Weeks' 세션 리더 역할로 알려진 더블 베이스 연주자다.",
+   "eras": [
+    {
+     "title": "Out to Lunch! (Eric Dolphy)",
+     "kind": "studio",
+     "from": 1964,
+     "to": 1964,
+     "where": "뉴저지 반 겔더 스튜디오 · 1964년 2월 25일",
+     "note": "더블 베이스로 참여했다. 악기 제작자는 확인되지 않는다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Astral Weeks (Van Morrison)",
+     "kind": "studio",
+     "from": 1968,
+     "to": 1968,
+     "where": "뉴욕 센추리 사운드 스튜디오 · 1968년 9~10월",
+     "note": "데이비스가 사실상 세션 리더로 업라이트 베이스를 연주하며 녹음을 이끌었다.",
+     "chain": [
+      "double-bass"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Richard Davis (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Richard_Davis_(bassist)"
+    },
+    {
+     "title": "Astral Weeks (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Astral_Weeks"
+    },
+    {
+     "title": "Out to Lunch! (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Out_to_Lunch!"
+    }
+   ]
+  },
+  {
+   "id": "louis-johnson",
+   "name": "Louis Johnson",
+   "ko": "루이스 존슨",
+   "alias": [
+    "louis johnson",
+    "thunder thumbs",
+    "썬더 썸즈",
+    "brothers johnson",
+    "브라더스 존슨"
+   ],
+   "role": "베이스 · 브라더스 존슨, 세션",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #35",
+   "blurb": "브라더스 존슨의 베이시스트로, 마이클 잭슨의 'Off the Wall'과 'Thriller'에도 참여한 슬랩 연주자다.",
+   "eras": [
+    {
+     "title": "Strawberry Letter 23 (Right On Time)",
+     "kind": "studio",
+     "from": 1977,
+     "to": 1977,
+     "where": "미국 로스앤젤레스",
+     "note": "뮤직비디오에는 깁슨 리퍼가 나오지만, 실제 녹음은 레오 펜더의 초기 뮤직맨 베이스로 했다고 Equipboard가 정리하고 있다.",
+     "chain": [
+      "musicman-stingray"
+     ],
+     "other": []
+    },
+    {
+     "title": "Stomp! (Light Up the Night)",
+     "kind": "studio",
+     "from": 1979,
+     "to": 1979,
+     "where": "로스앤젤레스 A&M 스튜디오 · 1979년 말",
+     "note": "새 다다리오 라운드와운드 줄을 건 스팅레이를 다이렉트와, 칸막이를 친 펜더 베이스맨 마이킹으로 동시에 녹음했다.",
+     "chain": [
+      "musicman-stingray",
+      [
+       "direct-box",
+       "bassman"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Off the Wall / Thriller (Michael Jackson)",
+     "kind": "studio",
+     "from": 1979,
+     "to": 1982,
+     "where": "미국 로스앤젤레스",
+     "note": "두 앨범 대부분의 곡에서 연주했고, 'Billie Jean'을 비롯해 스팅레이를 썼다고 알려져 있다.",
+     "chain": [
+      "musicman-stingray"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Louis Johnson on Stomp! (Guitar World)",
+     "url": "https://guitarworld.com/features/louis-johnson-on-stomp"
+    },
+    {
+     "title": "The 10 most iconic StingRay bass players of all time (Mixdown)",
+     "url": "https://mixdownmag.com.au/features/the-ten-most-iconic-stingray-bass-players-of-all-time/"
+    },
+    {
+     "title": "Louis Johnson (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Louis_Johnson_(bassist)"
+    },
+    {
+     "title": "Louis Johnson's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/louis-johnson"
+    }
+   ]
+  },
+  {
+   "id": "john-mcvie",
+   "name": "John McVie",
+   "ko": "존 맥비",
+   "alias": [
+    "john mcvie",
+    "맥비",
+    "fleetwood mac",
+    "플리트우드 맥",
+    "bluesbreakers",
+    "블루스브레이커스"
+   ],
+   "role": "베이스 · 플리트우드 맥",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #37",
+   "blurb": "존 메이올의 블루스브레이커스를 거쳐 플리트우드 맥의 창립 멤버로 활동한 베이시스트다.",
+   "eras": [
+    {
+     "title": "Fleetwood Mac 공연 (1969년 무렵)",
+     "kind": "live",
+     "from": 1969,
+     "to": 1969,
+     "where": "영국·미국",
+     "note": "Acoustic Control의 360 헤드와 361 캐비닛을 쓴 것으로 회사 자료와 베이스 잡지에 언급된다. 당시 베이스는 확인되지 않는다.",
+     "chain": [
+      "acoustic-360",
+      "acoustic-361"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rumours",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1977,
+     "where": "캘리포니아 소살리토 레코드 플랜트 등",
+     "note": "녹음 중이던 1976년 알렘빅의 릭 터너에게 주문한 커스텀 시리즈 I을 'The Chain' 등 여러 곡에 썼다. 스테인리스 지판의 '연속 프렛' 롱스케일 베이스다.",
+     "chain": [
+      "mcvie-alembic-series-i"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Dance",
+     "kind": "live",
+     "from": 1997,
+     "to": 1997,
+     "where": "미국 · 재결성 공연",
+     "note": "1997년 투어에서 릭 터너 일렉트로라인 베이스를 썼고, 토비아스 베이스도 영상에 보인다.",
+     "chain": [
+      "rick-turner-electroline"
+     ],
+     "other": [
+      "tobias-basic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "John McVie's iconic 'Rumours' bass to go under the hammer (Guitar World)",
+     "url": "https://guitarworld.com/news/john-mcvies-iconic-rumours-bass-to-go-under-the-hammer-in-star-studded-fleetwood-mac-auction"
+    },
+    {
+     "title": "John McVie's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/john-mcvie"
+    },
+    {
+     "title": "John McVie (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/John_McVie"
+    }
+   ]
+  },
+  {
+   "id": "kim-gordon",
+   "name": "Kim Gordon",
+   "ko": "킴 고든",
+   "alias": [
+    "kim gordon",
+    "킴 고든",
+    "sonic youth",
+    "소닉 유스",
+    "body/head"
+   ],
+   "role": "베이스·보컬 · 소닉 유스",
+   "part": "bass",
+   "country": "intl",
+   "rank": "RS50Bass #39",
+   "blurb": "소닉 유스의 창립 멤버로 베이스와 보컬, 때로 기타를 맡았다.",
+   "eras": [
+    {
+     "title": "Bad Moon Rising / EVOL / Sister 시기 공연",
+     "kind": "live",
+     "from": 1983,
+     "to": 1987,
+     "where": "미국·유럽",
+     "note": "1983~1987년 오베이션 매그넘 베이스가 주력이었다.",
+     "chain": [
+      "ovation-magnum-bass"
+     ],
+     "other": []
+    },
+    {
+     "title": "Dirty Tour",
+     "kind": "live",
+     "from": 1992,
+     "to": 1993,
+     "where": "북미·유럽",
+     "note": "1976년형 깁슨 썬더버드 IV를 리켄배커와 오베이션 대신 썼다.",
+     "chain": [
+      "gibson-thunderbird-iv"
+     ],
+     "other": []
+    },
+    {
+     "title": "Sonic Nurse Tour",
+     "kind": "live",
+     "from": 2004,
+     "to": 2004,
+     "where": "프랑스 록 앙 센 등 · 2004년",
+     "note": "Equipboard는 썬더버드를 Sonic Nurse 투어에서 썼다고 적으면서도 사용 기간을 1988~1993년, 2007~2009년으로 표기해 기록이 엇갈린다. 2004년 록 앙 센 공연에서는 앰페그 SVT-4PRO가 보인다.",
+     "chain": [
+      "gibson-thunderbird-iv",
+      "ampeg-svt-4pro"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kim Gordon's Gear (Equipboard)",
+     "url": "https://equipboard.com/pros/kim-gordon"
+    }
+   ]
+  }
+ ],
+ "gear": {
+  "double-bass": {
+   "name": "Double bass (maker unspecified)",
+   "cat": "bass",
+   "color": "#6b3a1e",
+   "maker": "제작자 미상",
+   "desc": "현을 손가락이나 활로 연주하는 어쿠스틱 콘트라베이스다. 자료에 제작자가 나오지 않는 경우 이 항목으로 표시한다."
+  },
+  "mingus-roth-bass": {
+   "name": "Ernst Heinrich Roth double bass (1927)",
+   "cat": "bass",
+   "color": "#7a3a18",
+   "maker": "에른스트 하인리히 로트(독일) · 1927년",
+   "desc": "찰스 밍거스가 경력 대부분 동안 연주했다고 전해지는 독일제 더블 베이스다."
+  },
+  "acoustic-image-clarus": {
+   "name": "Acoustic Image Clarus",
+   "cat": "amp",
+   "color": "#2a2a2a",
+   "maker": "Acoustic Image · 미국",
+   "desc": "어쿠스틱 베이스용으로 인기 있는 소형 경량 앰프 헤드다."
+  },
+  "epifani-ul-110": {
+   "name": "Epifani UL-110",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Epifani · 미국",
+   "desc": "10인치 스피커 하나를 넣은 경량 베이스 캐비닛이다."
+  },
+  "grateful-dead-wall-of-sound": {
+   "name": "Grateful Dead 'Wall of Sound'",
+   "cat": "other",
+   "color": "#2a2a2a",
+   "maker": "오슬리 스탠리 등 · 1974년",
+   "desc": "604개 스피커와 26,400W 출력을 갖춘 그레이트풀 데드의 대형 공연 음향 시스템이다. 1974년 3~10월 사용됐다."
+  },
+  "gl-l2000": {
+   "name": "G&L L-2000",
+   "cat": "bass",
+   "color": "#8a5a2a",
+   "maker": "G&L · 1980년 출시",
+   "desc": "레오 펜더가 G&L에서 설계한 험버커 두 개짜리 베이스다."
+  },
+  "mxr-m87-bass-comp": {
+   "name": "MXR M87 Bass Compressor",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "MXR",
+   "desc": "베이스용 컴프레서 페달이다."
+  },
+  "mxr-m288-bass-octave": {
+   "name": "MXR M288 Bass Octave Deluxe",
+   "cat": "pedal",
+   "color": "#2a6a3a",
+   "maker": "MXR",
+   "desc": "원음 아래로 옥타브 음을 더하는 베이스용 옥타버다."
+  },
+  "bearfoot-mini-vibe": {
+   "name": "Bearfoot FX Mint Green Mini Vibe",
+   "cat": "pedal",
+   "color": "#8ac8a0",
+   "maker": "Bearfoot FX · 미국",
+   "desc": "유니바이브 계열의 모듈레이션 페달이다."
+  },
+  "bearfoot-model-h": {
+   "name": "Bearfoot FX Model H Overdrive",
+   "cat": "pedal",
+   "color": "#3a3a3a",
+   "maker": "Bearfoot FX · 미국",
+   "desc": "오버드라이브 페달이다."
+  },
+  "mxr-m82-bass-envelope": {
+   "name": "MXR M82 Bass Envelope Filter",
+   "cat": "pedal",
+   "color": "#6a2a8a",
+   "maker": "MXR",
+   "desc": "연주 세기에 따라 필터가 열리는 베이스용 엔벨로프 필터다."
+  },
+  "mxr-m83-bass-chorus": {
+   "name": "MXR M83 Bass Chorus Deluxe",
+   "cat": "pedal",
+   "color": "#2a5a9a",
+   "maker": "MXR",
+   "desc": "저역을 원음으로 두고 코러스를 거는 베이스용 코러스다."
+  },
+  "mxr-m181-bass-blowtorch": {
+   "name": "MXR M181 Bass Blowtorch",
+   "cat": "pedal",
+   "color": "#c03a1a",
+   "maker": "MXR",
+   "desc": "베이스용 디스토션 페달이다."
+  },
+  "dunn-jazzision": {
+   "name": "Fender Precision Bass 1966 'Jazzision'",
+   "cat": "bass",
+   "color": "#b0201a",
+   "maker": "Fender · 1966년",
+   "desc": "덕 던의 빨간 1966년 프레시전 베이스로, 1960년대 말 재즈 베이스 넥으로 교체해 '재지전'이라 불렸다."
+  },
+  "lakland-44-64-dunn": {
+   "name": "Lakland 44-64 Custom (Duck Dunn)",
+   "cat": "bass",
+   "color": "#b0201a",
+   "maker": "Lakland · 미국",
+   "desc": "덕 던의 'Jazzision'을 바탕으로 만든 레이크랜드 시그니처 베이스다."
+  },
+  "markbass-sa450": {
+   "name": "Markbass SA 450",
+   "cat": "amp",
+   "color": "#d8c020",
+   "maker": "Markbass · 이탈리아",
+   "desc": "진공관 프리앰프를 쓴 마크베이스 베이스 헤드다."
+  },
+  "markbass-ta503": {
+   "name": "Markbass TA 503",
+   "cat": "amp",
+   "color": "#d8c020",
+   "maker": "Markbass · 이탈리아",
+   "desc": "마크베이스 베이스 헤드다."
+  },
+  "markbass-std-104hf": {
+   "name": "Markbass Standard 104HF",
+   "cat": "cab",
+   "color": "#202020",
+   "maker": "Markbass · 이탈리아",
+   "desc": "10인치 스피커 4개를 넣은 베이스 캐비닛이다."
+  },
+  "ampeg-amub-1": {
+   "name": "Ampeg AMUB-1 fretless",
+   "cat": "bass",
+   "color": "#3a2a1e",
+   "maker": "Ampeg · 1960년대 말",
+   "desc": "앰페그의 프렛리스 일렉트릭 베이스로, 릭 댄코는 1971년 무렵 프레시전 픽업 두 개를 달고 바디를 검게 다시 칠해 썼다. AUB-1로도 표기된다."
+  },
+  "framus-star-bass": {
+   "name": "Framus Star Bass",
+   "cat": "bass",
+   "color": "#8a4a1e",
+   "maker": "Framus(독일) · 1960년대",
+   "desc": "쇼트 스케일 할로우 바디 베이스로, 빌 와이먼 모델로 알려졌다."
+  },
+  "vox-ac100": {
+   "name": "Vox AC100",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Vox(영국) · 1963년 출시",
+   "desc": "비틀스와 스톤스의 대형 공연을 위해 나온 100W 진공관 앰프다."
+  },
+  "vox-foundation-bass": {
+   "name": "Vox Foundation Bass 1x18",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Vox(영국) · 1960년대",
+   "desc": "18인치 스피커 하나를 넣은 복스의 베이스 캐비닛이다."
+  },
+  "steinberger-xl": {
+   "name": "Steinberger XL bass",
+   "cat": "bass",
+   "color": "#1a1a1a",
+   "maker": "Steinberger · 1979년 출시",
+   "desc": "헤드가 없는 그래파이트 일체형 베이스다."
+  },
+  "wal-mb4-midi": {
+   "name": "Wal MB4 Custom MIDI Bass",
+   "cat": "bass",
+   "color": "#4a2f1f",
+   "maker": "Wal(영국)",
+   "desc": "MIDI 출력을 갖춘 왈의 커스텀 4현 베이스다."
+  },
+  "lakland-skyline-4460": {
+   "name": "Lakland Skyline 44-60",
+   "cat": "bass",
+   "color": "#c8b88a",
+   "maker": "Lakland · 미국",
+   "desc": "조 오즈번 모델을 바탕으로 한 재즈 베이스형 4현이다."
+  },
+  "gk-fusion-550": {
+   "name": "Gallien-Krueger Fusion 550",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Gallien-Krueger · 미국",
+   "desc": "진공관 프리앰프와 솔리드 스테이트 파워부를 결합한 베이스 헤드다."
+  },
+  "gk-410rbh": {
+   "name": "Gallien-Krueger 410RBH",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Gallien-Krueger · 미국",
+   "desc": "10인치 스피커 4개를 넣은 800W 베이스 캐비닛이다."
+  },
+  "tc-polytune": {
+   "name": "TC Electronic PolyTune",
+   "cat": "pedal",
+   "color": "#e0e0e0",
+   "maker": "TC Electronic(덴마크)",
+   "desc": "모든 줄을 한꺼번에 확인할 수 있는 튜너 페달이다."
+  },
+  "acoustic-370": {
+   "name": "Acoustic 370",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Acoustic Control Corp. · 1970년대",
+   "desc": "솔리드 스테이트 베이스 앰프 헤드다."
+  },
+  "hohner-b-bass": {
+   "name": "Hohner B-Bass IV",
+   "cat": "bass",
+   "color": "#1a1a1a",
+   "maker": "Hohner(독일)",
+   "desc": "헤드리스 디자인의 호너 베이스다."
+  },
+  "fender-musicmaster-bass": {
+   "name": "Fender Musicmaster Bass",
+   "cat": "bass",
+   "color": "#2a4a8a",
+   "maker": "Fender · 1970년 출시",
+   "desc": "30인치 쇼트 스케일의 보급형 베이스다."
+  },
+  "veillette-citron-standard": {
+   "name": "Veillette-Citron Standard bass",
+   "cat": "bass",
+   "color": "#2a8a8a",
+   "maker": "Veillette-Citron · 미국",
+   "desc": "뉴욕주 우드스톡의 공방에서 만든 넥스루 베이스다."
+  },
+  "maxon-af9": {
+   "name": "Maxon AF-9 Auto Filter",
+   "cat": "pedal",
+   "color": "#3a3a8a",
+   "maker": "Maxon(일본)",
+   "desc": "엔벨로프로 필터가 움직이는 오토 와우 페달이다."
+  },
+  "gk-400b": {
+   "name": "Gallien-Krueger 400B",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Gallien-Krueger · 1980년대",
+   "desc": "솔리드 스테이트 베이스 앰프 헤드다."
+  },
+  "trace-elliot-2x15": {
+   "name": "Trace Elliot 2x15 cabinet",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Trace Elliot(영국)",
+   "desc": "15인치 스피커 두 개를 넣은 베이스 캐비닛이다."
+  },
+  "musicman-stingray": {
+   "name": "Music Man StingRay",
+   "cat": "bass",
+   "color": "#c8a878",
+   "maker": "Music Man · 1976년 출시",
+   "desc": "레오 펜더가 설계한 액티브 회로와 험버커 하나를 단 4현 베이스다."
+  },
+  "ibanez-musician-fretless": {
+   "name": "Ibanez Musician bass (fretless)",
+   "cat": "bass",
+   "color": "#8a5a2a",
+   "maker": "Ibanez(일본) · 1970년대 말",
+   "desc": "넥스루 구조의 아이바니즈 뮤지션 베이스를 프렛리스로 쓴 것이다."
+  },
+  "spector-ns2": {
+   "name": "Spector NS-2",
+   "cat": "bass",
+   "color": "#6a2a1a",
+   "maker": "Spector · 미국",
+   "desc": "곡선형 바디와 넥스루 구조의 액티브 베이스다."
+  },
+  "boss-ce-2": {
+   "name": "Boss CE-2 Chorus",
+   "cat": "pedal",
+   "color": "#5aa0d8",
+   "maker": "보스 · 1979년 출시",
+   "desc": "아날로그 코러스 페달이다."
+  },
+  "crown-dc300a": {
+   "name": "Crown DC-300A",
+   "cat": "rack",
+   "color": "#2a2a2a",
+   "maker": "Crown · 미국",
+   "desc": "스튜디오·PA용 솔리드 스테이트 파워 앰프다."
+  },
+  "moog-taurus": {
+   "name": "Moog Taurus bass pedals",
+   "cat": "synth",
+   "color": "#3a2a1e",
+   "maker": "Moog · 1975년 출시",
+   "desc": "발로 연주하는 13건반 아날로그 베이스 신디사이저다."
+  },
+  "mcvie-alembic-series-i": {
+   "name": "Alembic Series I (John McVie custom)",
+   "cat": "bass",
+   "color": "#8b5a2b",
+   "maker": "Alembic · 1976년",
+   "desc": "스테인리스 지판의 '연속 프렛' 롱스케일 커스텀 베이스로, 'Rumours' 녹음에 쓰였다."
+  },
+  "rick-turner-electroline": {
+   "name": "Rick Turner Electroline bass",
+   "cat": "bass",
+   "color": "#7a5a3a",
+   "maker": "Rick Turner · 미국",
+   "desc": "알렘빅 출신 루시어 릭 터너의 베이스다."
+  },
+  "tobias-basic": {
+   "name": "Tobias Basic 4",
+   "cat": "bass",
+   "color": "#7a4a2a",
+   "maker": "Tobias · 미국",
+   "desc": "넥스루 구조의 액티브 4현 베이스다."
+  },
+  "ovation-magnum-bass": {
+   "name": "Ovation Magnum bass",
+   "cat": "bass",
+   "color": "#1a1a1a",
+   "maker": "Ovation · 1970년대",
+   "desc": "오베이션이 만든 솔리드 바디 일렉트릭 베이스다."
+  }
+ }
+}

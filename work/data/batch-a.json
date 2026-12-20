@@ -1,0 +1,2380 @@
+{
+ "artists": [
+  {
+   "id": "eric-clapton",
+   "name": "Eric Clapton",
+   "ko": "에릭 클랩튼",
+   "alias": [
+    "clapton",
+    "slowhand",
+    "cream",
+    "크림",
+    "yardbirds",
+    "야드버즈",
+    "derek and the dominos",
+    "데릭 앤 더 도미노스",
+    "bluesbreakers",
+    "블루스브레이커스",
+    "클랩튼"
+   ],
+   "role": "기타 · 블루스브레이커스, 크림, 데릭 앤 더 도미노스, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "야드버즈·블루스브레이커스·크림을 거쳐 솔로로 활동한 영국 블루스 록 기타리스트다.",
+   "eras": [
+    {
+     "title": "Blues Breakers with Eric Clapton",
+     "kind": "studio",
+     "from": 1966,
+     "to": 1966,
+     "where": "영국 런던, 데카 웨스트 햄스테드 스튜디오",
+     "note": "‘비노’ 레스폴을 마샬 2x12 콤보에 최대 볼륨으로 걸어 녹음한 것으로 알려져 있다. 기타 연식은 1959년설과 1960년설이 엇갈린다.",
+     "chain": [
+      "clapton-beano-lp",
+      "marshall-1962-bluesbreaker"
+     ],
+     "other": []
+    },
+    {
+     "title": "Disraeli Gears",
+     "kind": "studio",
+     "from": 1967,
+     "to": 1967,
+     "where": "미국 뉴욕, 애틀랜틱 스튜디오",
+     "note": "더 풀(The Fool)이 그림을 그린 1964년형 SG와 100W 마샬 스택으로 이른바 ‘우먼 톤’을 만들었다. 「Tales of Brave Ulysses」에서 와우 페달을 쓴 것으로 유명하다.",
+     "chain": [
+      "clapton-the-fool-sg",
+      "voxwah",
+      "marshall",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Layla and Other Assorted Love Songs",
+     "kind": "studio",
+     "from": 1970,
+     "to": 1970,
+     "where": "미국 마이애미, 크라이티리아 스튜디오",
+     "note": "스트랫 ‘브라우니’를 작은 Fender Champ에 연결해 녹음한 것으로 전해진다. 앰프는 ‘그렇게 알려져 있다’는 수준의 증언이다.",
+     "chain": [
+      "clapton-brownie",
+      "fender-champ"
+     ],
+     "other": []
+    },
+    {
+     "title": "MTV Unplugged",
+     "kind": "live",
+     "from": 1992,
+     "to": 1992,
+     "where": "영국 윈저, 브레이 스튜디오, 1992년 1월 16일",
+     "note": "어쿠스틱 공연으로, 마틴 000-42를 주로 연주했다.",
+     "chain": [
+      "martin-000-42"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eric Clapton's guitar, amp and equipment set up (historical 1963-2014) – Where's Eric",
+     "url": "https://whereseric.com/faq/eric-claptons-guitar-amp-and-equipment-set-historical/"
+    },
+    {
+     "title": "The Guitar Gear Behind Derek & the Dominos' 'Layla' – Guitar Player",
+     "url": "https://www.guitarplayer.com/gear/the-guitar-gear-behind-derek-and-the-dominos-layla"
+    },
+    {
+     "title": "Eric Clapton Cream guitars – Guitar World",
+     "url": "https://www.guitarworld.com/artists/guitarists/eric-clapton-cream-guitars"
+    },
+    {
+     "title": "Summary of Clapton's Gear – Ground Guitar",
+     "url": "https://www.groundguitar.com/eric-clapton-gear"
+    }
+   ]
+  },
+  {
+   "id": "jeff-beck",
+   "name": "Jeff Beck",
+   "ko": "제프 벡",
+   "alias": [
+    "beck",
+    "yardbirds",
+    "야드버즈",
+    "jeff beck group",
+    "제프 벡 그룹",
+    "벡"
+   ],
+   "role": "기타 · 야드버즈, 제프 벡 그룹, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "야드버즈 출신으로, 피크 없이 손가락과 트레몰로 암을 활용한 독자적 연주로 알려진 영국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Having a Rave Up with The Yardbirds",
+     "kind": "studio",
+     "from": 1965,
+     "to": 1965,
+     "where": "영국 런던 등",
+     "note": "야드버즈 시절 펜더 에스콰이어와 Vox AC30을 썼다. 「Heart Full of Soul」의 퍼즈는 Sola Sound Tone Bender로 알려져 있다.",
+     "chain": [
+      "fender-esquire",
+      "sola-tone-bender",
+      "vox-ac30"
+     ],
+     "other": []
+    },
+    {
+     "title": "Five Faces of the Guitar (BBC2)",
+     "kind": "live",
+     "from": 1974,
+     "to": 1974,
+     "where": "영국 BBC 방송, 1974년 8월 촬영·9월 방영",
+     "note": "‘블로 바이 블로’ 표지의 옥스블러드 레스폴로 장비를 시연했다. 메인 앰프는 Ampeg VT-40이었고, 토크박스 Kustom The Bag은 별도의 실버페이스 Fender Champ로 구동한 것으로 보인다. 정작 앨범 녹음에서는 스트랫과 텔레-깁슨을 더 많이 썼다.",
+     "chain": [
+      "beck-oxblood",
+      "colorsound-overdriver",
+      "crybaby",
+      "ampeg-vt40"
+     ],
+     "other": [
+      "kustom-the-bag",
+      "fender-champ"
+     ]
+    },
+    {
+     "title": "Live at Ronnie Scott's",
+     "kind": "live",
+     "from": 2007,
+     "to": 2007,
+     "where": "영국 런던, 로니 스콧 재즈 클럽, 2007년 11월",
+     "note": "후기에는 펜더 제프 벡 시그니처 스트라토캐스터를 주로 썼다. 이 공연의 앰프 구성은 확실한 자료를 찾지 못해 생략했다.",
+     "chain": [
+      "fender-jeff-beck-stratocaster"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Watch Jeff Beck Demonstrate His Oxblood Les Paul, Amps and Effects in This Historic BBC Clip – Guitar Player",
+     "url": "https://guitarplayer.com/news/watch-jeff-beck-demonstrate-his-oxblood-les-paul-amps-and-effects-in-this-historic-bbc-clip"
+    },
+    {
+     "title": "Jeff Beck's Oxblood Les Paul – Guitar Player",
+     "url": "https://guitarplayer.com/guitars/electric-guitars/jeff-becks-oxblood-les-paul"
+    },
+    {
+     "title": "Jeff Beck's guitar gear: a guide through the ages and stages – Guitar World",
+     "url": "https://www.guitarworld.com/features/jeff-becks-guitar-gear-a-guide-through-the-ages-and-stages"
+    },
+    {
+     "title": "Live at Ronnie Scott's (Jeff Beck album) – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Live_at_Ronnie_Scott%27s_(Jeff_Beck_album)"
+    }
+   ]
+  },
+  {
+   "id": "keith-richards",
+   "name": "Keith Richards",
+   "ko": "키스 리처즈",
+   "alias": [
+    "keef",
+    "rolling stones",
+    "the rolling stones",
+    "롤링 스톤스",
+    "롤링스톤즈",
+    "키스 리차드"
+   ],
+   "role": "기타 · 롤링 스톤스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "롤링 스톤스의 창립 멤버로, 오픈 G 튜닝 리프로 유명한 영국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Beggars Banquet",
+     "kind": "studio",
+     "from": 1968,
+     "to": 1968,
+     "where": "영국 런던, 올림픽 스튜디오",
+     "note": "「Street Fighting Man」과 「Jumpin' Jack Flash」 기타는 어쿠스틱 기타를 필립스 카세트 레코더로 녹음해 일부러 찌그러뜨린 소리라고 본인이 회고했다.",
+     "chain": [
+      "gibson-hummingbird",
+      "philips-cassette-recorder"
+     ],
+     "other": []
+    },
+    {
+     "title": "Exile on Main St.",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1972,
+     "where": "프랑스 빌프랑슈쉬르메르, 넬코트 저택 지하 등",
+     "note": "1970년 말 클랩튼에게 받은 텔레캐스터 ‘미코버’를 6번 줄을 뺀 5현 오픈 G로 세팅해 이 앨범부터 썼다. 기타 연식은 1953년설과 1954년설이 있다.",
+     "chain": [
+      "richards-micawber"
+     ],
+     "other": []
+    },
+    {
+     "title": "1972 American Tour (STP Tour)",
+     "kind": "live",
+     "from": 1972,
+     "to": 1972,
+     "where": "미국·캐나다 투어",
+     "note": "1969년 미국 투어부터 베이스용 300W 앰프인 Ampeg SVT를 기타 앰프로 썼고, 1972년 투어가 가장 유명한 사례다.",
+     "chain": [
+      "richards-micawber",
+      "ampeg-svt"
+     ],
+     "other": []
+    },
+    {
+     "title": "Some Girls",
+     "kind": "studio",
+     "from": 1977,
+     "to": 1978,
+     "where": "프랑스 파리, 파테 마르코니 스튜디오",
+     "note": "1977년형 Mesa/Boogie Mark I을 이 앨범 녹음과 이후 공연에 썼다.",
+     "chain": [
+      "richards-micawber",
+      "mesa-boogie-mark-i"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Iconic Mods: The Legend of Keith Richards' Micawber – Fender",
+     "url": "https://www.fender.com/articles/behind-the-scenes/iconic-mods-the-legend-of-keith-richards-micawber"
+    },
+    {
+     "title": "Keith Richards' 1977 Mesa/Boogie Mark I – Vintage Guitar",
+     "url": "https://vintageguitar.com/55906/keith-richards-1977-mesa-boogie-mark-i"
+    },
+    {
+     "title": "1969 Ampeg SVT Head and 8x10 Cabinet – Premier Guitar",
+     "url": "https://www.premierguitar.com/articles/1969_Ampeg_SVT_Head_and_8x10_Cabinet"
+    },
+    {
+     "title": "Instruments played by the Rolling Stones – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Instruments_played_by_the_Rolling_Stones"
+    }
+   ]
+  },
+  {
+   "id": "pete-townshend",
+   "name": "Pete Townshend",
+   "ko": "피트 타운젠드",
+   "alias": [
+    "townshend",
+    "the who",
+    "who",
+    "더 후",
+    "타운센드"
+   ],
+   "role": "기타 · 더 후",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "더 후의 기타리스트이자 주요 작곡가로, 풍차 스트로크와 무대 위 기타 파손 퍼포먼스로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Live at Leeds",
+     "kind": "live",
+     "from": 1970,
+     "to": 1970,
+     "where": "영국 리즈 대학교, 1970년 2월 14일",
+     "note": "깁슨 SG 스페셜을 하이와트 CP103 두 대와 하이와트 4x12 캐비닛에 연결했다. 일부 곡에서 Univox Super Fuzz를 밟았다.",
+     "chain": [
+      "gibson-sg-special",
+      "univox-super-fuzz",
+      "hiwatt",
+      "hiwatt-se4123"
+     ],
+     "other": []
+    },
+    {
+     "title": "Who's Next",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1971,
+     "where": "영국 런던, 올림픽 스튜디오 등",
+     "note": "1970년 조 월시에게 선물 받은 1959년형 그레치 6120과 1959년형 펜더 밴드마스터(3x10)가 주력 스튜디오 장비였다. 이 조합은 「Quadrophenia」에서도 쓰였다.",
+     "chain": [
+      "gretsch-6120",
+      "fender-bandmaster"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The secrets behind Pete Townshend's tone on The Who's Won't Get Fooled Again – Guitar World",
+     "url": "https://www.guitarworld.com/gear/the-secrets-behind-pete-townshends-tone-on-the-whos-wont-get-fooled-again"
+    },
+    {
+     "title": "The Who's Live At Leeds; A Primer For Pete Townshend's Tone – Reverb",
+     "url": "https://reverb.com/news/the-whos-live-at-leeds-a-primer-for-pete-townshends-tone"
+    },
+    {
+     "title": "Pete's Gear: 1959 Gretsch 6120 – thewho.net",
+     "url": "https://www.thewho.net/whotabs/gear/guitar/gretsch.html"
+    },
+    {
+     "title": "How a 1959 Gretsch 6120 Became Pete Townshend's Steady – Guitar Player",
+     "url": "https://guitarplayer.com/players/how-a-1959-gretsch-6120-became-pete-townshends-steady"
+    }
+   ]
+  },
+  {
+   "id": "brian-may",
+   "name": "Brian May",
+   "ko": "브라이언 메이",
+   "alias": [
+    "queen",
+    "퀸",
+    "red special",
+    "레드 스페셜"
+   ],
+   "role": "기타 · 퀸",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "아버지와 함께 직접 만든 기타 ‘레드 스페셜’로 퀸의 기타를 맡은 영국 기타리스트이자 천체물리학 박사다.",
+   "eras": [
+    {
+     "title": "A Night at the Opera",
+     "kind": "studio",
+     "from": 1975,
+     "to": 1975,
+     "where": "영국 록필드 스튜디오 등",
+     "note": "레드 스페셜, 상시 켜 둔 트레블 부스터, 풀 볼륨의 Vox AC30이 기본 조합이다. 존 디콘이 만든 소형 ‘디시 앰프’는 오케스트라 같은 겹겹 화음 기타에 쓰였다.",
+     "chain": [
+      "may-red-special",
+      "may-treble-booster",
+      [
+       "vox-ac30",
+       "deacy-amp"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Live Aid",
+     "kind": "live",
+     "from": 1985,
+     "to": 1985,
+     "where": "영국 런던, 웸블리 스타디움, 1985년 7월 13일",
+     "note": "무대에서도 레드 스페셜→트레블 부스터→여러 대의 Vox AC30이라는 기본 구성은 같았다. 딜레이 등 세부 페달보드 구성은 생략했다.",
+     "chain": [
+      "may-red-special",
+      "may-treble-booster",
+      "vox-ac30"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Brian May's guitar gear: how to sound like the iconic Queen guitarist – Guitar World",
+     "url": "https://www.guitarworld.com/features/brian-mays-guitar-gear-how-to-sound-like-the-iconic-queen-guitarist"
+    },
+    {
+     "title": "Deacy Amp – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Deacy_Amp"
+    },
+    {
+     "title": "Greg Fryer: Full Interview – MusicRadar",
+     "url": "https://www.musicradar.com/guitarist/greg-fryer-full-interview-244313"
+    }
+   ]
+  },
+  {
+   "id": "tony-iommi",
+   "name": "Tony Iommi",
+   "ko": "토니 아이오미",
+   "alias": [
+    "iommi",
+    "black sabbath",
+    "블랙 사바스",
+    "heaven and hell",
+    "아이오미"
+   ],
+   "role": "기타 · 블랙 사바스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "블랙 사바스의 기타리스트로, 손가락 끝 절단 사고 뒤 낮춘 튜닝과 무거운 리프로 헤비메탈의 틀을 만들었다.",
+   "eras": [
+    {
+     "title": "Paranoid",
+     "kind": "studio",
+     "from": 1970,
+     "to": 1970,
+     "where": "영국 런던, 리전트 사운드·아일랜드 스튜디오",
+     "note": "본인 말로 ‘기본적으로 SG와 레이니’였다. 다른 밴드 쪽 지인이 개조해 준 Dallas Rangemaster를 레이니 슈퍼그룹 앞에 걸어 게인을 올렸다.",
+     "chain": [
+      "iommi-monkey-sg",
+      "dallas-rangemaster",
+      "laney-supergroup",
+      "laney-4x12"
+     ],
+     "other": []
+    },
+    {
+     "title": "Black Sabbath – Live in Paris 1970",
+     "kind": "live",
+     "from": 1970,
+     "to": 1970,
+     "where": "프랑스 파리, 올랭피아, 1970년 12월",
+     "note": "당시 무대 장비도 왼손잡이용 SG 스페셜 ‘멍키’, 레인지마스터, 레이니 조합으로 알려져 있다.",
+     "chain": [
+      "iommi-monkey-sg",
+      "dallas-rangemaster",
+      "laney-supergroup",
+      "laney-4x12"
+     ],
+     "other": []
+    },
+    {
+     "title": "Heaven and Hell",
+     "kind": "studio",
+     "from": 1979,
+     "to": 1980,
+     "where": "미국 마이애미 크라이티리아 스튜디오, 프랑스 파리 등",
+     "note": "존 디긴스가 만든 제이디 커스텀 SG ‘올드 보이’가 이 앨범의 주력 기타였다. 이 시기 앰프 구성은 확실한 자료가 부족해 생략했다.",
+     "chain": [
+      "iommi-jaydee-old-boy"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tony Iommi secret to Black Sabbath electric guitar tone – MusicRadar",
+     "url": "https://www.musicradar.com/artists/tony-iommi-secret-to-black-sabbath-electric-guitar-tone"
+    },
+    {
+     "title": "The secrets behind Tony Iommi's classic Black Sabbath guitar tone – Guitar World",
+     "url": "https://www.guitarworld.com/features/the-secrets-behind-tony-iommis-classic-black-sabbath-guitar-tone"
+    },
+    {
+     "title": "Gear Rundown: Tony Iommi – Mixdown",
+     "url": "https://mixdownmag.com.au/features/gear-rundown-tony-iommi/"
+    }
+   ]
+  },
+  {
+   "id": "ritchie-blackmore",
+   "name": "Ritchie Blackmore",
+   "ko": "리치 블랙모어",
+   "alias": [
+    "blackmore",
+    "deep purple",
+    "딥 퍼플",
+    "rainbow",
+    "레인보우",
+    "blackmore's night"
+   ],
+   "role": "기타 · 딥 퍼플, 레인보우",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "딥 퍼플과 레인보우를 이끈 영국 기타리스트로, 스캘럽 지판의 스트라토캐스터와 클래식풍 프레이즈로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Machine Head",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1972,
+     "where": "스위스 몽트뢰, 그랜드 호텔(롤링 스톤스 모바일 스튜디오)",
+     "note": "스트랫을 Hornby Skewes 트레블 부스터를 거쳐 개조된 200W 마샬 메이저에 연결하는 구성이었다. 앨범별 정확한 세팅은 자료가 엇갈린다.",
+     "chain": [
+      "fender-stratocaster",
+      "hornby-skewes-treble-booster",
+      "marshall-major",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Made in Japan",
+     "kind": "live",
+     "from": 1972,
+     "to": 1972,
+     "where": "일본 오사카 페스티벌 홀·도쿄 부도칸, 1972년 8월",
+     "note": "마샬 메이저는 이후 출력단을 더해 약 280W까지 올린 개조판으로 유명하다. 1972년 공연 시점의 정확한 개조 상태는 확인되지 않았다.",
+     "chain": [
+      "fender-stratocaster",
+      "hornby-skewes-treble-booster",
+      "marshall-major",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rising",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1976,
+     "where": "독일 뮌헨, 뮤직랜드 스튜디오",
+     "note": "블랙모어 본인 말로는 『In Rock』(1970) 이후 모든 녹음에, 무대에서는 딥 퍼플 3기부터 Aiwa TP-1011 릴 테이프 녹음기의 프리앰프를 썼다.",
+     "chain": [
+      "fender-stratocaster",
+      "aiwa-tp1011",
+      "marshall-major",
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "How Ritchie Blackmore got the world's loudest Marshall amp – Guitar Player",
+     "url": "https://www.guitarplayer.com/gear/how-ritchie-blackmore-got-the-worlds-loudest-marshall-amp"
+    },
+    {
+     "title": "BSM RPA Ritchie Blackmore Pre Amp – Effects Database",
+     "url": "https://www.effectsdatabase.com/model/bsm/rpa"
+    },
+    {
+     "title": "Marshall Major – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Marshall_Major"
+    },
+    {
+     "title": "Ritchie Blackmore's Gear – Equipboard",
+     "url": "https://equipboard.com/ritchie-blackmore"
+    }
+   ]
+  },
+  {
+   "id": "duane-allman",
+   "name": "Duane Allman",
+   "ko": "듀안 올맨",
+   "alias": [
+    "allman brothers",
+    "allman brothers band",
+    "올맨 브라더스",
+    "skydog",
+    "스카이독",
+    "듀언 올먼"
+   ],
+   "role": "기타 · 올맨 브라더스 밴드",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "올맨 브라더스 밴드의 리드·슬라이드 기타리스트로, 1971년 24세에 오토바이 사고로 세상을 떠났다.",
+   "eras": [
+    {
+     "title": "Layla and Other Assorted Love Songs",
+     "kind": "studio",
+     "from": 1970,
+     "to": 1970,
+     "where": "미국 마이애미, 크라이티리아 스튜디오",
+     "note": "데릭 앤 더 도미노스 세션에 참여해 1957년형 골드톱 레스폴을 썼다. 이 기타는 2019년 경매에서 125만 달러에 팔렸다. 앰프는 기록이 엇갈려 생략했다.",
+     "chain": [
+      "gibson-les-paul-goldtop"
+     ],
+     "other": []
+    },
+    {
+     "title": "At Fillmore East",
+     "kind": "live",
+     "from": 1971,
+     "to": 1971,
+     "where": "미국 뉴욕, 필모어 이스트, 1971년 3월",
+     "note": "체리 선버스트 레스폴을 마샬 50W 헤드와 JBL 스피커를 단 4x12 캐비닛에 연결했다. 「Statesboro Blues」 등 슬라이드 곡에서는 SG와 코리시딘 약병 슬라이드를 썼다.",
+     "chain": [
+      "gibson-les-paul-standard",
+      "marshall-50w",
+      "m412"
+     ],
+     "other": [
+      "gibson-sg-standard",
+      "coricidin-slide"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Classic Tones: Statesboro Blues – Guitar Player",
+     "url": "https://www.guitarplayer.com/players/classic-tones-statesboro-blues-the-allman-brothers"
+    },
+    {
+     "title": "Duane Allman – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Duane_Allman"
+    },
+    {
+     "title": "Duane Allman's Gear – Equipboard",
+     "url": "https://equipboard.com/pros/duane-allman"
+    }
+   ]
+  },
+  {
+   "id": "carlos-santana",
+   "name": "Carlos Santana",
+   "ko": "카를로스 산타나",
+   "alias": [
+    "santana",
+    "산타나",
+    "까를로스 산타나"
+   ],
+   "role": "기타 · 산타나",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "멕시코 출신의 미국 기타리스트로, 라틴 리듬과 록·블루스를 결합한 밴드 산타나를 이끌었다.",
+   "eras": [
+    {
+     "title": "Woodstock",
+     "kind": "live",
+     "from": 1969,
+     "to": 1969,
+     "where": "미국 뉴욕주 베설, 우드스톡 페스티벌, 1969년 8월 16일",
+     "note": "영상에서 깁슨 SG 스페셜을 확인할 수 있다. 레스폴 스페셜이었다는 자료도 있고, 앰프는 확인되지 않아 생략했다.",
+     "chain": [
+      "gibson-sg-special"
+     ],
+     "other": []
+    },
+    {
+     "title": "Moonflower",
+     "kind": "live",
+     "from": 1977,
+     "to": 1977,
+     "where": "유럽 투어 실황과 스튜디오 녹음 혼합",
+     "note": "1970년대 중반부터 야마하 SG2000을 썼고, 랜들 스미스가 만든 Mesa/Boogie Mark I(‘부기’라는 이름의 유래)이 오랫동안 주력 앰프였다.",
+     "chain": [
+      "yamaha-sg2000",
+      "mesa-boogie-mark-i"
+     ],
+     "other": []
+    },
+    {
+     "title": "Supernatural",
+     "kind": "studio",
+     "from": 1998,
+     "to": 1999,
+     "where": "미국 캘리포니아",
+     "note": "PRS가 앨범 작업 시작에 맞춰 만들어 준 산타나 II(일명 ‘슈퍼내추럴’)를 썼다. 앰프는 메사 부기였던 것으로 알려져 있다.",
+     "chain": [
+      "prs-santana-ii",
+      "mesa-boogie-mark-i"
+     ],
+     "other": []
+    },
+    {
+     "title": "Blessings and Miracles",
+     "kind": "studio",
+     "from": 2021,
+     "to": 2021,
+     "where": "미국",
+     "note": "본인이 ‘메사 부기를 쓰지 않은 첫 앨범’이라며 100W 덤블 오버드라이브 리버브를 썼다고 밝혔다.",
+     "chain": [
+      "prs-santana-ii",
+      "dumble-overdrive-reverb"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Guitars of Woodstock 1969 – Reverb",
+     "url": "https://reverb.com/news/the-guitars-of-woodstock-1969"
+    },
+    {
+     "title": "Carlos Santana: When I play guitar, I'm a kid with a first-class ticket to Disneyland – Guitar World",
+     "url": "https://www.guitarworld.com/features/carlos-santana-blessings-and-miracles-guitarist/"
+    },
+    {
+     "title": "Carlos Santana Mesa/Boogie – Guitar World",
+     "url": "https://www.guitarworld.com/news/carlos-santana-mesa-boogie"
+    },
+    {
+     "title": "Carlos Santana Rig Rundown – Celestion",
+     "url": "https://celestion.com/blog/carlos-santana-rig-rundown/"
+    }
+   ]
+  },
+  {
+   "id": "bb-king",
+   "name": "B.B. King",
+   "ko": "비비 킹",
+   "alias": [
+    "bb king",
+    "b.b.king",
+    "king of the blues",
+    "lucille",
+    "루실",
+    "비비킹"
+   ],
+   "role": "기타·보컬 · 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "자신의 기타를 ‘루실’이라 부른 미국 블루스 기타리스트이자 가수로, 2015년 세상을 떠났다.",
+   "eras": [
+    {
+     "title": "Lucille",
+     "kind": "studio",
+     "from": 1968,
+     "to": 1968,
+     "where": "미국",
+     "note": "앨범 제목이 기타의 이름이다. 이 무렵부터 f홀 없는 깁슨 ES-355 계열 ‘루실’이 그의 상징이 됐다. 녹음 앰프는 확인되지 않았다.",
+     "chain": [
+      "bbking-lucille"
+     ],
+     "other": []
+    },
+    {
+     "title": "Live at San Quentin",
+     "kind": "live",
+     "from": 1990,
+     "to": 1990,
+     "where": "미국 캘리포니아, 샌퀜틴 주립교도소",
+     "note": "1970년대 후반 이후 무대에서 솔리드스테이트 Lab Series L5를 자주 썼고, 그 전후로는 펜더 트윈·슈퍼 리버브도 썼다. 이 공연의 앰프는 정확히 확인되지 않았다.",
+     "chain": [
+      "bbking-lucille",
+      "lab-series-l5"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Legacy of B.B. King & Lucille – Chicago Music Exchange",
+     "url": "https://www.chicagomusicexchange.com/en-mx/blogs/news/the-legacy-of-bb-king-lucille"
+    },
+    {
+     "title": "B.B. King – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/B.B._King"
+    }
+   ]
+  },
+  {
+   "id": "albert-king",
+   "name": "Albert King",
+   "ko": "앨버트 킹",
+   "alias": [
+    "albert king",
+    "lucy",
+    "루시",
+    "알버트 킹"
+   ],
+   "role": "기타·보컬 · 솔로(스택스)",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "왼손으로 오른손잡이용 줄 배열 그대로 연주하며 플라잉 V로 굵은 벤딩을 들려준 미국 블루스 기타리스트다.",
+   "eras": [
+    {
+     "title": "Born Under a Bad Sign",
+     "kind": "studio",
+     "from": 1967,
+     "to": 1967,
+     "where": "미국 멤피스, 스택스 스튜디오",
+     "note": "깁슨 플라잉 V로 녹음했다. 1959년형 코리나 V를 잃어버린 뒤 쓴 1966년형 V였다는 설이 있으나 증언이 엇갈린다. 앰프는 확인되지 않았다.",
+     "chain": [
+      "gibson-flying-v"
+     ],
+     "other": []
+    },
+    {
+     "title": "Live Wire/Blues Power",
+     "kind": "live",
+     "from": 1968,
+     "to": 1968,
+     "where": "미국 샌프란시스코, 필모어 오디토리엄, 1968년 6월",
+     "note": "플라잉 V를 썼다. 이 공연의 앰프 기록은 찾지 못했다.",
+     "chain": [
+      "gibson-flying-v"
+     ],
+     "other": []
+    },
+    {
+     "title": "In Session",
+     "kind": "live",
+     "from": 1983,
+     "to": 1983,
+     "where": "캐나다 해밀턴, CHCH-TV 스튜디오(스티비 레이 본과 협연)",
+     "note": "1972년 댄 얼와인이 만든 플라잉 V ‘루시’를 썼다. 앰프가 Acoustic G60-212였다는 것은 커뮤니티 자료 기준이다.",
+     "chain": [
+      "albert-king-lucy",
+      "acoustic-g60-212"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lucy (Albert King guitar) – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lucy_(Albert_King_guitar)"
+    },
+    {
+     "title": "Albert King's Flying Vs – Vintage Guitar",
+     "url": "https://vintageguitar.com/3813/albert-kings-flying-vs"
+    },
+    {
+     "title": "Albert King's Gear – Equipboard",
+     "url": "https://equipboard.com/pros/albert-king"
+    }
+   ]
+  },
+  {
+   "id": "buddy-guy",
+   "name": "Buddy Guy",
+   "ko": "버디 가이",
+   "alias": [
+    "buddy guy",
+    "버디가이",
+    "polka dot"
+   ],
+   "role": "기타·보컬 · 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "체스 레코드 세션맨 출신의 시카고 블루스 기타리스트로, 클랩튼·헨드릭스 등에게 큰 영향을 줬다.",
+   "eras": [
+    {
+     "title": "Chess 세션 (A Man and the Blues 등)",
+     "kind": "studio",
+     "from": 1958,
+     "to": 1968,
+     "where": "미국 시카고, 체스 스튜디오",
+     "note": "본인 말로 1957년형 스트랫과 오래된 펜더 베이스맨이 당시 톤의 원천이었다.",
+     "chain": [
+      "fender-stratocaster",
+      "bassman"
+     ],
+     "other": []
+    },
+    {
+     "title": "Damn Right, I've Got the Blues",
+     "kind": "studio",
+     "from": 1991,
+     "to": 1991,
+     "where": "영국 런던",
+     "note": "프로듀서 존 포터가 가져온 1958년형 트위드 베이스맨과 트위드 디럭스, 펜더가 보낸 클랩튼 모델 스트랫만으로 단출하게 녹음했다.",
+     "chain": [
+      "fender-eric-clapton-stratocaster",
+      [
+       "bassman",
+       "fender-deluxe-tweed"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The secrets behind Buddy Guy's tone on Damn Right, I've Got the Blues – Guitar World",
+     "url": "https://www.guitarworld.com/features/the-secrets-behind-buddy-guys-tone-on-damn-right-ive-got-the-blues"
+    },
+    {
+     "title": "Buddy Guy: Keepin' the Blues Alive – Premier Guitar",
+     "url": "https://www.premierguitar.com/artists/buddy-guy-keepin-the-blues-alive"
+    },
+    {
+     "title": "Buddy Guy – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Buddy_Guy"
+    }
+   ]
+  },
+  {
+   "id": "chuck-berry",
+   "name": "Chuck Berry",
+   "ko": "척 베리",
+   "alias": [
+    "chuck berry",
+    "척베리",
+    "johnny b. goode"
+   ],
+   "role": "기타·보컬 · 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "「Johnny B. Goode」 등으로 로큰롤 기타의 기본 어휘를 만든 미국 기타리스트이자 가수다.",
+   "eras": [
+    {
+     "title": "Chuck Berry Is on Top",
+     "kind": "studio",
+     "from": 1957,
+     "to": 1959,
+     "where": "미국 시카고, 체스 레코드",
+     "note": "「Johnny B. Goode」 무렵 PAF 험버커를 단 1957년형 깁슨 ES-350T를 썼다. 녹음 앰프는 알려져 있지 않다.",
+     "chain": [
+      "gibson-es-350t"
+     ],
+     "other": []
+    },
+    {
+     "title": "Hail! Hail! Rock 'n' Roll",
+     "kind": "live",
+     "from": 1986,
+     "to": 1987,
+     "where": "미국 세인트루이스, 폭스 극장, 1986년 10월",
+     "note": "ES-350T 단종(1963) 이후 깁슨 ES-355가 상징이 됐다. 공연 계약서에 펜더 듀얼 쇼맨 두 대를 요구했다는 일화가 있으나 1차 자료로 확인되지는 않았다.",
+     "chain": [
+      "gibson-es-355"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gibson ES-350T – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gibson_ES-350T"
+    },
+    {
+     "title": "My Amp's Date with Chuck Berry – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/my-amps-date-with-chuck-berry"
+    },
+    {
+     "title": "Chuck Berry's Gear – Equipboard",
+     "url": "https://equipboard.com/pros/chuck-berry"
+    }
+   ]
+  },
+  {
+   "id": "george-harrison",
+   "name": "George Harrison",
+   "ko": "조지 해리슨",
+   "alias": [
+    "beatles",
+    "the beatles",
+    "비틀즈",
+    "비틀스",
+    "quiet beatle",
+    "traveling wilburys"
+   ],
+   "role": "기타 · 비틀스, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "비틀스의 리드 기타리스트로, 12현 기타와 시타르 등 새로운 소리를 대중음악에 들여왔다.",
+   "eras": [
+    {
+     "title": "Please Please Me",
+     "kind": "studio",
+     "from": 1963,
+     "to": 1963,
+     "where": "영국 런던, EMI 애비 로드 스튜디오",
+     "note": "초기에는 그레치 듀오 젯과 Vox AC30을 썼다.",
+     "chain": [
+      "gretsch-duo-jet",
+      "vox-ac30"
+     ],
+     "other": []
+    },
+    {
+     "title": "A Hard Day's Night",
+     "kind": "studio",
+     "from": 1964,
+     "to": 1964,
+     "where": "영국 런던, EMI 애비 로드 스튜디오",
+     "note": "리켄배커 360/12 12현의 찰랑이는 소리가 앨범을 대표한다. 이 세션에서는 새 Vox AC50 헤드와 2x12 캐비닛을 썼다는 기록이 있다.",
+     "chain": [
+      "rickenbacker-360-12",
+      "vox-ac50"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rooftop Concert",
+     "kind": "live",
+     "from": 1969,
+     "to": 1969,
+     "where": "영국 런던, 애플 코어 본사 옥상, 1969년 1월 30일",
+     "note": "펜더가 선물한 로즈우드 텔레캐스터 시제품을 실버페이스 트윈 리버브에 연결했다.",
+     "chain": [
+      "harrison-rosewood-tele",
+      "twin"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Story Behind George Harrison's Rosewood Telecaster – Reverb",
+     "url": "https://reverb.com/news/the-story-behind-george-harrisons-rosewood-telecaster"
+    },
+    {
+     "title": "The Gear Behind the Beatles' Let It Be – Guitar Player",
+     "url": "https://www.guitarplayer.com/gear/the-beatles-let-it-be-gear"
+    },
+    {
+     "title": "Five of George Harrison's Most Iconic Beatles-Era Guitars – Guitar Player",
+     "url": "https://guitarplayer.com/gear/george-harrison-beatles-guitars"
+    },
+    {
+     "title": "List of the Beatles' instruments – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+    }
+   ]
+  },
+  {
+   "id": "mark-knopfler",
+   "name": "Mark Knopfler",
+   "ko": "마크 노플러",
+   "alias": [
+    "dire straits",
+    "다이어 스트레이츠",
+    "knopfler",
+    "마크 놉플러"
+   ],
+   "role": "기타·보컬 · 다이어 스트레이츠, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "피크 없이 엄지와 검지·중지로 치는 핑거스타일로 유명한 다이어 스트레이츠의 리더다.",
+   "eras": [
+    {
+     "title": "Dire Straits",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "영국 런던, 베이직 스튜디오",
+     "note": "「Sultans of Swing」은 1961년형 스트랫의 브리지·미들 중간 위치로 녹음했다. 앰프는 존 일슬리의 펜더 바이브로럭스로 흔히 알려져 있지만 트윈 리버브설 등 증언이 엇갈린다.",
+     "chain": [
+      "fender-stratocaster",
+      "fender-vibrolux"
+     ],
+     "other": []
+    },
+    {
+     "title": "Brothers in Arms",
+     "kind": "studio",
+     "from": 1984,
+     "to": 1985,
+     "where": "몬트세랫, AIR 스튜디오",
+     "note": "「Money for Nothing」은 레스폴에 와우 페달을 반쯤 밟은 채 고정해 낸 소리로 알려져 있다. 앰프는 레이니설과 마샬설이 엇갈려 생략했다.",
+     "chain": [
+      "gibson-les-paul-standard",
+      "crybaby"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sultans of Swing – Dire Straits / Mark Knopfler – MusicRadar",
+     "url": "https://musicradar.com/news/sultans-of-swing-dire-straits-mark-knopfler"
+    },
+    {
+     "title": "Mark Knopfler's Sultans of Swing amp – The brown Fender Vibrolux",
+     "url": "https://mk-guitar.com/?p=860"
+    },
+    {
+     "title": "Mark Knopfler guitar tone on Dire Straits hit down to dumb luck – Guitar Player",
+     "url": "https://www.guitarplayer.com/music/mark-knopfler-guitar-tone-on-dire-straits-hit-down-to-dumb-luck"
+    }
+   ]
+  },
+  {
+   "id": "peter-green",
+   "name": "Peter Green",
+   "ko": "피터 그린",
+   "alias": [
+    "fleetwood mac",
+    "플리트우드 맥",
+    "bluesbreakers",
+    "블루스브레이커스",
+    "greeny"
+   ],
+   "role": "기타 · 블루스브레이커스, 플리트우드 맥",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "플리트우드 맥을 창단한 영국 블루스 기타리스트로, 레스폴 ‘그리니’의 독특한 아웃오브페이즈 톤으로 알려져 있다.",
+   "eras": [
+    {
+     "title": "A Hard Road",
+     "kind": "studio",
+     "from": 1966,
+     "to": 1967,
+     "where": "영국 런던, 데카 스튜디오",
+     "note": "클랩튼 후임으로 존 메이욜 블루스브레이커스에 들어가 1959년형 레스폴 ‘그리니’를 마샬 앰프에 연결해 녹음했다.",
+     "chain": [
+      "green-greeny",
+      "marshall-jtm45"
+     ],
+     "other": []
+    },
+    {
+     "title": "Peter Green's Fleetwood Mac",
+     "kind": "studio",
+     "from": 1967,
+     "to": 1968,
+     "where": "영국 런던, CBS 스튜디오",
+     "note": "초기 플리트우드 맥 녹음에 오렌지 매장이 공급한 1967년형 매탬프 시리즈 2000 헤드를 썼다. 1964년형 마샬 JTM45 4x10 콤보도 이 시기에 사용했다.",
+     "chain": [
+      "green-greeny",
+      "matamp-series-2000"
+     ],
+     "other": [
+      "marshall-jtm45"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Peter Green's 1967 Matamp head from his early Fleetwood Mac days is up for sale – MusicRadar",
+     "url": "https://www.musicradar.com/news/peter-green-1967-matamp"
+    },
+    {
+     "title": "Peter Green's 1964 Marshall JTM45 – Premier Guitar",
+     "url": "https://www.premierguitar.com/articles/29813-Peter-Green-s-1964-Marshall-JTM45"
+    },
+    {
+     "title": "The Extraordinary Les Paul Lineage of Peter Green, Gary Moore and Kirk Hammett – Guitar Player",
+     "url": "https://www.guitarplayer.com/gear/the-extraordinary-les-paul-lineage-of-peter-green-gary-moore-and-kirk-hammett"
+    },
+    {
+     "title": "Peter Green (musician) – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Peter_Green_(musician)"
+    }
+   ]
+  },
+  {
+   "id": "rory-gallagher",
+   "name": "Rory Gallagher",
+   "ko": "로리 갤러거",
+   "alias": [
+    "taste",
+    "테이스트",
+    "rory",
+    "로리 갤라거"
+   ],
+   "role": "기타·보컬 · 테이스트, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "칠이 벗겨진 1961년형 스트랫으로 유명한 아일랜드 블루스 록 기타리스트다.",
+   "eras": [
+    {
+     "title": "Live in Europe",
+     "kind": "live",
+     "from": 1972,
+     "to": 1972,
+     "where": "유럽 투어 실황",
+     "note": "1961년형 스트랫을 Dallas Rangemaster를 거쳐 Vox AC30 브릴리언트 채널에 꽂는 것이 그의 기본 톤이었다.",
+     "chain": [
+      "gallagher-1961-strat",
+      "dallas-rangemaster",
+      "vox-ac30"
+     ],
+     "other": []
+    },
+    {
+     "title": "Irish Tour '74",
+     "kind": "live",
+     "from": 1974,
+     "to": 1974,
+     "where": "아일랜드 벨파스트·더블린·코크, 1974년 1월",
+     "note": "레인지마스터와 AC30 조합을 유지하면서, 피아노와 어울리도록 펜더 트위드 트윈을 더했다는 증언이 있다. 펜더 앰프가 들어온 정확한 시점은 엇갈린다.",
+     "chain": [
+      "gallagher-1961-strat",
+      "dallas-rangemaster",
+      [
+       "vox-ac30",
+       "fender-twin-tweed"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rory Gallagher: gear behind the legend – Guitar World",
+     "url": "https://www.guitarworld.com/features/rory-gallagher-gear-behind-the-legend"
+    },
+    {
+     "title": "Rory Gallagher's gear: the key guitars, amps and effects – MusicRadar",
+     "url": "https://musicradar.com/news/guitars/rory-gallaghers-gear-the-key-guitars-amps-and-effects-546815"
+    },
+    {
+     "title": "Rory Gallagher – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rory_Gallagher"
+    }
+   ]
+  },
+  {
+   "id": "angus-young",
+   "name": "Angus Young",
+   "ko": "앵거스 영",
+   "alias": [
+    "ac/dc",
+    "acdc",
+    "에이씨디씨",
+    "앵거스",
+    "angus"
+   ],
+   "role": "기타 · AC/DC",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "교복 차림 무대와 깁슨 SG로 상징되는 AC/DC의 리드 기타리스트다.",
+   "eras": [
+    {
+     "title": "Let There Be Rock",
+     "kind": "studio",
+     "from": 1977,
+     "to": 1977,
+     "where": "호주 시드니, 앨버트 스튜디오",
+     "note": "SG를 마샬 JMP 2203 100W 헤드에 연결했다. 본인은 1977년부터 Schaffer-Vega 무선 시스템을 썼다고 말했다.",
+     "chain": [
+      "gibson-sg-standard",
+      "marshall-2203",
+      "m412"
+     ],
+     "other": [
+      "schaffer-vega-diversity"
+     ]
+    },
+    {
+     "title": "Back in Black",
+     "kind": "studio",
+     "from": 1980,
+     "to": 1980,
+     "where": "바하마 나소, 컴퍼스 포인트 스튜디오",
+     "note": "1976년형 1959 슈퍼 리드 등 여러 마샬 헤드를 썼고, 가운데 리듬 트랙과 솔로에는 Schaffer-Vega 무선 수신기를 걸어 부스트·압축 효과를 얻었다. 곡별 앰프는 기록이 남지 않았다.",
+     "chain": [
+      "gibson-sg-standard",
+      "schaffer-vega-diversity",
+      "marshall",
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Angus Young's guitar gear – Guitar World",
+     "url": "https://guitarworld.com/features/angus-youngs-guitar-gear-everything-you-need-to-nail-the-acdc-stars-high-voltage-tones"
+    },
+    {
+     "title": "Guitar Heroes: Angus Young – Marshall",
+     "url": "https://www.marshall.com/kr/ko/backstage/guitar-heroes/angus-young"
+    },
+    {
+     "title": "AC/DC – Guitars and Amps: The Sound of High Voltage – Thomann",
+     "url": "https://www.thomann.de/blog/en/gear/ac-dc-guitars-and-amps"
+    }
+   ]
+  },
+  {
+   "id": "joe-walsh",
+   "name": "Joe Walsh",
+   "ko": "조 월시",
+   "alias": [
+    "eagles",
+    "이글스",
+    "james gang",
+    "제임스 갱",
+    "조 월쉬"
+   ],
+   "role": "기타·보컬 · 제임스 갱, 이글스, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "제임스 갱과 솔로 활동을 거쳐 이글스에 합류한 미국 기타리스트로, 토크박스 연주로 유명하다.",
+   "eras": [
+    {
+     "title": "James Gang Rides Again",
+     "kind": "studio",
+     "from": 1970,
+     "to": 1970,
+     "where": "미국 로스앤젤레스 레코드 플랜트",
+     "note": "「Funk #49」는 텔레캐스터를 볼륨을 끝까지 올린 펜더 챔프에 연결해 녹음했다고 전해진다.",
+     "chain": [
+      "fender-telecaster",
+      "fender-champ"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Smoker You Drink, the Player You Get",
+     "kind": "studio",
+     "from": 1973,
+     "to": 1973,
+     "where": "미국 콜로라도, 캐리부 랜치",
+     "note": "「Rocky Mountain Way」에서 밥 하일이 만든 토크박스를 썼다. 기타는 레스폴(디럭스설·커스텀설이 엇갈림)이다.",
+     "chain": [
+      "gibson-les-paul-standard",
+      "heil-talk-box"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Joe Walsh on discovering the talk box and using it on Rocky Mountain Way – MusicRadar",
+     "url": "https://www.musicradar.com/artists/joe-walsh-on-discovering-the-talk-box-and-using-it-on-rocky-mountain-way"
+    },
+    {
+     "title": "The secrets behind Joe Walsh's tone on the James Gang's Funk #49 – Guitar World",
+     "url": "https://guitarworld.com/artists/the-secrets-behind-joe-walshs-tone-on-the-james-gangs-funk-49"
+    },
+    {
+     "title": "The Gear of the Eagles – Reverb",
+     "url": "https://reverb.com/news/the-gear-of-the-eagles"
+    }
+   ]
+  },
+  {
+   "id": "billy-gibbons",
+   "name": "Billy Gibbons",
+   "ko": "빌리 기본스",
+   "alias": [
+    "zz top",
+    "지지 탑",
+    "지지탑",
+    "pearly gates",
+    "빌리 기븐스"
+   ],
+   "role": "기타·보컬 · ZZ 탑",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "텍사스 블루스 록 트리오 ZZ 탑의 기타리스트로, 1959년형 레스폴 ‘펄리 게이츠’로 유명하다.",
+   "eras": [
+    {
+     "title": "Tres Hombres",
+     "kind": "studio",
+     "from": 1973,
+     "to": 1973,
+     "where": "미국 텍사스, 로빈 후드 스튜디오(타일러)",
+     "note": "「La Grange」는 하드테일 1955년형 스트랫을 1969년형 마샬 슈퍼 리드 100W에 연결해 녹음했다.",
+     "chain": [
+      "fender-stratocaster",
+      "marshall",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Fandango!",
+     "kind": "studio",
+     "from": 1975,
+     "to": 1975,
+     "where": "미국 텍사스 등(앨범 절반은 라이브)",
+     "note": "「Tush」는 펄리 게이츠를 같은 마샬 슈퍼 리드에 연결해 녹음했다고 본인이 말했다.",
+     "chain": [
+      "gibbons-pearly-gates",
+      "marshall",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Eliminator",
+     "kind": "studio",
+     "from": 1982,
+     "to": 1983,
+     "where": "미국 멤피스, 아던 스튜디오",
+     "note": "엔지니어 테리 매닝에 따르면 거의 전부 레전드(Legend) 50W 콤보로 녹음했다. 「TV Dinners」에는 1955년형 그레치 라운드업이 쓰였다.",
+     "chain": [
+      "gretsch-roundup",
+      "legend-50"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Billy Gibbons' Guitars and Gear – Ground Guitar",
+     "url": "https://www.groundguitar.com/billy-gibbons-gear"
+    },
+    {
+     "title": "Prime Cuts: ZZ Top – Guitar World",
+     "url": "https://guitarworld.com/features/prime-cuts-zz-top"
+    },
+    {
+     "title": "Billy Gibbons' Gear – Equipboard",
+     "url": "https://equipboard.com/pros/billy-gibbons"
+    }
+   ]
+  },
+  {
+   "id": "neil-young",
+   "name": "Neil Young",
+   "ko": "닐 영",
+   "alias": [
+    "crazy horse",
+    "크레이지 호스",
+    "csny",
+    "buffalo springfield",
+    "버팔로 스프링필드",
+    "old black"
+   ],
+   "role": "기타·보컬 · 크레이지 호스, CSNY, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "캐나다 출신 싱어송라이터로, 어쿠스틱 포크와 크레이지 호스와의 거친 디스토션 록을 오갔다.",
+   "eras": [
+    {
+     "title": "Everybody Knows This Is Nowhere",
+     "kind": "studio",
+     "from": 1969,
+     "to": 1969,
+     "where": "미국 로스앤젤레스, 왈리 하이더 스튜디오",
+     "note": "1969년 손에 넣은 개조 골드톱 레스폴 ‘올드 블랙’을 1959년형 트위드 펜더 디럭스에 연결했다.",
+     "chain": [
+      "young-old-black",
+      "fender-deluxe-tweed"
+     ],
+     "other": []
+    },
+    {
+     "title": "Harvest",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1972,
+     "where": "미국 내슈빌 쿼드라포닉 사운드 스튜디오, 캘리포니아 브로큰 애로 랜치 헛간",
+     "note": "앨범 상당 부분을 1968년형 마틴 D-45로 녹음했다.",
+     "chain": [
+      "martin-d45"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rust Never Sleeps",
+     "kind": "live",
+     "from": 1978,
+     "to": 1979,
+     "where": "북미 투어",
+     "note": "앰프 노브를 물리적으로 돌려 프리셋을 바꾸는 장치 ‘위저’를 이 무렵 처음 썼다. 디럭스 신호는 비브라토용 마그나톤 280으로도 보냈다.",
+     "chain": [
+      "young-old-black",
+      "fender-deluxe-tweed",
+      "magnatone-280"
+     ],
+     "other": [
+      "young-whizzer"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Neil Young: the Fender amp behind 60 years of his guitar tone – Guitar Player",
+     "url": "https://www.guitarplayer.com/gear/amps/neil-young-the-fender-amp-behind-60-years-of-his-guitar-tone"
+    },
+    {
+     "title": "More Barn! The Studios and Gear of Neil Young's Harvest – Reverb",
+     "url": "https://reverb.com/news/more-barn-the-studios-and-gear-of-neil-youngs-harvest"
+    },
+    {
+     "title": "Neil Young live rig – Guitar World",
+     "url": "https://www.guitarworld.com/gear/neil-young-live-rig"
+    },
+    {
+     "title": "Thrasher's Wheat – Sound",
+     "url": "https://thrasherswheat.org/sound.htm"
+    }
+   ]
+  },
+  {
+   "id": "jerry-garcia",
+   "name": "Jerry Garcia",
+   "ko": "제리 가르시아",
+   "alias": [
+    "grateful dead",
+    "그레이트풀 데드",
+    "jerry garcia band",
+    "garcia",
+    "제리 가르샤"
+   ],
+   "role": "기타·보컬 · 그레이트풀 데드, 제리 가르시아 밴드",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "그레이트풀 데드의 리드 기타리스트로, 긴 즉흥 연주와 맞춤 제작 기타로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Wall of Sound Tour",
+     "kind": "live",
+     "from": 1974,
+     "to": 1974,
+     "where": "1974년 3월 23일 샌프란시스코 카우 팰리스 첫 사용, 이후 미국·유럽 투어",
+     "note": "더그 어윈이 만든 ‘울프’를 썼다. 맥킨토시 MC2300 파워앰프 48대로 이뤄진 거대한 PA ‘월 오브 사운드’ 시기로, 펜더 트윈을 프리앰프로 써서 맥킨토시 파워앰프를 구동했다.",
+     "chain": [
+      "garcia-wolf",
+      "twin",
+      "mcintosh-mc2300"
+     ],
+     "other": []
+    },
+    {
+     "title": "Cornell 5/8/77",
+     "kind": "live",
+     "from": 1977,
+     "to": 1977,
+     "where": "미국 뉴욕주 이타카, 코넬 대학교 바턴 홀, 1977년 5월 8일",
+     "note": "1976~77년 무렵 알루미늄 넥의 트래비스 빈을 주로 썼고, Mu-Tron III 엔벨로프 필터를 걸었다. 트윈 리버브를 프리앰프로 맥킨토시 MC2300에 연결했다. 이 공연 하루치의 세부 장비는 따로 확인하지 못했다.",
+     "chain": [
+      "travis-bean-tb500",
+      "mutron-iii",
+      "twin",
+      "mcintosh-mc2300"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Gear of The Grateful Dead – Reverb",
+     "url": "https://reverb.com/news/the-gear-of-the-grateful-dead"
+    },
+    {
+     "title": "McIntosh and the Grateful Dead's Wall of Sound – McIntosh",
+     "url": "https://www.mcintoshlabs.com/about/news/mcintosh-and-the-grateful-deads-wall-of-sound"
+    },
+    {
+     "title": "The Songs That We Hear: Capturing Jerry Garcia's Tone – Premier Guitar",
+     "url": "https://www.premierguitar.com/features/gear-features/the-songs-that-we-hear-capturing-jerry-garcias-tone"
+    },
+    {
+     "title": "Wall of Sound (Grateful Dead) – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wall_of_Sound_(Grateful_Dead)"
+    }
+   ]
+  },
+  {
+   "id": "alex-lifeson",
+   "name": "Alex Lifeson",
+   "ko": "알렉스 라이프슨",
+   "alias": [
+    "rush",
+    "러쉬",
+    "러시",
+    "lerxst"
+   ],
+   "role": "기타 · 러시",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "캐나다 프로그레시브 록 트리오 러시의 기타리스트다.",
+   "eras": [
+    {
+     "title": "2112",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1976,
+     "where": "캐나다 토론토, 토론토 사운드 스튜디오",
+     "note": "깁슨 ES-335(일부 곡은 빌린 스트랫)를 마샬 50W와 펜더 트윈에 동시에 연결했다. 마에스트로 페이즈 시프터와 에코플렉스를 썼다. 하이와트도 썼는지는 본인도 확실치 않다고 했다.",
+     "chain": [
+      "gibson-es-335",
+      "maestro-phase-shifter",
+      "echoplex",
+      [
+       "marshall-50w",
+       "twin"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Hemispheres",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "영국 웨일스, 록필드 스튜디오",
+     "note": "마샬을 중심으로 트윈과 하이와트 두 대를 함께 썼다고 회고했다. 어쿠스틱은 깁슨 도브 등을 썼다.",
+     "chain": [
+      "gibson-es-355-lifeson",
+      [
+       "marshall-50w",
+       "twin",
+       "hiwatt"
+      ]
+     ],
+     "other": [
+      "gibson-dove"
+     ]
+    },
+    {
+     "title": "Power Windows",
+     "kind": "studio",
+     "from": 1985,
+     "to": 1985,
+     "where": "영국 몬트세랫 AIR 스튜디오, 런던 등",
+     "note": "개조된 흰색 스트랫 ‘헨터 스포츠캐스터’를 딘 마클리 2x12 콤보, 마샬 JCM800 100W 헤드 등에 연결했다. TC 2290 딜레이 두 대를 랙에 썼다.",
+     "chain": [
+      "lifeson-hentor-sportscaster",
+      "tc-electronic-2290",
+      [
+       "dean-markley-2x12",
+       "marshall-jcm800",
+       "m412"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alex Lifeson reveals his tone and playing secrets behind 11 landmark Rush tracks – Guitar World",
+     "url": "https://www.guitarworld.com/features/alex-lifeson-11-rush-tracks"
+    },
+    {
+     "title": "The Evolution of Rush's Alex Lifeson and How To Achieve His Sound – Reverb",
+     "url": "https://reverb.com/news/the-evolution-of-rushs-alex-lifeson-and-how-to-achieve-his-sound"
+    },
+    {
+     "title": "Alex Lifeson's Gear – Equipboard",
+     "url": "https://equipboard.com/alex-lifeson"
+    }
+   ]
+  },
+  {
+   "id": "steve-howe",
+   "name": "Steve Howe",
+   "ko": "스티브 하우",
+   "alias": [
+    "yes",
+    "예스",
+    "asia",
+    "에이시아"
+   ],
+   "role": "기타 · 예스, 에이시아",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "예스의 기타리스트로, 재즈 할로우바디부터 어쿠스틱까지 넘나드는 연주로 알려진 영국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Fragile",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1971,
+     "where": "영국 런던, 어드비전 스튜디오",
+     "note": "본인 말로 앨범 대부분을 깁슨 ES-5 스위치마스터로 연주했다. 앰프는 펜더 듀얼 쇼맨 계열이었다.",
+     "chain": [
+      "gibson-es-5-switchmaster",
+      "fender-dual-showman"
+     ],
+     "other": []
+    },
+    {
+     "title": "Close to the Edge",
+     "kind": "studio",
+     "from": 1972,
+     "to": 1972,
+     "where": "영국 런던, 어드비전 스튜디오",
+     "note": "스테레오 배선의 1970년형 깁슨 ES-345로 앞·뒤 픽업을 서로 다른 펜더 앰프에 나눠 보냈다고 회고했다. 주력 기타가 ES-345였는지 ES-175였는지는 자료가 엇갈린다.",
+     "chain": [
+      "gibson-es-345",
+      [
+       "fender-dual-showman",
+       "twin"
+      ]
+     ],
+     "other": [
+      "gibson-es-175"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Steve Howe Discusses the Making of Fragile and Close to the Edge – Guitar World",
+     "url": "https://guitarworld.com/magazine/steve-howe-talks-vintage-and-line-6-guitars-and-new-yes-album-heaven-earth"
+    },
+    {
+     "title": "Rig Rundown: Yes' Steve Howe and Chris Squire – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-yes-steve-howe-and-chris-squire"
+    },
+    {
+     "title": "A Look Back at Steve Howe's Gibson ES-175 – Guitar Player",
+     "url": "https://www.guitarplayer.com/gear/a-look-back-at-steve-howes-gibson-es-175"
+    }
+   ]
+  },
+  {
+   "id": "mick-ronson",
+   "name": "Mick Ronson",
+   "ko": "믹 론슨",
+   "alias": [
+    "spiders from mars",
+    "스파이더스 프롬 마스",
+    "david bowie",
+    "데이비드 보위",
+    "ziggy stardust",
+    "론슨"
+   ],
+   "role": "기타 · 데이비드 보위 & 더 스파이더스 프롬 마스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "데이비드 보위의 지기 스타더스트 시기를 함께한 영국 기타리스트이자 편곡자다.",
+   "eras": [
+    {
+     "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+     "kind": "studio",
+     "from": 1971,
+     "to": 1972,
+     "where": "영국 런던, 트라이던트 스튜디오",
+     "note": "1970년에 칠을 벗겨 낸 1968년형 레스폴 커스텀을 와우 페달을 중간쯤 고정한 채 마샬 메이저 200W에 연결했다. 피트 타운젠드가 쓰던 것이라는 톤 벤더도 썼다고 전해지나 출처마다 다르다.",
+     "chain": [
+      "ronson-les-paul-custom",
+      "crybaby",
+      "marshall-major",
+      "m412"
+     ],
+     "other": [
+      "sola-tone-bender"
+     ]
+    },
+    {
+     "title": "Ziggy Stardust farewell concert",
+     "kind": "live",
+     "from": 1973,
+     "to": 1973,
+     "where": "영국 런던, 해머스미스 오데온, 1973년 7월 3일",
+     "note": "투어 내내 같은 레스폴 커스텀과 마샬 조합을 썼다. 와우는 크라이베이비가 아니라 Vox였다는 증언도 있다.",
+     "chain": [
+      "ronson-les-paul-custom",
+      "crybaby",
+      "marshall-major",
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Incredible Story of Mick Ronson's Ziggy Stardust-Era 1968 Gibson Les Paul Custom – Guitar Player",
+     "url": "https://www.guitarplayer.com/gear/the-incredible-story-of-mick-ronsons-ziggy-stardust-era-1968-gibson-les-paul-custom"
+    },
+    {
+     "title": "Mick Ronson – The Sound – Guitar Interactive",
+     "url": "https://www.guitarinteractivemagazine.com/features/feature-mick-ronson-the-sound/"
+    },
+    {
+     "title": "Mick Ronson's Gear – Equipboard",
+     "url": "https://equipboard.com/pros/mick-ronson"
+    }
+   ]
+  }
+ ],
+ "gear": {
+  "clapton-beano-lp": {
+   "name": "Gibson Les Paul Standard \"Beano\"",
+   "cat": "guitar",
+   "color": "#c8862a",
+   "maker": "깁슨 · 1959/1960년(설 엇갈림)",
+   "desc": "블루스브레이커스 앨범 표지에서 클랩튼이 비노 만화를 읽고 있어 붙은 별명이다. 1966년 도난당해 행방이 알려지지 않았다."
+  },
+  "marshall-1962-bluesbreaker": {
+   "name": "Marshall 1962 Bluesbreaker",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1965년~",
+   "desc": "JTM45 회로를 2x12 콤보에 담은 앰프로, 클랩튼의 블루스브레이커스 녹음 덕에 ‘블루스브레이커’라는 이름이 붙었다."
+  },
+  "clapton-the-fool-sg": {
+   "name": "Gibson SG \"The Fool\"",
+   "cat": "guitar",
+   "color": "#d94f2b",
+   "maker": "깁슨 · 1964년",
+   "desc": "네덜란드 아트 집단 더 풀이 사이키델릭 그림을 그려 넣은 SG로, 크림 시절 클랩튼의 상징이다."
+  },
+  "clapton-brownie": {
+   "name": "Fender Stratocaster \"Brownie\"",
+   "cat": "guitar",
+   "color": "#7a4a22",
+   "maker": "펜더 · 1956년",
+   "desc": "투톤 선버스트 스트랫으로, ‘레일라’ 녹음에 쓰였다."
+  },
+  "fender-champ": {
+   "name": "Fender Champ",
+   "cat": "amp",
+   "color": "#c9b27c",
+   "maker": "펜더 · 1948년~",
+   "desc": "8인치 스피커 하나의 5W급 소형 진공관 앰프로, 작은 출력 덕에 스튜디오에서 쉽게 포화된 소리를 낸다."
+  },
+  "martin-000-42": {
+   "name": "Martin 000-42",
+   "cat": "acoustic",
+   "color": "#d9b27a",
+   "maker": "C.F. 마틴 · 1939년형(클랩튼 사용분)",
+   "desc": "000 바디의 고급 어쿠스틱으로, MTV 언플러그드에서 클랩튼이 연주했다."
+  },
+  "fender-esquire": {
+   "name": "Fender Esquire",
+   "cat": "guitar",
+   "color": "#e8d9a8",
+   "maker": "펜더 · 1950년~",
+   "desc": "브리지 픽업 하나만 단 텔레캐스터의 형제 모델이다."
+  },
+  "sola-tone-bender": {
+   "name": "Sola Sound Tone Bender",
+   "cat": "pedal",
+   "color": "#b8b8b8",
+   "maker": "솔라 사운드 · 1965년~",
+   "desc": "영국 런던에서 만든 게르마늄 퍼즈 페달로, 1960년대 영국 기타리스트들이 널리 썼다."
+  },
+  "vox-ac30": {
+   "name": "Vox AC30",
+   "cat": "amp",
+   "color": "#2b2b2b",
+   "maker": "복스 · 1958년~",
+   "desc": "EL84 진공관을 쓴 30W 2x12 콤보로, 찰랑이는 고음과 쉽게 깨지는 드라이브가 특징이다."
+  },
+  "beck-oxblood": {
+   "name": "Gibson Les Paul \"Oxblood\"",
+   "cat": "guitar",
+   "color": "#4a1c14",
+   "maker": "깁슨 · 1954년(개조)",
+   "desc": "멤피스 악기점에서 산 1954년형 레스폴을 어두운 적갈색으로 재도장하고 험버커로 바꾼 기타다. 2025년 1월 크리스티 경매에서 팔렸다."
+  },
+  "colorsound-overdriver": {
+   "name": "Colorsound Overdriver",
+   "cat": "pedal",
+   "color": "#d8b84a",
+   "maker": "컬러사운드(솔라 사운드) · 1970년대",
+   "desc": "영국 솔라 사운드가 컬러사운드 브랜드로 만든 오버드라이브·부스트 페달이다."
+  },
+  "ampeg-vt40": {
+   "name": "Ampeg VT-40",
+   "cat": "amp",
+   "color": "#1e1e1e",
+   "maker": "앰페그 · 1970년대",
+   "desc": "6L6 진공관을 쓴 60W급 4x10 기타 콤보 앰프다."
+  },
+  "kustom-the-bag": {
+   "name": "Kustom \"The Bag\" Talk Box",
+   "cat": "other",
+   "color": "#6b4b3a",
+   "maker": "커스텀 · 1969년~",
+   "desc": "어깨에 메는 가방 형태의 초기 토크박스로, 튜브를 입에 물어 기타 소리를 입 모양으로 바꾼다."
+  },
+  "fender-jeff-beck-stratocaster": {
+   "name": "Fender Jeff Beck Stratocaster",
+   "cat": "guitar",
+   "color": "#f2efe6",
+   "maker": "펜더 · 1991년~",
+   "desc": "제프 벡 시그니처 스트랫으로, 후기 벡의 주력 기타였다."
+  },
+  "gibson-hummingbird": {
+   "name": "Gibson Hummingbird",
+   "cat": "acoustic",
+   "color": "#a0522d",
+   "maker": "깁슨 · 1960년~",
+   "desc": "새 문양 픽가드가 특징인 드레드넛 어쿠스틱 기타다."
+  },
+  "philips-cassette-recorder": {
+   "name": "Philips Cassette Recorder",
+   "cat": "other",
+   "color": "#2a2a2a",
+   "maker": "필립스 · 1960년대",
+   "desc": "휴대용 카세트 녹음기로, 내장 마이크를 과입력해 어쿠스틱 기타를 찌그러진 소리로 녹음하는 데 쓰였다."
+  },
+  "richards-micawber": {
+   "name": "Fender Telecaster \"Micawber\"",
+   "cat": "guitar",
+   "color": "#e7d9a5",
+   "maker": "펜더 · 1953/1954년(설 엇갈림)",
+   "desc": "6번 줄을 빼고 5현 오픈 G로 세팅한 키스 리처즈의 대표 텔레캐스터로, 「Brown Sugar」·「Honky Tonk Women」 등에 쓰였다."
+  },
+  "ampeg-svt": {
+   "name": "Ampeg SVT",
+   "cat": "amp",
+   "color": "#1b1b1b",
+   "maker": "앰페그 · 1969년~",
+   "desc": "300W 진공관 베이스 앰프로, 1969년 롤링 스톤스 투어에서 처음 대규모로 쓰였다."
+  },
+  "mesa-boogie-mark-i": {
+   "name": "Mesa/Boogie Mark I",
+   "cat": "amp",
+   "color": "#2a2a2a",
+   "maker": "메사 부기 · 1970년대",
+   "desc": "랜들 스미스가 배리 멜턴의 펜더 프린스턴을 개조한 데서 시작한 고게인 소형 콤보 앰프로, 산타나가 ‘정말 부기한다’고 말한 데서 이름이 나왔다."
+  },
+  "gibson-sg-special": {
+   "name": "Gibson SG Special",
+   "cat": "guitar",
+   "color": "#8a2a1e",
+   "maker": "깁슨 · 1961년~",
+   "desc": "P-90 픽업 두 개를 단 SG의 보급형 모델이다."
+  },
+  "univox-super-fuzz": {
+   "name": "Univox Super-Fuzz",
+   "cat": "pedal",
+   "color": "#3a3a3a",
+   "maker": "유니박스(일본 생산) · 1968년~",
+   "desc": "옥타브 성분이 섞인 거친 퍼즈 페달이다."
+  },
+  "hiwatt-se4123": {
+   "name": "Hiwatt SE4123 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "하이와트 · 1970년대",
+   "desc": "퍼메인 50W 스피커 네 개를 단 하이와트 4x12 캐비닛이다."
+  },
+  "gretsch-6120": {
+   "name": "Gretsch 6120 Chet Atkins",
+   "cat": "guitar",
+   "color": "#d2691e",
+   "maker": "그레치 · 1959년(타운젠드 사용분)",
+   "desc": "오렌지색 할로우바디로, 조 월시가 타운젠드에게 선물해 「Who's Next」 녹음에 쓰였다."
+  },
+  "fender-bandmaster": {
+   "name": "Fender Bandmaster (tweed)",
+   "cat": "amp",
+   "color": "#c9b27c",
+   "maker": "펜더 · 1959년(타운젠드 사용분)",
+   "desc": "10인치 스피커 세 개를 단 트위드 콤보 앰프다."
+  },
+  "may-red-special": {
+   "name": "Red Special",
+   "cat": "guitar",
+   "color": "#7a1f1a",
+   "maker": "브라이언 메이·해럴드 메이 자작 · 1963~1964년",
+   "desc": "100년 된 벽난로 나무 등으로 부자가 직접 만든 기타로, 퀸의 거의 모든 기타 녹음에 쓰였다."
+  },
+  "may-treble-booster": {
+   "name": "Brian May Treble Booster",
+   "cat": "pedal",
+   "color": "#8a8a8a",
+   "maker": "레인지마스터 계열 자작·핸드메이드 · 1970년대~",
+   "desc": "레인지마스터식 트레블 부스터로, 항상 켜 둔 채 AC30을 밀어붙이는 데 쓴다. 1998년부터는 그렉 프라이어가 제작한다."
+  },
+  "deacy-amp": {
+   "name": "Deacy Amp",
+   "cat": "amp",
+   "color": "#3a3a3a",
+   "maker": "존 디콘 자작 · 1972년경",
+   "desc": "베이시스트 존 디콘이 버려진 하이파이 부품으로 만든 소형 트랜지스터 앰프로, 메이의 겹겹 화음 기타 녹음에 쓰였다."
+  },
+  "iommi-monkey-sg": {
+   "name": "Gibson SG Special \"Monkey\"",
+   "cat": "guitar",
+   "color": "#8a2a1e",
+   "maker": "깁슨 · 1964/1965년(설 엇갈림, 왼손용)",
+   "desc": "블랙 사바스 초기 앨범 대부분에 쓰인 아이오미의 왼손잡이용 SG 스페셜이다."
+  },
+  "dallas-rangemaster": {
+   "name": "Dallas Rangemaster Treble Booster",
+   "cat": "pedal",
+   "color": "#a8a8a8",
+   "maker": "댈러스 · 1960년대",
+   "desc": "게르마늄 트랜지스터 하나로 고음과 게인을 끌어올리는 트레블 부스터로, 앰프 위에 올려 쓰는 상자형이다."
+  },
+  "laney-supergroup": {
+   "name": "Laney Supergroup LA100BL",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "레이니 · 1960년대 말~1970년대",
+   "desc": "영국 버밍엄 레이니의 100W 진공관 헤드로, 아이오미가 노멀 채널을 최대로 올려 썼다."
+  },
+  "laney-4x12": {
+   "name": "Laney 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "레이니 · 1970년대",
+   "desc": "12인치 스피커 네 개를 단 레이니 캐비닛이다."
+  },
+  "iommi-jaydee-old-boy": {
+   "name": "Jaydee Custom SG \"Old Boy\"",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "제이디(존 디긴스) · 1970년대 중반",
+   "desc": "존 디긴스가 아이오미를 위해 만든 SG형 커스텀 기타로, 「Heaven and Hell」의 주력 기타다."
+  },
+  "fender-stratocaster": {
+   "name": "Fender Stratocaster",
+   "cat": "guitar",
+   "color": "#b5651d",
+   "maker": "펜더 · 1954년~",
+   "desc": "싱글코일 세 개와 트레몰로 브리지를 갖춘 펜더의 대표 솔리드바디 기타다."
+  },
+  "hornby-skewes-treble-booster": {
+   "name": "Hornby Skewes Treble Booster",
+   "cat": "pedal",
+   "color": "#9a9a9a",
+   "maker": "혼비 스큐스 · 1960년대",
+   "desc": "영국에서 만든 트레블 부스터로, 블랙모어가 1974년 무렵까지 썼다."
+  },
+  "marshall-major": {
+   "name": "Marshall Major 200W",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1967년~",
+   "desc": "KT88 진공관 네 개를 쓴 200W 헤드로, 블랙모어용은 출력단을 더해 약 280W까지 개조됐다."
+  },
+  "aiwa-tp1011": {
+   "name": "Aiwa TP-1011",
+   "cat": "other",
+   "color": "#8a8a8a",
+   "maker": "아이와 · 1970년대",
+   "desc": "릴 테이프 녹음기로, 블랙모어는 이 기기의 프리앰프와 테이프 에코를 기타 신호 증폭에 썼다."
+  },
+  "gibson-les-paul-goldtop": {
+   "name": "Gibson Les Paul Goldtop",
+   "cat": "guitar",
+   "color": "#c9a646",
+   "maker": "깁슨 · 1952~1957년",
+   "desc": "금색 상판의 초기 레스폴로, 1957년형부터 PAF 험버커가 달렸다."
+  },
+  "gibson-les-paul-standard": {
+   "name": "Gibson Les Paul Standard",
+   "cat": "guitar",
+   "color": "#b5442a",
+   "maker": "깁슨 · 1958년~",
+   "desc": "선버스트 메이플 상판과 험버커 두 개를 단 레스폴 모델이다."
+  },
+  "marshall-50w": {
+   "name": "Marshall 50W Head (JTM50/JMP50 계열)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1960년대 말~1970년대",
+   "desc": "EL34 두 개를 쓴 50W 진공관 헤드다. 듀안 올맨의 경우 ‘베이스 50’ 모델이었다는 자료도 있다."
+  },
+  "gibson-sg-standard": {
+   "name": "Gibson SG Standard",
+   "cat": "guitar",
+   "color": "#8a2a1e",
+   "maker": "깁슨 · 1961년~",
+   "desc": "얇은 더블 컷어웨이 몸체에 험버커 두 개를 단 깁슨의 대표 솔리드바디다."
+  },
+  "coricidin-slide": {
+   "name": "Coricidin Bottle Slide",
+   "cat": "other",
+   "color": "#cfd8dc",
+   "maker": "감기약 코리시딘 유리병",
+   "desc": "감기약 병을 슬라이드로 쓴 것으로, 듀안 올맨 이후 슬라이드 연주자들의 상징이 됐다."
+  },
+  "yamaha-sg2000": {
+   "name": "Yamaha SG2000",
+   "cat": "guitar",
+   "color": "#6b2a1a",
+   "maker": "야마하 · 1976년~",
+   "desc": "넥스루 구조와 브라스 서스테인 블록을 쓴 야마하의 더블 컷어웨이 기타로, 산타나와 공동 개발했다."
+  },
+  "prs-santana-ii": {
+   "name": "PRS Santana II",
+   "cat": "guitar",
+   "color": "#e0b020",
+   "maker": "PRS · 1990년대",
+   "desc": "PRS가 산타나를 위해 만든 시그니처 모델로, 「Supernatural」 앨범에 쓰여 ‘슈퍼내추럴’로 불린다."
+  },
+  "dumble-overdrive-reverb": {
+   "name": "Dumble Overdrive Reverb 100W",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "덤블(알렉산더 덤블 수제작) · 1970년대~",
+   "desc": "알렉산더 덤블이 연주자별로 수작업으로 만든 앰프로, 생산량이 극히 적다."
+  },
+  "bbking-lucille": {
+   "name": "Gibson ES-355 \"Lucille\"",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "깁슨 · ES-355 기반",
+   "desc": "B.B. 킹은 자신의 기타를 모두 루실이라 불렀고, 피드백을 줄이려 f홀을 없앤 ES-355가 대표적이다."
+  },
+  "lab-series-l5": {
+   "name": "Lab Series L5",
+   "cat": "amp",
+   "color": "#2a2a2a",
+   "maker": "랩 시리즈(노린) · 1977년~",
+   "desc": "2x12 솔리드스테이트 콤보로, B.B. 킹이 무대에서 자주 쓴 앰프다."
+  },
+  "gibson-flying-v": {
+   "name": "Gibson Flying V",
+   "cat": "guitar",
+   "color": "#c9a66b",
+   "maker": "깁슨 · 1958년~",
+   "desc": "V자 몸체의 깁슨 기타로, 1958~59년 초기형은 코리나 목재로 만들었다."
+  },
+  "albert-king-lucy": {
+   "name": "Flying V \"Lucy\" (Dan Erlewine)",
+   "cat": "guitar",
+   "color": "#c9a66b",
+   "maker": "댄 얼와인 제작 · 1972년",
+   "desc": "1972년부터 1992년 세상을 떠날 때까지 앨버트 킹의 주력 기타였다."
+  },
+  "acoustic-g60-212": {
+   "name": "Acoustic G60-212",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "어쿠스틱 컨트롤 코퍼레이션 · 1970년대 말",
+   "desc": "미국 어쿠스틱사의 2x12 솔리드스테이트 기타 콤보다."
+  },
+  "fender-eric-clapton-stratocaster": {
+   "name": "Fender Eric Clapton Stratocaster",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "펜더 · 1988년~",
+   "desc": "블랙키를 바탕으로 만든 클랩튼 시그니처 스트랫으로, 액티브 미드 부스트 회로가 있다."
+  },
+  "fender-deluxe-tweed": {
+   "name": "Fender Deluxe (tweed)",
+   "cat": "amp",
+   "color": "#c9b27c",
+   "maker": "펜더 · 1950년대",
+   "desc": "12인치 스피커 하나의 트위드 콤보로, 닐 영은 1959년형을 6L6 진공관으로 바꿔 쓴다."
+  },
+  "gibson-es-350t": {
+   "name": "Gibson ES-350T",
+   "cat": "guitar",
+   "color": "#c9a66b",
+   "maker": "깁슨 · 1955~1963년",
+   "desc": "얇은 바디의 할로우바디 기타로, 1957년부터 PAF 험버커가 달렸다."
+  },
+  "gibson-es-355": {
+   "name": "Gibson ES-355",
+   "cat": "guitar",
+   "color": "#7a1f1a",
+   "maker": "깁슨 · 1958년~",
+   "desc": "ES-335를 고급화한 세미할로우 모델로, 바리톤 스위치와 빅스비가 달린 경우가 많다."
+  },
+  "gretsch-duo-jet": {
+   "name": "Gretsch Duo Jet",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "그레치 · 1953년~",
+   "desc": "검은 몸체의 그레치 솔리드바디로, 조지 해리슨이 비틀스 초기에 썼다."
+  },
+  "rickenbacker-360-12": {
+   "name": "Rickenbacker 360/12",
+   "cat": "guitar",
+   "color": "#b8342a",
+   "maker": "리켄배커 · 1963년~",
+   "desc": "헤드 하나에 줄감개 12개를 배치한 12현 일렉트릭으로, 1960년대 ‘징글쟁글’ 사운드의 상징이다."
+  },
+  "vox-ac50": {
+   "name": "Vox AC50",
+   "cat": "amp",
+   "color": "#2b2b2b",
+   "maker": "복스 · 1963년~",
+   "desc": "EL34(초기)·EL84 계열을 쓴 50W 헤드로, 비틀스가 1964년 무렵 사용했다."
+  },
+  "harrison-rosewood-tele": {
+   "name": "Fender Rosewood Telecaster (Harrison)",
+   "cat": "guitar",
+   "color": "#6b3a1e",
+   "maker": "펜더 · 1968년 시제품",
+   "desc": "로저 로스마이슬과 필립 쿠비키가 만든 통로즈우드 텔레캐스터로, 펜더가 해리슨에게 선물했다."
+  },
+  "fender-vibrolux": {
+   "name": "Fender Vibrolux",
+   "cat": "amp",
+   "color": "#3a2a1e",
+   "maker": "펜더 · 1956년~",
+   "desc": "트레몰로가 달린 펜더의 중형 진공관 콤보 앰프다."
+  },
+  "green-greeny": {
+   "name": "Gibson Les Paul Standard \"Greeny\"",
+   "cat": "guitar",
+   "color": "#c8862a",
+   "maker": "깁슨 · 1959년",
+   "desc": "넥 픽업 자석이 뒤집혀 독특한 아웃오브페이즈 소리를 내는 레스폴로(공장 실수인지 나중에 뒤집혔는지는 불분명), 피터 그린→게리 무어→커크 해밋으로 이어졌다."
+  },
+  "marshall-jtm45": {
+   "name": "Marshall JTM45",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1962년~",
+   "desc": "펜더 베이스맨 회로를 바탕으로 만든 마샬의 첫 앰프다."
+  },
+  "matamp-series-2000": {
+   "name": "Matamp Series 2000",
+   "cat": "amp",
+   "color": "#e07a1f",
+   "maker": "매탬프(오렌지 매장 공급) · 1967년",
+   "desc": "매슈 매슈스가 설계한 앰프로, 초기 오렌지 앰프의 바탕이 됐다."
+  },
+  "gallagher-1961-strat": {
+   "name": "Fender Stratocaster 1961 (Gallagher)",
+   "cat": "guitar",
+   "color": "#8b5a2b",
+   "maker": "펜더 · 1961년",
+   "desc": "칠이 거의 벗겨진 선버스트 스트랫으로, 로리 갤러거가 평생 주력으로 썼다."
+  },
+  "fender-twin-tweed": {
+   "name": "Fender Twin (tweed)",
+   "cat": "amp",
+   "color": "#c9b27c",
+   "maker": "펜더 · 1950년대",
+   "desc": "2x12 트위드 펜더 트윈으로, 리버브가 없는 초기형이다."
+  },
+  "marshall-2203": {
+   "name": "Marshall JMP 2203",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1975년~",
+   "desc": "마스터 볼륨이 달린 100W 진공관 헤드로, 이후 JCM800 2203으로 이어졌다."
+  },
+  "schaffer-vega-diversity": {
+   "name": "Schaffer-Vega Diversity System",
+   "cat": "other",
+   "color": "#4a4a4a",
+   "maker": "섀퍼-베가 · 1970년대",
+   "desc": "초기 무선 기타 송수신기로, 내장 프리앰프와 컴팬더 회로가 톤을 부스트·압축하는 효과를 낸다."
+  },
+  "fender-telecaster": {
+   "name": "Fender Telecaster",
+   "cat": "guitar",
+   "color": "#e7d9a5",
+   "maker": "펜더 · 1951년~",
+   "desc": "싱글코일 두 개의 펜더 첫 대량생산 솔리드바디 기타다."
+  },
+  "heil-talk-box": {
+   "name": "Heil Talk Box",
+   "cat": "other",
+   "color": "#2a2a2a",
+   "maker": "하일 사운드 · 1970년대",
+   "desc": "밥 하일이 대음량 공연용으로 만든 토크박스로, 드라이버 소리를 튜브로 입에 보내 입 모양으로 음색을 바꾼다."
+  },
+  "gibbons-pearly-gates": {
+   "name": "Gibson Les Paul Standard \"Pearly Gates\"",
+   "cat": "guitar",
+   "color": "#c8862a",
+   "maker": "깁슨 · 1959년",
+   "desc": "빌리 기본스가 250달러에 산 1959년형 레스폴로, ZZ 탑 사운드의 상징이다."
+  },
+  "gretsch-roundup": {
+   "name": "Gretsch Round Up",
+   "cat": "guitar",
+   "color": "#b5651d",
+   "maker": "그레치 · 1955년(기본스 사용분)",
+   "desc": "가죽 장식 등 웨스턴 테마의 그레치 솔리드바디다."
+  },
+  "legend-50": {
+   "name": "Legend 50W Combo",
+   "cat": "amp",
+   "color": "#6b4b2a",
+   "maker": "레전드(미국 뉴욕주) · 1970년대 말",
+   "desc": "진공관과 솔리드스테이트를 섞은 하이브리드 콤보로, 「Eliminator」 녹음에 쓰였다."
+  },
+  "young-old-black": {
+   "name": "Gibson Les Paul \"Old Black\"",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "깁슨 · 1953년 골드톱(개조)",
+   "desc": "검게 재도장하고 브리지에 파이어버드 미니험버커를 단 레스폴로, 닐 영이 1969년부터 써 온 주력 기타다."
+  },
+  "martin-d45": {
+   "name": "Martin D-45",
+   "cat": "acoustic",
+   "color": "#c89a5a",
+   "maker": "C.F. 마틴 · 1968년(영 사용분)",
+   "desc": "자개 장식이 화려한 마틴의 최고급 드레드넛이다."
+  },
+  "magnatone-280": {
+   "name": "Magnatone 280",
+   "cat": "amp",
+   "color": "#5a3a2a",
+   "maker": "마그나톤 · 1950년대 말",
+   "desc": "음정이 흔들리는 진짜 비브라토 회로로 유명한 2x12 앰프다."
+  },
+  "young-whizzer": {
+   "name": "Whizzer",
+   "cat": "other",
+   "color": "#4a4a4a",
+   "maker": "살 트렌티노 제작 · 1978년 / 릭 데이비스 4프리셋판 · 1991년",
+   "desc": "발로 누르면 모터가 펜더 디럭스의 노브를 직접 돌려 미리 정한 세팅으로 바꾸는 닐 영 전용 장치다."
+  },
+  "garcia-wolf": {
+   "name": "Doug Irwin \"Wolf\"",
+   "cat": "guitar",
+   "color": "#8a5a2a",
+   "maker": "더그 어윈 · 1973년",
+   "desc": "늑대 스티커로 이름 붙은 커스텀 기타로, 1970년대 가르시아의 주력 기타였다."
+  },
+  "mcintosh-mc2300": {
+   "name": "McIntosh MC2300",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "맥킨토시 · 1970년대",
+   "desc": "푸른 미터가 특징인 300W급 솔리드스테이트 파워앰프로, 월 오브 사운드에 48대가 쓰였다."
+  },
+  "travis-bean-tb500": {
+   "name": "Travis Bean TB500",
+   "cat": "guitar",
+   "color": "#c0c0c0",
+   "maker": "트래비스 빈 · 1970년대",
+   "desc": "알루미늄 넥이 몸체를 관통하는 구조의 기타로, 서스테인이 길다."
+  },
+  "mutron-iii": {
+   "name": "Musitronics Mu-Tron III",
+   "cat": "pedal",
+   "color": "#8a8a8a",
+   "maker": "뮤지트로닉스 · 1972년~",
+   "desc": "연주 세기에 따라 필터가 열리는 엔벨로프 필터로, 오토와우 소리를 낸다."
+  },
+  "gibson-es-335": {
+   "name": "Gibson ES-335",
+   "cat": "guitar",
+   "color": "#7a1f1a",
+   "maker": "깁슨 · 1958년~",
+   "desc": "가운데 블록을 넣은 세미할로우 기타의 원조다."
+  },
+  "maestro-phase-shifter": {
+   "name": "Maestro PS-1 Phase Shifter",
+   "cat": "pedal",
+   "color": "#3a3a3a",
+   "maker": "마에스트로 · 1971년~",
+   "desc": "초기 페이저 중 하나로, 속도 버튼 세 개로 조작한다."
+  },
+  "gibson-es-355-lifeson": {
+   "name": "Gibson ES-355 (white)",
+   "cat": "guitar",
+   "color": "#f2efe6",
+   "maker": "깁슨 · 1970년대",
+   "desc": "라이프슨이 1970년대 후반 즐겨 쓴 흰색 ES-355다."
+  },
+  "gibson-dove": {
+   "name": "Gibson Dove",
+   "cat": "acoustic",
+   "color": "#8a4a2a",
+   "maker": "깁슨 · 1962년~",
+   "desc": "비둘기 문양 픽가드가 있는 깁슨 스퀘어 숄더 어쿠스틱이다."
+  },
+  "lifeson-hentor-sportscaster": {
+   "name": "\"Hentor Sportscaster\"",
+   "cat": "guitar",
+   "color": "#f2efe6",
+   "maker": "Veneman Music 복제 · 1980년대",
+   "desc": "라이프슨이 1978년에 개조한 스트랫 'Hentor Porkflapsocaster'를 본떠 Veneman Music이 만든 흰색 스트랫형 기타로, 샤크 핀 넥·Floyd Rose·Bill Lawrence L500 픽업을 달았다."
+  },
+  "tc-electronic-2290": {
+   "name": "TC Electronic 2290",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "TC 일렉트로닉 · 1985년~",
+   "desc": "1980~90년대 스튜디오와 투어 랙에서 표준처럼 쓰인 디지털 딜레이다."
+  },
+  "dean-markley-2x12": {
+   "name": "Dean Markley 2x12 Combo",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "딘 마클리 · 1980년대",
+   "desc": "현과 픽업으로 알려진 딘 마클리가 만든 진공관 콤보 앰프다."
+  },
+  "marshall-jcm800": {
+   "name": "Marshall JCM800",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1981년~",
+   "desc": "1980년대 하드록·메탈을 대표하는 마샬 진공관 헤드다."
+  },
+  "gibson-es-5-switchmaster": {
+   "name": "Gibson ES-5 Switchmaster",
+   "cat": "guitar",
+   "color": "#c8862a",
+   "maker": "깁슨 · 1956~1962년",
+   "desc": "P-90 픽업 세 개와 각 픽업 볼륨을 단 풀 할로우 아치톱이다."
+  },
+  "fender-dual-showman": {
+   "name": "Fender Dual Showman",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "펜더 · 1963년~",
+   "desc": "대출력 진공관 헤드에 15인치 캐비닛을 조합한 펜더 앰프다."
+  },
+  "gibson-es-345": {
+   "name": "Gibson ES-345",
+   "cat": "guitar",
+   "color": "#c8862a",
+   "maker": "깁슨 · 1959년~",
+   "desc": "스테레오 출력과 바리톤 스위치를 단 세미할로우 기타다."
+  },
+  "gibson-es-175": {
+   "name": "Gibson ES-175",
+   "cat": "guitar",
+   "color": "#c8862a",
+   "maker": "깁슨 · 1949년~",
+   "desc": "재즈 기타리스트들이 즐겨 쓴 풀 할로우 아치톱으로, 스티브 하우의 대표 기타다."
+  },
+  "ronson-les-paul-custom": {
+   "name": "Gibson Les Paul Custom (stripped)",
+   "cat": "guitar",
+   "color": "#d9b07a",
+   "maker": "깁슨 · 1968년",
+   "desc": "원래 검은색이던 레스폴 커스텀의 칠을 1970년에 벗겨 나무색이 된 믹 론슨의 기타다."
+  }
+ }
+}

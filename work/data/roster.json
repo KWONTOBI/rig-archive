@@ -1,0 +1,2032 @@
+{
+ "intl_guitar": [
+  {
+   "name": "Sister Rosetta Tharpe",
+   "rank": "RS250 #6"
+  },
+  {
+   "name": "Joni Mitchell",
+   "rank": "RS250 #9"
+  },
+  {
+   "name": "Jimmy Nolen",
+   "rank": "RS250 #12"
+  },
+  {
+   "name": "Robert Johnson",
+   "rank": "RS250 #16"
+  },
+  {
+   "name": "Mother Maybelle Carter",
+   "rank": "RS250 #17"
+  },
+  {
+   "name": "Freddie King",
+   "rank": "RS250 #19"
+  },
+  {
+   "name": "James Burton",
+   "rank": "RS250 #24"
+  },
+  {
+   "name": "Eddie Hazel",
+   "rank": "RS250 #29"
+  },
+  {
+   "name": "Elizabeth Cotten",
+   "rank": "RS250 #36"
+  },
+  {
+   "name": "Malcolm Young",
+   "rank": "RS250 #38"
+  },
+  {
+   "name": "Chet Atkins",
+   "rank": "RS250 #39"
+  },
+  {
+   "name": "John Fahey",
+   "rank": "RS250 #40"
+  },
+  {
+   "name": "Bo Diddley",
+   "rank": "RS250 #41"
+  },
+  {
+   "name": "Vernon Reid",
+   "rank": "RS250 #42"
+  },
+  {
+   "name": "Ed O'Brien",
+   "rank": "RS250 #43"
+  },
+  {
+   "name": "Johnny Ramone",
+   "rank": "RS250 #44"
+  },
+  {
+   "name": "Steve Cropper",
+   "rank": "RS250 #45"
+  },
+  {
+   "name": "Frank Zappa",
+   "rank": "RS250 #46"
+  },
+  {
+   "name": "Curtis Mayfield",
+   "rank": "RS250 #48"
+  },
+  {
+   "name": "PJ Harvey",
+   "rank": "RS250 #49"
+  },
+  {
+   "name": "Elmore James",
+   "rank": "RS250 #50"
+  },
+  {
+   "name": "Tom Verlaine",
+   "rank": "RS250 #51"
+  },
+  {
+   "name": "John Lee Hooker",
+   "rank": "RS250 #52"
+  },
+  {
+   "name": "Trey Anastasio",
+   "rank": "RS250 #53"
+  },
+  {
+   "name": "Mick Taylor",
+   "rank": "RS250 #55"
+  },
+  {
+   "name": "Lee Ranaldo",
+   "rank": "RS250 #57"
+  },
+  {
+   "name": "Robert Fripp",
+   "rank": "RS250 #59"
+  },
+  {
+   "name": "Scotty Moore",
+   "rank": "RS250 #60"
+  },
+  {
+   "name": "Richard Thompson",
+   "rank": "RS250 #63"
+  },
+  {
+   "name": "Carrie Brownstein",
+   "rank": "RS250 #64"
+  },
+  {
+   "name": "T-Bone Walker",
+   "rank": "RS250 #65"
+  },
+  {
+   "name": "Ry Cooder",
+   "rank": "RS250 #66"
+  },
+  {
+   "name": "Les Paul",
+   "rank": "RS250 #68"
+  },
+  {
+   "name": "Robbie Robertson",
+   "rank": "RS250 #69"
+  },
+  {
+   "name": "Django Reinhardt",
+   "rank": "RS250 #70"
+  },
+  {
+   "name": "Franco Luambo",
+   "rank": "RS250 #71"
+  },
+  {
+   "name": "Hubert Sumlin",
+   "rank": "RS250 #73"
+  },
+  {
+   "name": "Joan Jett",
+   "rank": "RS250 #76"
+  },
+  {
+   "name": "Willie Nelson",
+   "rank": "RS250 #77"
+  },
+  {
+   "name": "Charlie Christian",
+   "rank": "RS250 #78"
+  },
+  {
+   "name": "Ernie Isley",
+   "rank": "RS250 #79"
+  },
+  {
+   "name": "Bert Jansch",
+   "rank": "RS250 #81"
+  },
+  {
+   "name": "Adrian Smith",
+   "rank": "RS250 #83"
+  },
+  {
+   "name": "Dave Murray",
+   "rank": "RS250 #83"
+  },
+  {
+   "name": "Muddy Waters",
+   "rank": "RS250 #84"
+  },
+  {
+   "name": "Sonny Sharrock",
+   "rank": "RS250 #86"
+  },
+  {
+   "name": "Poison Ivy",
+   "rank": "RS250 #87"
+  },
+  {
+   "name": "Lou Reed",
+   "rank": "RS250 #89"
+  },
+  {
+   "name": "Cat Coore",
+   "rank": "RS250 #91"
+  },
+  {
+   "name": "Leo Nocentelli",
+   "rank": "RS250 #93"
+  },
+  {
+   "name": "Mary Timony",
+   "rank": "RS250 #95"
+  },
+  {
+   "name": "Stephen Malkmus",
+   "rank": "RS250 #97"
+  },
+  {
+   "name": "Link Wray",
+   "rank": "RS250 #98"
+  },
+  {
+   "name": "Kerry King",
+   "rank": "RS250 #100"
+  },
+  {
+   "name": "John Fogerty",
+   "rank": "RS250 #101"
+  },
+  {
+   "name": "Ali Farka Touré",
+   "rank": "RS250 #104"
+  },
+  {
+   "name": "Peter Buck",
+   "rank": "RS250 #106"
+  },
+  {
+   "name": "Clarence White",
+   "rank": "RS250 #107"
+  },
+  {
+   "name": "Merle Travis",
+   "rank": "RS250 #108"
+  },
+  {
+   "name": "Lindsey Buckingham",
+   "rank": "RS250 #110"
+  },
+  {
+   "name": "Kelly Johnson",
+   "rank": "RS250 #111"
+  },
+  {
+   "name": "Rowland S. Howard",
+   "rank": "RS250 #112"
+  },
+  {
+   "name": "Allen Collins",
+   "rank": "RS250 #113"
+  },
+  {
+   "name": "Gary Rossington",
+   "rank": "RS250 #113"
+  },
+  {
+   "name": "Robert Quine",
+   "rank": "RS250 #114"
+  },
+  {
+   "name": "Nels Cline",
+   "rank": "RS250 #115"
+  },
+  {
+   "name": "Ana da Silva",
+   "rank": "RS250 #116"
+  },
+  {
+   "name": "Albert Collins",
+   "rank": "RS250 #117"
+  },
+  {
+   "name": "Adrian Belew",
+   "rank": "RS250 #118"
+  },
+  {
+   "name": "Donita Sparks",
+   "rank": "RS250 #119"
+  },
+  {
+   "name": "Warren Haynes",
+   "rank": "RS250 #120"
+  },
+  {
+   "name": "Dick Dale",
+   "rank": "RS250 #121"
+  },
+  {
+   "name": "King Sunny Adé",
+   "rank": "RS250 #122"
+  },
+  {
+   "name": "Stone Gossard",
+   "rank": "RS250 #124"
+  },
+  {
+   "name": "Viv Albertine",
+   "rank": "RS250 #125"
+  },
+  {
+   "name": "Kim Thayil",
+   "rank": "RS250 #126"
+  },
+  {
+   "name": "Bob Stinson",
+   "rank": "RS250 #128"
+  },
+  {
+   "name": "Nita Strauss",
+   "rank": "RS250 #129"
+  },
+  {
+   "name": "Nils Lofgren",
+   "rank": "RS250 #132"
+  },
+  {
+   "name": "Robert Cray",
+   "rank": "RS250 #133"
+  },
+  {
+   "name": "Bob Mould",
+   "rank": "RS250 #134"
+  },
+  {
+   "name": "Roger McGuinn",
+   "rank": "RS250 #135"
+  },
+  {
+   "name": "Liz Phair",
+   "rank": "RS250 #137"
+  },
+  {
+   "name": "Teenie Hodges",
+   "rank": "RS250 #138"
+  },
+  {
+   "name": "Susan Tedeschi",
+   "rank": "RS250 #139"
+  },
+  {
+   "name": "Stephen Stills",
+   "rank": "RS250 #140"
+  },
+  {
+   "name": "Fredrik Thordendal",
+   "rank": "RS250 #141"
+  },
+  {
+   "name": "João Gilberto",
+   "rank": "RS250 #142"
+  },
+  {
+   "name": "Ira Kaplan",
+   "rank": "RS250 #143"
+  },
+  {
+   "name": "Odetta",
+   "rank": "RS250 #144"
+  },
+  {
+   "name": "Dickey Betts",
+   "rank": "RS250 #145"
+  },
+  {
+   "name": "Mike Bloomfield",
+   "rank": "RS250 #146"
+  },
+  {
+   "name": "Memphis Minnie",
+   "rank": "RS250 #147"
+  },
+  {
+   "name": "Ike Turner",
+   "rank": "RS250 #148"
+  },
+  {
+   "name": "Ron Asheton",
+   "rank": "RS250 #149"
+  },
+  {
+   "name": "Marissa Paternoster",
+   "rank": "RS250 #150"
+  },
+  {
+   "name": "Pete Cosey",
+   "rank": "RS250 #151"
+  },
+  {
+   "name": "Ani DiFranco",
+   "rank": "RS250 #152"
+  },
+  {
+   "name": "Otis Rush",
+   "rank": "RS250 #153"
+  },
+  {
+   "name": "Bill Frisell",
+   "rank": "RS250 #154"
+  },
+  {
+   "name": "Yvette Young",
+   "rank": "RS250 #155"
+  },
+  {
+   "name": "Carl Perkins",
+   "rank": "RS250 #156"
+  },
+  {
+   "name": "Johnny Thunders",
+   "rank": "RS250 #158"
+  },
+  {
+   "name": "John Lennon",
+   "rank": "RS250 #159"
+  },
+  {
+   "name": "Kelley Deal",
+   "rank": "RS250 #160"
+  },
+  {
+   "name": "Rosinha de Valença",
+   "rank": "RS250 #162"
+  },
+  {
+   "name": "Wah Wah Watson",
+   "rank": "RS250 #163"
+  },
+  {
+   "name": "Dave Davies",
+   "rank": "RS250 #164"
+  },
+  {
+   "name": "Rokia Traoré",
+   "rank": "RS250 #165"
+  },
+  {
+   "name": "Johnny Winter",
+   "rank": "RS250 #166"
+  },
+  {
+   "name": "James Williamson",
+   "rank": "RS250 #167"
+  },
+  {
+   "name": "John Cipolina",
+   "rank": "RS250 #168"
+  },
+  {
+   "name": "Jessie Mae Hemphill",
+   "rank": "RS250 #169"
+  },
+  {
+   "name": "Phil Manzanera",
+   "rank": "RS250 #170"
+  },
+  {
+   "name": "D. Boon",
+   "rank": "RS250 #171"
+  },
+  {
+   "name": "Chrissie Hynde",
+   "rank": "RS250 #172"
+  },
+  {
+   "name": "Marty Stuart",
+   "rank": "RS250 #174"
+  },
+  {
+   "name": "Sadie Dupuis",
+   "rank": "RS250 #176"
+  },
+  {
+   "name": "Rodrigo Sánchez",
+   "rank": "RS250 #177"
+  },
+  {
+   "name": "Gabriela Quintero",
+   "rank": "RS250 #177"
+  },
+  {
+   "name": "Skip James",
+   "rank": "RS250 #178"
+  },
+  {
+   "name": "Ernest Ranglin",
+   "rank": "RS250 #179"
+  },
+  {
+   "name": "Mike Campbell",
+   "rank": "RS250 #180"
+  },
+  {
+   "name": "Larissa Strickland",
+   "rank": "RS250 #181"
+  },
+  {
+   "name": "Earl \"Chinna\" Smith",
+   "rank": "RS250 #182"
+  },
+  {
+   "name": "Roy Buchanan",
+   "rank": "RS250 #183"
+  },
+  {
+   "name": "Eldon Shamblin",
+   "rank": "RS250 #184"
+  },
+  {
+   "name": "Peggy Jones",
+   "rank": "RS250 #185"
+  },
+  {
+   "name": "Marc Ribot",
+   "rank": "RS250 #187"
+  },
+  {
+   "name": "Marnie Stern",
+   "rank": "RS250 #188"
+  },
+  {
+   "name": "Lightnin' Hopkins",
+   "rank": "RS250 #190"
+  },
+  {
+   "name": "Chamberlain Edward \"Spunky\" Alford",
+   "rank": "RS250 #191"
+  },
+  {
+   "name": "Lita Ford",
+   "rank": "RS250 #192"
+  },
+  {
+   "name": "David Lindley",
+   "rank": "RS250 #193"
+  },
+  {
+   "name": "Brian Robertson",
+   "rank": "RS250 #194"
+  },
+  {
+   "name": "Scott Gorham",
+   "rank": "RS250 #194"
+  },
+  {
+   "name": "Greg Ginn",
+   "rank": "RS250 #195"
+  },
+  {
+   "name": "James Taylor",
+   "rank": "RS250 #196"
+  },
+  {
+   "name": "Jerry Reed",
+   "rank": "RS250 #198"
+  },
+  {
+   "name": "Bombino",
+   "rank": "RS250 #199"
+  },
+  {
+   "name": "Christone \"Kingfish\" Ingram",
+   "rank": "RS250 #200"
+  },
+  {
+   "name": "Garry Shider",
+   "rank": "RS250 #201"
+  },
+  {
+   "name": "Vince Gill",
+   "rank": "RS250 #202"
+  },
+  {
+   "name": "Grant Green",
+   "rank": "RS250 #203"
+  },
+  {
+   "name": "Lynn Taitt",
+   "rank": "RS250 #204"
+  },
+  {
+   "name": "Hugh McCracken",
+   "rank": "RS250 #206"
+  },
+  {
+   "name": "Justin Broadrick",
+   "rank": "RS250 #207"
+  },
+  {
+   "name": "Amadou Bagayoko",
+   "rank": "RS250 #208"
+  },
+  {
+   "name": "Kaki King",
+   "rank": "RS250 #210"
+  },
+  {
+   "name": "Nick Zinner",
+   "rank": "RS250 #211"
+  }
+ ],
+ "intl_bass": [
+  {
+   "name": "Charles Mingus",
+   "rank": "RS50Bass #2"
+  },
+  {
+   "name": "Ron Carter",
+   "rank": "RS50Bass #10"
+  },
+  {
+   "name": "Phil Lesh",
+   "rank": "RS50Bass #11"
+  },
+  {
+   "name": "Willie Dixon",
+   "rank": "RS50Bass #12"
+  },
+  {
+   "name": "Donald \"Duck\" Dunn",
+   "rank": "RS50Bass #15"
+  },
+  {
+   "name": "Charlie Haden",
+   "rank": "RS50Bass #16"
+  },
+  {
+   "name": "Robbie Shakespeare",
+   "rank": "RS50Bass #17"
+  },
+  {
+   "name": "Rick Danko",
+   "rank": "RS50Bass #20"
+  },
+  {
+   "name": "Bill Wyman",
+   "rank": "RS50Bass #23"
+  },
+  {
+   "name": "Israel \"Cachao\" López",
+   "rank": "RS50Bass #26"
+  },
+  {
+   "name": "David Hood",
+   "rank": "RS50Bass #27"
+  },
+  {
+   "name": "Aston \"Family Man\" Barrett",
+   "rank": "RS50Bass #28"
+  },
+  {
+   "name": "Tina Weymouth",
+   "rank": "RS50Bass #29"
+  },
+  {
+   "name": "Bob Moore",
+   "rank": "RS50Bass #30"
+  },
+  {
+   "name": "Bernard Edwards",
+   "rank": "RS50Bass #31"
+  },
+  {
+   "name": "Sting",
+   "rank": "RS50Bass #32"
+  },
+  {
+   "name": "Richard Davis",
+   "rank": "RS50Bass #34"
+  },
+  {
+   "name": "Louis Johnson",
+   "rank": "RS50Bass #35"
+  },
+  {
+   "name": "John McVie",
+   "rank": "RS50Bass #37"
+  },
+  {
+   "name": "Kim Gordon",
+   "rank": "RS50Bass #39"
+  },
+  {
+   "name": "Bill Black",
+   "rank": "RS50Bass #40"
+  },
+  {
+   "name": "George Porter Jr.",
+   "rank": "RS50Bass #41"
+  },
+  {
+   "name": "Mike Watt",
+   "rank": "RS50Bass #43"
+  },
+  {
+   "name": "Joseph Makwela",
+   "rank": "RS50Bass #44"
+  },
+  {
+   "name": "Peter Hook",
+   "rank": "RS50Bass #46"
+  },
+  {
+   "name": "Leland Sklar",
+   "rank": "RS50Bass #47"
+  },
+  {
+   "name": "Kim Deal",
+   "rank": "RS50Bass #48"
+  },
+  {
+   "name": "John Deacon",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Adam Clayton",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Nathan East",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Anthony Jackson",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Abraham Laboriel",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Jeff Ament",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Mike Dirnt",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Chris Wolstenholme",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Colin Greenwood",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Jason Newsted",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Paul Simonon",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "Tal Wilkenfeld",
+   "rank": "supplement (not in RS50)"
+  },
+  {
+   "name": "MonoNeon",
+   "rank": "supplement (not in RS50)"
+  }
+ ],
+ "intl_drums": [
+  {
+   "name": "Hal Blaine",
+   "rank": "RS100Drums #5"
+  },
+  {
+   "name": "Clyde Stubblefield",
+   "rank": "RS100Drums #6"
+  },
+  {
+   "name": "John \"Jabo\" Starks",
+   "rank": "RS100Drums #6"
+  },
+  {
+   "name": "Gene Krupa",
+   "rank": "RS100Drums #7"
+  },
+  {
+   "name": "Mitch Mitchell",
+   "rank": "RS100Drums #8"
+  },
+  {
+   "name": "Al Jackson Jr.",
+   "rank": "RS100Drums #9"
+  },
+  {
+   "name": "Benny Benjamin",
+   "rank": "RS100Drums #11"
+  },
+  {
+   "name": "D.J. Fontana",
+   "rank": "RS100Drums #13"
+  },
+  {
+   "name": "Bill Bruford",
+   "rank": "RS100Drums #16"
+  },
+  {
+   "name": "Terry Bozzio",
+   "rank": "RS100Drums #17"
+  },
+  {
+   "name": "Zigaboo Modeliste",
+   "rank": "RS100Drums #18"
+  },
+  {
+   "name": "Tony Williams",
+   "rank": "RS100Drums #19"
+  },
+  {
+   "name": "Bernard Purdie",
+   "rank": "RS100Drums #20"
+  },
+  {
+   "name": "Ian Paice",
+   "rank": "RS100Drums #21"
+  },
+  {
+   "name": "Levon Helm",
+   "rank": "RS100Drums #22"
+  },
+  {
+   "name": "Elvin Jones",
+   "rank": "RS100Drums #23"
+  },
+  {
+   "name": "Earl Palmer",
+   "rank": "RS100Drums #25"
+  },
+  {
+   "name": "Carmine Appice",
+   "rank": "RS100Drums #28"
+  },
+  {
+   "name": "Carlton Barrett",
+   "rank": "RS100Drums #29"
+  },
+  {
+   "name": "Clifton James",
+   "rank": "RS100Drums #30"
+  },
+  {
+   "name": "Roger Hawkins",
+   "rank": "RS100Drums #31"
+  },
+  {
+   "name": "James Gadson",
+   "rank": "RS100Drums #32"
+  },
+  {
+   "name": "Tony Allen",
+   "rank": "RS100Drums #33"
+  },
+  {
+   "name": "Mickey Hart",
+   "rank": "RS100Drums #34"
+  },
+  {
+   "name": "Bill Kreutzmann",
+   "rank": "RS100Drums #34"
+  },
+  {
+   "name": "Fred Below",
+   "rank": "RS100Drums #35"
+  },
+  {
+   "name": "Steve Smith",
+   "rank": "RS100Drums #36"
+  },
+  {
+   "name": "Jim Keltner",
+   "rank": "RS100Drums #38"
+  },
+  {
+   "name": "Ramon \"Tiki\" Fulwood",
+   "rank": "RS100Drums #39"
+  },
+  {
+   "name": "Jack DeJohnette",
+   "rank": "RS100Drums #40"
+  },
+  {
+   "name": "Carter Beauford",
+   "rank": "RS100Drums #41"
+  },
+  {
+   "name": "Bill Ward",
+   "rank": "RS100Drums #42"
+  },
+  {
+   "name": "Jerry Allison",
+   "rank": "RS100Drums #44"
+  },
+  {
+   "name": "Billy Cobham",
+   "rank": "RS100Drums #45"
+  },
+  {
+   "name": "Dave Garibaldi",
+   "rank": "RS100Drums #46"
+  },
+  {
+   "name": "Dave Lombardo",
+   "rank": "RS100Drums #47"
+  },
+  {
+   "name": "John \"Drumbo\" French",
+   "rank": "RS100Drums #48"
+  },
+  {
+   "name": "Cozy Powell",
+   "rank": "RS100Drums #50"
+  },
+  {
+   "name": "Alex Van Halen",
+   "rank": "RS100Drums #51"
+  },
+  {
+   "name": "Matt Cameron",
+   "rank": "RS100Drums #52"
+  },
+  {
+   "name": "Jimmy Chamberlin",
+   "rank": "RS100Drums #53"
+  },
+  {
+   "name": "Max Weinberg",
+   "rank": "RS100Drums #55"
+  },
+  {
+   "name": "Richie Hayward",
+   "rank": "RS100Drums #56"
+  },
+  {
+   "name": "Manu Katché",
+   "rank": "RS100Drums #57"
+  },
+  {
+   "name": "Sheila E.",
+   "rank": "RS100Drums #58"
+  },
+  {
+   "name": "Jim Gordon",
+   "rank": "RS100Drums #59"
+  },
+  {
+   "name": "Mick Fleetwood",
+   "rank": "RS100Drums #60"
+  },
+  {
+   "name": "Clem Burke",
+   "rank": "RS100Drums #61"
+  },
+  {
+   "name": "Tony Thompson",
+   "rank": "RS100Drums #62"
+  },
+  {
+   "name": "Dennis Chambers",
+   "rank": "RS100Drums #63"
+  }
+ ],
+ "intl_keys": [
+  {
+   "name": "Ray Charles",
+   "rank": "MusicRadar27 #9"
+  },
+  {
+   "name": "Richard Barbieri",
+   "rank": "MusicRadar27 #12"
+  },
+  {
+   "name": "Steve Winwood",
+   "rank": "MusicRadar27 #17"
+  },
+  {
+   "name": "George Duke",
+   "rank": "MusicRadar27 #19"
+  },
+  {
+   "name": "Nicky Hopkins",
+   "rank": "MusicRadar27 #21"
+  },
+  {
+   "name": "Vadim Pruzhanov",
+   "rank": "MusicRadar27 #23"
+  },
+  {
+   "name": "Billy Currie",
+   "rank": "MusicRadar27 #24"
+  },
+  {
+   "name": "Ramsey Lewis",
+   "rank": "MusicRadar27 #25"
+  },
+  {
+   "name": "Lonnie Liston Smith",
+   "rank": "MusicRadar27 #26"
+  },
+  {
+   "name": "Frank McComb",
+   "rank": "MusicRadar27 #27"
+  },
+  {
+   "name": "Derek Sherinian",
+   "rank": "MusicRadar21stC #1"
+  },
+  {
+   "name": "Jacob Collier",
+   "rank": "MusicRadar21stC #3"
+  },
+  {
+   "name": "Woody Goss",
+   "rank": "MusicRadar21stC #4"
+  },
+  {
+   "name": "Shaun Martin",
+   "rank": "MusicRadar21stC #8"
+  },
+  {
+   "name": "Ben Folds",
+   "rank": "MusicRadar21stC #9"
+  },
+  {
+   "name": "Alicia Keys",
+   "rank": "MusicRadar21stC #10"
+  },
+  {
+   "name": "Mark Kelly",
+   "rank": "MusicRadar80s90s #3"
+  },
+  {
+   "name": "Vince Clarke",
+   "rank": "MusicRadar80s90s #4"
+  },
+  {
+   "name": "Nick Rhodes",
+   "rank": "MusicRadar80s90s #5"
+  },
+  {
+   "name": "Howard Jones",
+   "rank": "MusicRadar80s90s #7"
+  },
+  {
+   "name": "David Paich",
+   "rank": "MusicRadar80s90s #8"
+  },
+  {
+   "name": "Thomas Dolby",
+   "rank": "MusicRadar80s90s #9"
+  },
+  {
+   "name": "Martin Gore",
+   "rank": "MusicRadar80s90s #10"
+  },
+  {
+   "name": "Dave Greenfield",
+   "rank": "supplement"
+  },
+  {
+   "name": "Al Kooper",
+   "rank": "supplement"
+  },
+  {
+   "name": "Dr. John",
+   "rank": "supplement"
+  },
+  {
+   "name": "Jens Johansson",
+   "rank": "supplement"
+  },
+  {
+   "name": "Patrick Moraz",
+   "rank": "supplement"
+  },
+  {
+   "name": "Geoff Downes",
+   "rank": "supplement"
+  }
+ ],
+ "jp": [
+  {
+   "name": "Takeshi Terauchi",
+   "ja": "寺内タケシ",
+   "part": "guitar",
+   "band": "寺内タケシとブルージーンズ",
+   "era": "1960s",
+   "source": "famous artist (エレキの神様)"
+  },
+  {
+   "name": "Hiroshi Kamayatsu",
+   "ja": "かまやつひろし",
+   "part": "guitar",
+   "band": "ザ・スパイダース",
+   "era": "1960s",
+   "source": "famous band (GS)"
+  },
+  {
+   "name": "Takayuki Inoue",
+   "ja": "井上堯之",
+   "part": "guitar",
+   "band": "ザ・スパイダース / PYG",
+   "era": "1960s",
+   "source": "famous band (GS)"
+  },
+  {
+   "name": "Katsuo Ohno",
+   "ja": "大野克夫",
+   "part": "keys",
+   "band": "ザ・スパイダース / PYG",
+   "era": "1960s",
+   "source": "famous band (GS)"
+  },
+  {
+   "name": "Shigeru Narumo",
+   "ja": "成毛滋",
+   "part": "guitar",
+   "band": "フライド・エッグ",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Hideki Ishima",
+   "ja": "石間秀機",
+   "part": "guitar",
+   "band": "フラワー・トラベリン・バンド",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takashi Mizutani",
+   "ja": "水谷孝",
+   "part": "guitar",
+   "band": "裸のラリーズ",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Keiji Haino",
+   "ja": "灰野敬二",
+   "part": "guitar",
+   "band": "不失者",
+   "era": "1970s",
+   "source": "Rolling Stone 250 Greatest Guitarists #214"
+  },
+  {
+   "name": "Haruomi Hosono",
+   "ja": "細野晴臣",
+   "part": "bass",
+   "band": "はっぴいえんど / YMO",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Shigeru Suzuki",
+   "ja": "鈴木茂",
+   "part": "guitar",
+   "band": "はっぴいえんど / ティン・パン・アレー",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takashi Matsumoto",
+   "ja": "松本隆",
+   "part": "drums",
+   "band": "はっぴいえんど",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yukihiro Takahashi",
+   "ja": "高橋幸宏",
+   "part": "drums",
+   "band": "サディスティック・ミカ・バンド / YMO",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Masayoshi Takanaka",
+   "ja": "高中正義",
+   "part": "guitar",
+   "band": "サディスティック・ミカ・バンド / ソロ",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Char",
+   "ja": "Char (竹中尚人)",
+   "part": "guitar",
+   "band": "ソロ / Pink Cloud",
+   "era": "1970s",
+   "source": "famous artist (ギター・マガジン「ニッポンの偉大なギタリスト100」上位常連)"
+  },
+  {
+   "name": "Kazumi Watanabe",
+   "ja": "渡辺香津美",
+   "part": "guitar",
+   "band": "ソロ / KYLYN",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Kenji Omura",
+   "ja": "大村憲司",
+   "part": "guitar",
+   "band": "ソロ / YMOサポート",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Ryo Kawasaki",
+   "ja": "川崎燎",
+   "part": "guitar",
+   "band": "ソロ",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Tatsuro Yamashita",
+   "ja": "山下達郎",
+   "part": "guitar",
+   "band": "シュガー・ベイブ / ソロ",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Shuichi \"Ponta\" Murakami",
+   "ja": "村上\"ポンタ\"秀一",
+   "part": "drums",
+   "band": "セッション",
+   "era": "1970s",
+   "source": "famous session player"
+  },
+  {
+   "name": "Tsugutoshi Goto",
+   "ja": "後藤次利",
+   "part": "bass",
+   "band": "サディスティックス / セッション",
+   "era": "1970s",
+   "source": "famous session player"
+  },
+  {
+   "name": "Yoshihiro Naruse",
+   "ja": "鳴瀬喜博",
+   "part": "bass",
+   "band": "カシオペア / 金子マリ&バックスバニー",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yuji Ohno",
+   "ja": "大野雄二",
+   "part": "keys",
+   "band": "ソロ (ルパン三世)",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Issei Noro",
+   "ja": "野呂一生",
+   "part": "guitar",
+   "band": "カシオペア",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tetsuo Sakurai",
+   "ja": "櫻井哲夫",
+   "part": "bass",
+   "band": "カシオペア",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Minoru Mukaiya",
+   "ja": "向谷実",
+   "part": "keys",
+   "band": "カシオペア",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akira Jimbo",
+   "ja": "神保彰",
+   "part": "drums",
+   "band": "カシオペア",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Masahiro Andoh",
+   "ja": "安藤正容",
+   "part": "guitar",
+   "band": "T-SQUARE",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hirotaka Izumi",
+   "ja": "和泉宏隆",
+   "part": "keys",
+   "band": "T-SQUARE",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Mitsuru Sutoh",
+   "ja": "須藤満",
+   "part": "bass",
+   "band": "T-SQUARE",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hiroyuki Noritake",
+   "ja": "則竹裕之",
+   "part": "drums",
+   "band": "T-SQUARE",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Masami Tsuchiya",
+   "ja": "土屋昌巳",
+   "part": "guitar",
+   "band": "一風堂",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akira Takasaki",
+   "ja": "高崎晃",
+   "part": "guitar",
+   "band": "LOUDNESS",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Masayoshi Yamashita",
+   "ja": "山下昌良",
+   "part": "bass",
+   "band": "LOUDNESS",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Munetaka Higuchi",
+   "ja": "樋口宗孝",
+   "part": "drums",
+   "band": "LOUDNESS",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tomoyasu Hotei",
+   "ja": "布袋寅泰",
+   "part": "guitar",
+   "band": "BOØWY / COMPLEX / ソロ",
+   "era": "1980s",
+   "source": "famous band (ギター・マガジン「ニッポンの偉大なギタリスト100」1位)"
+  },
+  {
+   "name": "Tsunematsu Matsui",
+   "ja": "松井常松",
+   "part": "bass",
+   "band": "BOØWY",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Makoto Takahashi",
+   "ja": "高橋まこと",
+   "part": "drums",
+   "band": "BOØWY",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tetsuya Komuro",
+   "ja": "小室哲哉",
+   "part": "keys",
+   "band": "TM NETWORK",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Michiya Haruhata",
+   "ja": "春畑道哉",
+   "part": "guitar",
+   "band": "TUBE",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tak Matsumoto",
+   "ja": "松本孝弘",
+   "part": "guitar",
+   "band": "B'z",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hide",
+   "ja": "hide (松本秀人)",
+   "part": "guitar",
+   "band": "X JAPAN",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Pata",
+   "ja": "PATA (石塚智昭)",
+   "part": "guitar",
+   "band": "X JAPAN",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Taiji",
+   "ja": "TAIJI (沢田泰司)",
+   "part": "bass",
+   "band": "X JAPAN",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Heath",
+   "ja": "HEATH (森江博)",
+   "part": "bass",
+   "band": "X JAPAN",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yoshiki",
+   "ja": "YOSHIKI (林佳樹)",
+   "part": "drums",
+   "band": "X JAPAN",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Sugizo",
+   "ja": "SUGIZO",
+   "part": "guitar",
+   "band": "LUNA SEA",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Inoran",
+   "ja": "INORAN",
+   "part": "guitar",
+   "band": "LUNA SEA",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "J",
+   "ja": "J (小野瀬潤)",
+   "part": "bass",
+   "band": "LUNA SEA",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Shinya",
+   "ja": "真矢",
+   "part": "drums",
+   "band": "LUNA SEA",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ken",
+   "ja": "ken (北村健)",
+   "part": "guitar",
+   "band": "L'Arc~en~Ciel",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tetsuya",
+   "ja": "tetsuya (小林哲也)",
+   "part": "bass",
+   "band": "L'Arc~en~Ciel",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yukihiro",
+   "ja": "yukihiro (淡路幸宏)",
+   "part": "drums",
+   "band": "L'Arc~en~Ciel",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takuro",
+   "ja": "TAKURO",
+   "part": "guitar",
+   "band": "GLAY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hisashi",
+   "ja": "HISASHI",
+   "part": "guitar",
+   "band": "GLAY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Jiro",
+   "ja": "JIRO",
+   "part": "bass",
+   "band": "GLAY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Emma",
+   "ja": "EMMA (菊地英昭)",
+   "part": "guitar",
+   "band": "THE YELLOW MONKEY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Heesey",
+   "ja": "HEESEY (廣瀬洋一)",
+   "part": "bass",
+   "band": "THE YELLOW MONKEY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Annie",
+   "ja": "ANNIE (菊地英二)",
+   "part": "drums",
+   "band": "THE YELLOW MONKEY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tetsuya Miwa",
+   "ja": "三輪テツヤ",
+   "part": "guitar",
+   "band": "スピッツ",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akihiro Tamura",
+   "ja": "田村明浩",
+   "part": "bass",
+   "band": "スピッツ",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kenichi Tahara",
+   "ja": "田原健一",
+   "part": "guitar",
+   "band": "Mr.Children",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Keisuke Nakagawa",
+   "ja": "中川敬輔",
+   "part": "bass",
+   "band": "Mr.Children",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Daita",
+   "ja": "DAITA",
+   "part": "guitar",
+   "band": "SIAM SHADE",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kenichi Asai",
+   "ja": "浅井健一",
+   "part": "guitar",
+   "band": "BLANKEY JET CITY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Toshiyuki Terui",
+   "ja": "照井利幸",
+   "part": "bass",
+   "band": "BLANKEY JET CITY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tatsuya Nakamura",
+   "ja": "中村達也",
+   "part": "drums",
+   "band": "BLANKEY JET CITY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Futoshi Abe",
+   "ja": "アベフトシ",
+   "part": "guitar",
+   "band": "THEE MICHELLE GUN ELEPHANT",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Koji Ueno",
+   "ja": "ウエノコウジ",
+   "part": "bass",
+   "band": "THEE MICHELLE GUN ELEPHANT",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kazuyuki Kuhara",
+   "ja": "クハラカズユキ",
+   "part": "drums",
+   "band": "THEE MICHELLE GUN ELEPHANT",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hisako Tabuchi",
+   "ja": "田渕ひさ子",
+   "part": "guitar",
+   "band": "NUMBER GIRL",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kentaro Nakao",
+   "ja": "中尾憲太郎",
+   "part": "bass",
+   "band": "NUMBER GIRL",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ahito Inazawa",
+   "ja": "アヒト・イナザワ",
+   "part": "drums",
+   "band": "NUMBER GIRL",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ken Yokoyama",
+   "ja": "横山健",
+   "part": "guitar",
+   "band": "Hi-STANDARD",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akihiro Namba",
+   "ja": "難波章浩",
+   "part": "bass",
+   "band": "Hi-STANDARD",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Wata",
+   "ja": "Wata",
+   "part": "guitar",
+   "band": "Boris",
+   "era": "1990s",
+   "source": "Rolling Stone 250 Greatest Guitarists #92"
+  },
+  {
+   "name": "Keigo Oyamada",
+   "ja": "小山田圭吾",
+   "part": "guitar",
+   "band": "Cornelius",
+   "era": "1990s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Kaoru",
+   "ja": "薫",
+   "part": "guitar",
+   "band": "DIR EN GREY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Die",
+   "ja": "Die",
+   "part": "guitar",
+   "band": "DIR EN GREY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ikuo",
+   "ja": "IKUO",
+   "part": "bass",
+   "band": "BULL ZEICHEN 88 / セッション",
+   "era": "2000s",
+   "source": "famous session player"
+  },
+  {
+   "name": "Ryo Okumoto",
+   "ja": "奥本亮",
+   "part": "keys",
+   "band": "Spock's Beard",
+   "era": "1990s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Seiji Kameda",
+   "ja": "亀田誠治",
+   "part": "bass",
+   "band": "東京事変",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ryosuke Nagaoka",
+   "ja": "長岡亮介 (浮雲)",
+   "part": "guitar",
+   "band": "東京事変 / ペトロールズ",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ichiyo Izawa",
+   "ja": "伊澤一葉",
+   "part": "keys",
+   "band": "東京事変 / the HIATUS",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Miyavi",
+   "ja": "MIYAVI",
+   "part": "guitar",
+   "band": "ソロ",
+   "era": "2000s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Syu",
+   "ja": "SYU",
+   "part": "guitar",
+   "band": "GALNERYUS",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kotaro Oshio",
+   "ja": "押尾コータロー",
+   "part": "guitar",
+   "band": "ソロ",
+   "era": "2000s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Hiromi Uehara",
+   "ja": "上原ひろみ",
+   "part": "keys",
+   "band": "ソロ",
+   "era": "2000s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Shinichi Ubukata",
+   "ja": "生形真一",
+   "part": "guitar",
+   "band": "ELLEGARDEN / Nothing's Carved In Stone",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hiroaki Masukawa",
+   "ja": "増川弘明",
+   "part": "guitar",
+   "band": "BUMP OF CHICKEN",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yoshifumi Naoi",
+   "ja": "直井由文",
+   "part": "bass",
+   "band": "BUMP OF CHICKEN",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Masafumi Gotoh",
+   "ja": "後藤正文",
+   "part": "guitar",
+   "band": "ASIAN KUNG-FU GENERATION",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kensuke Kita",
+   "ja": "喜多建介",
+   "part": "guitar",
+   "band": "ASIAN KUNG-FU GENERATION",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takahiro Yamada",
+   "ja": "山田貴洋",
+   "part": "bass",
+   "band": "ASIAN KUNG-FU GENERATION",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kiyoshi Ijichi",
+   "ja": "伊地知潔",
+   "part": "drums",
+   "band": "ASIAN KUNG-FU GENERATION",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "TK",
+   "ja": "TK (北嶋徹)",
+   "part": "guitar",
+   "band": "凛として時雨",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Pierre Nakano",
+   "ja": "ピエール中野",
+   "part": "drums",
+   "band": "凛として時雨",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akira Kuwahara",
+   "ja": "桑原彰",
+   "part": "guitar",
+   "band": "RADWIMPS",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yusuke Takeda",
+   "ja": "武田祐介",
+   "part": "bass",
+   "band": "RADWIMPS",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Toru",
+   "ja": "Toru (山下亨)",
+   "part": "guitar",
+   "band": "ONE OK ROCK",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ryota",
+   "ja": "Ryota (小濱良太)",
+   "part": "bass",
+   "band": "ONE OK ROCK",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tomoya",
+   "ja": "Tomoya (神吉智也)",
+   "part": "drums",
+   "band": "ONE OK ROCK",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kanami Tono",
+   "ja": "遠乃歌波",
+   "part": "guitar",
+   "band": "BAND-MAID",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akane Hirose",
+   "ja": "廣瀬茜",
+   "part": "drums",
+   "band": "BAND-MAID",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takayoshi Ohmura",
+   "ja": "大村孝佳",
+   "part": "guitar",
+   "band": "BABYMETAL 神バンド",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Leda",
+   "ja": "Leda",
+   "part": "guitar",
+   "band": "BABYMETAL 神バンド",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Boh",
+   "ja": "BOH",
+   "part": "bass",
+   "band": "BABYMETAL 神バンド",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hideki Aoyama",
+   "ja": "青山英樹",
+   "part": "drums",
+   "band": "BABYMETAL 神バンド",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ichika Nito",
+   "ja": "Ichika Nito",
+   "part": "guitar",
+   "band": "ソロ / ichika",
+   "era": "2010s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Daiki Tsuneta",
+   "ja": "常田大希",
+   "part": "guitar",
+   "band": "King Gnu / millennium parade",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kazuki Arai",
+   "ja": "新井和輝",
+   "part": "bass",
+   "band": "King Gnu",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yu Seki",
+   "ja": "勢喜遊",
+   "part": "drums",
+   "band": "King Gnu",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Daisuke Ozasa",
+   "ja": "小笹大輔",
+   "part": "guitar",
+   "band": "Official髭男dism",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Makoto Narasaki",
+   "ja": "楢﨑誠",
+   "part": "bass",
+   "band": "Official髭男dism",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hiroto Wakai",
+   "ja": "若井滉斗",
+   "part": "guitar",
+   "band": "Mrs. GREEN APPLE",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ryoka Fujisawa",
+   "ja": "藤澤涼架",
+   "part": "keys",
+   "band": "Mrs. GREEN APPLE",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "n-buna",
+   "ja": "n-buna",
+   "part": "guitar",
+   "band": "ヨルシカ",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ayase",
+   "ja": "Ayase",
+   "part": "keys",
+   "band": "YOASOBI",
+   "era": "2020s",
+   "source": "famous band"
+  },
+  {
+   "name": "Fujii Kaze",
+   "ja": "藤井風",
+   "part": "keys",
+   "band": "ソロ",
+   "era": "2020s",
+   "source": "famous artist"
+  }
+ ]
+}

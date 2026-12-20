@@ -1,0 +1,10 @@
+const fs=require("fs");const OUT="/tmp/claude-0/s/355711483429/scratchpad/mod/out-C-bass.json";let a=JSON.parse(fs.readFileSync(OUT));
+const s=a.find(x=>x.id==="sheehan-the-wife");
+s.used="시헌의 주력 베이스로 오래 쓰였다. 험버커 신호와 스플릿 코일 신호를 각각 다른 앰프로 보내, 스플릿 코일로 또렷함을, 험버커로 깨끗하고 꽉 찬 저음을 냈다(bonedo).";
+s.mods[0].what="넥 쪽에 깁슨 EB-0에서 좋아하게 된 험버커(EB-0형 'mudbucker')를 더 달고, 원래 프레시전 스플릿 코일 픽업은 그대로 뒀다.";
+s.sources.push({"title":"Billy Sheehan: Karriere, Spieltechnik und Equipment - bonedo","url":"https://www.bonedo.de/artikel/billy-sheehan-karriere-spieltechnik-und-equipment-des-legendaeren-rockbassisten/"});
+s.result="야마하 Attitude 시그니처 베이스가 이 베이스를 본떠 만들어졌다(Attitude Limited 3도 'The Wife'가 바탕이다). 30주년 한정판 Attitude 30th(30대)도 'The Wife'에서 외관을 따왔고 고음역 스캘럽 지판을 갖췄다.";
+const m=a.find(x=>x.id==="miller-1977-jazz-bass");
+m.used="밀러의 대표 베이스로 오랫동안 스튜디오와 무대의 주력이었다. Premier Guitar에 따르면 1981년 마일스 데이비스 'The Man with the Horn'에서 연주한 바로 그 악기다. 나중에는 원본을 은퇴시키고 같은 방식으로 개조한 같은 시기 예비 베이스를 쓴다.";
+m.mods[2].what="Badass II 브리지를 달았다(Premier Guitar는 '바르톨리니 프리앰프와 Badass 브리지를 단' 베이스라고 적는다).";
+fs.writeFileSync(OUT,JSON.stringify(a,null,2));console.log("ok");

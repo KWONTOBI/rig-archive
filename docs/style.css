@@ -1,0 +1,10 @@
+@font-face{font-family:BH;src:url(BlackHanSans-Regular.woff2) format('woff2')}
+body{margin:0;background:#f3ecdf;color:#1a1714;font:17px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+header{background:#1a1714;color:#f3ecdf;padding:28px 20px}
+header h1{font-family:BH,sans-serif;font-weight:400;margin:0;font-size:32px}
+header p{margin:4px 0 0;opacity:.75}
+main{max-width:720px;margin:0 auto;padding:24px 20px 60px}
+h2{font-family:BH,sans-serif;font-weight:400;font-size:22px;margin:32px 0 8px}
+a{color:#b32a20}
+.note{background:#fffaf0;border:1px solid #d8ccb4;border-radius:12px;padding:14px 16px}
+footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:#6d6458;font-size:14px}

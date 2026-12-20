@@ -1,0 +1,118 @@
+# 아이폰 앱스토어 · 맥 앱스토어 올리는 순서
+
+아이폰과 맥 앱은 **Mac 컴퓨터와 Xcode**(애플의 무료 개발 프로그램)가 있어야 만들 수 있습니다.
+아래 순서를 한 번만 따라 하면 되고, 다음 업데이트부터는 3단계와 5단계만 반복합니다.
+
+> 앱 이름이 정해지면 `src-tauri/tauri.conf.json`의 `productName`과 `identifier`를 먼저 바꿔야 합니다.
+> `identifier`(예: `com.rigarchive.app`)는 애플에 한 번 등록하면 **영영 바꿀 수 없습니다.**
+
+---
+
+## 1단계. Mac 준비 (처음 한 번)
+
+1. App Store에서 **Xcode**를 설치하고 한 번 실행해 추가 구성요소 설치를 마칩니다.
+2. Xcode → Settings → Accounts에서 애플 개발자 계정으로 로그인합니다.
+3. **터미널**(응용 프로그램 → 유틸리티)을 열고 아래를 차례로 붙여 넣습니다.
+
+```bash
+xcode-select --install
+```
+
+```bash
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+```bash
+rustup target add aarch64-apple-ios x86_64-apple-darwin aarch64-apple-darwin
+```
+
+```bash
+brew install node cocoapods
+```
+
+(`brew`가 없다고 나오면 https://brew.sh 첫 화면의 한 줄을 먼저 붙여 넣습니다.)
+
+4. 이 저장소를 받습니다(GitHub Desktop 앱으로 Clone 해도 됩니다).
+
+```bash
+git clone https://github.com/계정이름/저장소이름.git
+```
+
+```bash
+cd 저장소이름 && npm ci
+```
+
+## 2단계. 애플 웹사이트에서 등록 (처음 한 번)
+
+1. https://developer.apple.com/account → Certificates, IDs & Profiles → **Identifiers** → `+`
+   → App IDs → App → 설명에 앱 이름, Bundle ID는 **Explicit**으로 `tauri.conf.json`의 `identifier`와 똑같이.
+2. 오른쪽 위 **App ID Prefix**(10자리 영문·숫자)가 팀 ID입니다. 적어 둡니다.
+3. https://appstoreconnect.apple.com → 나의 앱 → `+` → 새로운 앱
+   - 플랫폼: iOS와 macOS 둘 다 체크
+   - 기본 언어: 한국어, 번들 ID: 위에서 만든 것, SKU: 아무 영문(예: `rigarchive1`)
+4. 가격: **무료**(가격 및 사용 가능 여부 → 0원).
+
+## 3단계. 아이폰 앱 만들기
+
+```bash
+npx tauri ios init
+```
+
+```bash
+npx tauri icon art/app-icon.png
+```
+
+```bash
+APPLE_DEVELOPMENT_TEAM=팀ID npx tauri ios build --export-method app-store-connect
+```
+
+끝나면 `src-tauri/gen/apple/build/arm64/` 안에 `.ipa` 파일이 생깁니다.
+Mac App Store에서 **Transporter** 앱(애플이 만든 무료 앱)을 받아 이 `.ipa`를 끌어다 놓고 "전달"을 누릅니다.
+
+> Xcode로 직접 하고 싶으면 `npx tauri ios open` → Product → Archive → Distribute App → App Store Connect.
+
+## 4단계. 맥 앱 만들기
+
+1. developer.apple.com → Certificates → `+` → **Mac App Distribution**과 **Mac Installer Distribution** 인증서를 하나씩 만들어 내려받고 더블클릭(키체인에 들어감).
+2. Profiles → `+` → **Mac App Store Connect** → 위 App ID 선택 → 내려받은 파일 이름을 `mac.provisionprofile`로 바꿔 `src-tauri/appstore/` 폴더에 넣습니다(이 폴더는 GitHub에 올라가지 않게 막아 두었습니다).
+3. `src-tauri/Entitlements.plist`에서 `TEAMID` 두 군데를 팀 ID로 바꿉니다.
+4. 터미널:
+
+```bash
+npx tauri build --bundles app --target universal-apple-darwin --config src-tauri/tauri.appstore.conf.json
+```
+
+```bash
+xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (팀ID)" --component "src-tauri/target/universal-apple-darwin/release/bundle/macos/Rig Archive.app" /Applications RigArchive.pkg
+```
+
+(앱 이름을 바꾸면 `Rig Archive.app` 부분도 새 이름으로 바뀝니다. 인증서 정확한 이름은 키체인 접근 앱에서 확인합니다.)
+
+5. 만들어진 `RigArchive.pkg`를 Transporter로 올립니다.
+
+## 5단계. 심사 제출 (App Store Connect)
+
+| 항목 | 넣을 내용 |
+|---|---|
+| 카테고리 | 음악 (보조: 참고) |
+| 연령 등급 | 모든 질문 "없음" → 4+ |
+| 개인정보 처리방침 URL | GitHub Pages 주소/privacy.html |
+| 지원 URL | GitHub Pages 주소 |
+| 앱이 수집하는 데이터 | **데이터를 수집하지 않음** |
+| 수출 규정(암호화) | 이미 앱에 "사용 안 함"으로 넣어 두어 다시 묻지 않습니다 |
+| 저작권 | 2026 본인 이름 |
+| 스크린샷 | 아이폰 6.9인치(1320×2868) 3장 이상, 맥(2880×1800 등) 1장 이상 |
+
+**심사 메모(App Review Information → Notes)에 붙여 넣을 글(영어):**
+
+```
+Rig Archive is an offline, illustrated reference book of the instruments, amps and effects that well-known musicians used, organized by era and signal chain. All text, photos and fonts are bundled in the app; it makes no network requests and collects no data. Pages are turned like a book (swipe left/right, or arrow keys on Mac). Photos are from Wikimedia Commons under free licenses, credited per photo in About > Photo & font credits. Product names and trademarks belong to their owners; the app is not affiliated with any manufacturer, musician or marketplace. External links (sources, marketplace searches) open in the system browser.
+```
+
+## 자주 거절되는 이유와 대비해 둔 것
+
+- **4.2 최소 기능(웹사이트를 감싼 앱)**: 내용 전체가 앱 안에 있고 인터넷 없이 동작, 책장 넘김·책갈피·최근 기록·하단 탭 등 앱 고유 동작을 넣었습니다.
+- **5.2 지식재산(상표·사진)**: 사진은 자유 라이선스만, 사진마다 출처 표시, 앱 정보에 "관계 없음" 문구.
+- **5.1 개인정보**: 수집 없음, 처리방침 페이지 준비.
+- **2.1 완성도**: 빈 화면·깨진 링크가 없도록 점검. 심사 전에 실제 기기에서 한 번 넘겨 보세요.
+- **이름**: 다른 앱과 겹치거나 유명 상표를 쓰면 거절될 수 있습니다.

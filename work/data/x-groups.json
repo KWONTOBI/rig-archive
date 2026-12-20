@@ -1,0 +1,3193 @@
+{
+ "groups": [
+  {
+   "id": "cbs",
+   "name": "Columbia Broadcasting System (CBS) / CBS Musical Instruments",
+   "ko": "CBS",
+   "kind": "conglomerate",
+   "country": "미국",
+   "co": null,
+   "blurb": "방송사 CBS는 1965년 Fender를 사들이며 악기 사업에 들어왔고, 이 사업부는 CBS Musical Instruments로 불리며 Leslie, Rogers, Steinway 등을 거느렸다. CBS 시절 Fender는 대량 생산을 앞세웠고, 마감 등 품질이 떨어졌다는 평가와 이를 반박하는 증언이 함께 남아 있다. 1980년대 중반 CBS는 악기 사업을 차례로 정리했다.",
+   "holdings": [
+    {
+     "co": "fender",
+     "coName": null,
+     "from": 1965,
+     "to": 1985,
+     "how": "인수",
+     "t": "1965년 1월 자회사 Columbia Records Distribution Corp.를 통해 Fender Electric Instruments와 Fender Sales를 1,300만 달러에 인수. 1985년 3월 William Schultz가 이끄는 경영진 그룹에 1,250만 달러에 매각했고, Fullerton 생산 시설은 매각 대상에서 빠졌다.",
+     "sources": [
+      {
+       "title": "Fender Musical Instruments Company History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/fender-musical-instruments-company-history/"
+      },
+      {
+       "title": "Fender (company) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Fender_(company)"
+      },
+      {
+       "title": "The history of CBS-era Fender (Guitar World)",
+       "url": "https://www.guitarworld.com/gear/guitars/the-history-of-cbs-era-fender"
+      }
+     ]
+    },
+    {
+     "co": "rhodes",
+     "coName": null,
+     "from": 1965,
+     "to": 1983,
+     "how": "인수",
+     "t": "Fender 인수와 함께 Rhodes 전기 피아노 사업이 CBS로 넘어옴. 1983년 CBS 쪽 책임자였던 William Schultz에게 매각.",
+     "sources": [
+      {
+       "title": "Rhodes piano - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Rhodes_piano"
+      }
+     ]
+    },
+    {
+     "co": "leslie",
+     "coName": null,
+     "from": 1965,
+     "to": 1980,
+     "how": "인수",
+     "t": "1965년 Don Leslie가 Electro Music을 CBS에 매각. 1980년 Hammond Corporation이 Electro Music과 Leslie 이름을 CBS에서 사들임.",
+     "sources": [
+      {
+       "title": "Leslie speaker - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Leslie_speaker"
+      }
+     ]
+    },
+    {
+     "co": "rogers",
+     "coName": null,
+     "from": 1966,
+     "to": 1983,
+     "how": "인수",
+     "t": "1966년 CBS Musical Instruments가 Rogers 드럼을 인수. 위키백과는 1983년 CBS가 Rogers와 Fender를 Fender 사업부 경영진에게 팔았다고 적는다(Fender 매각 완료는 1985년).",
+     "sources": [
+      {
+       "title": "Rogers Drums - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Rogers_Drums"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Steinway & Sons",
+     "from": 1972,
+     "to": 1985,
+     "how": "인수",
+     "t": "오랜 파업과 재정난 끝에 1972년 CBS에 매각됨. 1985년 Robert·John P. Birmingham이 이끄는 투자자 그룹(Steinway Musical Properties)에 넘어감. FundingUniverse는 1966년 무렵 CBS가 Steinway를 인수했다고 적어 위키백과와 다르다.",
+     "sources": [
+      {
+       "title": "Steinway & Sons - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Steinway_%26_Sons"
+      },
+      {
+       "title": "Fender Musical Instruments Company History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/fender-musical-instruments-company-history/"
+      }
+     ]
+    },
+    {
+     "co": "arp",
+     "coName": null,
+     "from": 1981,
+     "to": 1983,
+     "approx": true,
+     "how": "인수",
+     "t": "ARP가 1981년 5월 파산한 뒤 청산 과정에서 수석 엔지니어 Philip Dodds가 Chroma 설계 등 자산을 CBS Musical Instruments에 35만 달러에 팔았다. CBS는 1982년부터 1983년 말까지 Chroma를 생산.",
+     "sources": [
+      {
+       "title": "ARP Instruments - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/ARP_Instruments"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Fender Musical Instruments Company History (FundingUniverse)",
+     "url": "https://www.fundinguniverse.com/company-histories/fender-musical-instruments-company-history/"
+    },
+    {
+     "title": "The history of CBS-era Fender (Guitar World)",
+     "url": "https://www.guitarworld.com/gear/guitars/the-history-of-cbs-era-fender"
+    }
+   ]
+  },
+  {
+   "id": "cmi-norlin",
+   "name": "Chicago Musical Instrument Co. (CMI) / Norlin Corporation",
+   "ko": "시카고 뮤지컬 인스트루먼트(CMI) · 노린",
+   "kind": "instrument-group",
+   "country": "미국",
+   "co": null,
+   "blurb": "Maurice H. Berlin이 1920년 세운 CMI는 1944년 Gibson의 경영권을 쥐고 Epiphone, Lowrey 오르간, Olds 관악기 등을 묶어 미국 최대급 악기 회사가 됐다. 1969년 파나마의 지주회사 ECL과 합병해 Norlin이 되었고, 1973년 Moog까지 사들였다. 위키백과는 Norlin 시기의 Gibson을 경영 실패와 품질 하락의 시대로 서술하지만 이 문장에는 출처 요구 표시가 붙어 있다.",
+   "holdings": [
+    {
+     "co": "gibson",
+     "coName": null,
+     "from": 1944,
+     "to": 1986,
+     "how": "인수",
+     "t": "1944년 CMI가 Gibson의 경영권과 판매권을 확보. 1969년부터 Norlin 소유로 이어졌고, 1986년 1월 Henry E. Juszkiewicz, David H. Berryman, Gary A. Zebrowski에게 매각.",
+     "sources": [
+      {
+       "title": "Norlin Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Norlin_Corporation"
+      },
+      {
+       "title": "Gibson - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+      }
+     ]
+    },
+    {
+     "co": "epiphone",
+     "coName": null,
+     "from": 1957,
+     "to": 1986,
+     "how": "인수",
+     "t": "1957년 CMI가 Gibson의 옛 경쟁사 Epiphone을 인수해 Gibson 산하에 둠. 1986년 Gibson 매각 때 함께 넘어감.",
+     "sources": [
+      {
+       "title": "Norlin Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Norlin_Corporation"
+      },
+      {
+       "title": "Gibson - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+      }
+     ]
+    },
+    {
+     "co": "maestro",
+     "coName": null,
+     "from": 1962,
+     "to": 1986,
+     "approx": true,
+     "how": "설립",
+     "t": "CMI/Gibson 계열 브랜드. Maestro 이펙터는 1962년 FZ-1 Fuzz-Tone으로 시작했다. 브랜드 자체는 더 이른 시기부터 쓰였다.",
+     "sources": [
+      {
+       "title": "Norlin Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Norlin_Corporation"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Lowrey Organ Company",
+     "from": 1955,
+     "to": 1984,
+     "how": "인수",
+     "t": "1955년 CMI가 인수한 가정용 오르간 회사. 1984년 10월 Norlin이 매각.",
+     "sources": [
+      {
+       "title": "Norlin Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Norlin_Corporation"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "F. E. Olds & Son / F. A. Reynolds",
+     "from": 1945,
+     "to": null,
+     "approx": true,
+     "how": "인수",
+     "t": "제2차 세계대전 직후 관악기 회사 F. E. Olds & Son을 인수하고, 1964년 F. A. Reynolds를 사들여 두 금관악기 라인을 합침. 매각 시기는 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Norlin Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Norlin_Corporation"
+      }
+     ]
+    },
+    {
+     "co": "moog",
+     "coName": null,
+     "from": 1973,
+     "to": 1983,
+     "how": "인수",
+     "t": "1973년 Norlin이 Moog Music을 인수. Robert Moog는 1977년까지 설계자로 남았다. 위키백과 Norlin 문서의 자회사 목록은 보유 기간을 1973–1983년으로 적는다.",
+     "sources": [
+      {
+       "title": "Moog Music - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Moog_Music"
+      },
+      {
+       "title": "Norlin Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Norlin_Corporation"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Norlin Corporation - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Norlin_Corporation"
+    },
+    {
+     "title": "Gibson - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+    }
+   ]
+  },
+  {
+   "id": "fmic",
+   "name": "Fender Musical Instruments Corporation (FMIC)",
+   "ko": "펜더 뮤지컬 인스트루먼츠(FMIC)",
+   "kind": "instrument-group",
+   "country": "미국",
+   "co": "fender",
+   "blurb": "1985년 William Schultz가 이끄는 경영진·투자자 그룹이 CBS에서 Fender를 사들이며 생긴 회사다. 이후 Guild, Jackson/Charvel, Kaman Music, PreSonus 등을 사들이고 Gretsch 기타의 생산·유통을 맡으며 여러 브랜드를 거느린 그룹이 됐다. 2001년 12월 Weston Presidio가 지배지분을 샀고, 이후 Servco Pacific이 이를 사들여 TPG Growth와 공동 보유했다. 2020년 1월 Servco가 TPG Growth의 지분을 사들여 최대주주가 되었다.",
+   "holdings": [
+    {
+     "co": "squier",
+     "coName": null,
+     "from": 1965,
+     "to": null,
+     "how": "인수",
+     "t": "1965년 초 Fender가 현악기 줄 회사 V. C. Squier Company를 인수(같은 해 Fender 자체가 CBS에 팔림). 1982년 저가 Fender 계열 브랜드로 이름을 되살림.",
+     "sources": [
+      {
+       "title": "Squier - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Squier"
+      }
+     ]
+    },
+    {
+     "co": "sunn",
+     "coName": null,
+     "from": 1985,
+     "to": 2002,
+     "how": "인수",
+     "t": "1985년 Sunn을 인수해 Lake Oswego로 옮김. 2002년 Sunn 사업을 닫음. 2023년 업계 인사들이 Sunn 브랜드 사용권을 얻어 새 회사를 세움.",
+     "sources": [
+      {
+       "title": "Sunn - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Sunn"
+      }
+     ]
+    },
+    {
+     "co": "guild",
+     "coName": null,
+     "from": 1995,
+     "to": 2014,
+     "how": "인수",
+     "t": "1995년 Guild를 인수. 2014년 New Hartford 공장을 닫으면서 Córdoba Music Group에 Guild 브랜드 권리를 넘김.",
+     "sources": [
+      {
+       "title": "Guild Guitar Company - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Guild_Guitar_Company"
+      },
+      {
+       "title": "Fender (company) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Fender_(company)"
+      }
+     ]
+    },
+    {
+     "co": "jackson",
+     "coName": null,
+     "from": 2002,
+     "to": null,
+     "how": "인수",
+     "t": "2002년 가을 IMC(International Music Corporation)에서 Jackson(Charvel 포함)을 인수.",
+     "sources": [
+      {
+       "title": "Jackson Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Jackson_Guitars"
+      }
+     ]
+    },
+    {
+     "co": "gretsch",
+     "coName": null,
+     "from": 2002,
+     "to": null,
+     "how": "라이선스",
+     "t": "2002년 말 Gretsch 가문과 계약해 Gretsch 기타의 마케팅·생산·유통을 Fender가 맡음. 회사 소유권은 Gretsch 가문에 남음.",
+     "sources": [
+      {
+       "title": "Gretsch - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gretsch"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "SWR Sound Corporation",
+     "from": 2003,
+     "to": 2013,
+     "approx": true,
+     "how": "인수",
+     "t": "베이스 앰프 회사 SWR을 사들여 Fender 브랜드로 운영하다가 2013년 초 생산을 모두 멈춤. 인수 연도는 Fender 측 원문으로 확인하지 못해 대략으로 둠.",
+     "sources": [
+      {
+       "title": "SWR Sound Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/SWR_Sound_Corporation"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Kaman Music Corporation (KMC Music)",
+     "from": 2008,
+     "to": 2015,
+     "how": "인수",
+     "t": "Kaman Corporation의 음악 사업(Ovation, Hamer, Gibraltar, Latin Percussion, Toca, Genz Benz 등)을 1억 1,700만 달러에 인수. 2007년 말 발표, 2008년 1월 완료로 자료마다 연도가 다르다. 2015년 1월 타악기 브랜드와 Ovation은 Drum Workshop에, 2015년 2월 도매 유통 사업은 JAM Industries에 매각.",
+     "sources": [
+      {
+       "title": "KMCMusicorp - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/KMCMusicorp"
+      },
+      {
+       "title": "Fender (company) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Fender_(company)"
+      },
+      {
+       "title": "FMIC sells KMC distribution to JAM (Music Inc.)",
+       "url": "https://www.musicincmag.com/legacy/News/2015/1502011/150211_FENDER_SALE.html"
+      }
+     ]
+    },
+    {
+     "co": "ovation",
+     "coName": null,
+     "from": 2008,
+     "to": 2015,
+     "how": "인수",
+     "t": "Kaman Music 인수로 Ovation을 보유. 2015년 Drum Workshop에 매각.",
+     "sources": [
+      {
+       "title": "Ovation joins the GEWA music family (Premier Guitar)",
+       "url": "https://www.premierguitar.com/ovation-r-guitars-joins-the-gewa-music-family-of-brands"
+      },
+      {
+       "title": "FMIC sells KMC distribution to JAM (Music Inc.)",
+       "url": "https://www.musicincmag.com/legacy/News/2015/1502011/150211_FENDER_SALE.html"
+      }
+     ]
+    },
+    {
+     "co": "hamer",
+     "coName": null,
+     "from": 2008,
+     "to": 2015,
+     "how": "인수",
+     "t": "Kaman Music 인수에 포함된 기타 브랜드. 2015년 KMC 정리 때 Fender를 떠남.",
+     "sources": [
+      {
+       "title": "KMCMusicorp - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/KMCMusicorp"
+      }
+     ]
+    },
+    {
+     "co": "bigsby",
+     "coName": null,
+     "from": 2019,
+     "to": null,
+     "how": "인수",
+     "t": "2019년 1월 Gretsch에서 Bigsby 브랜드를 사들임.",
+     "sources": [
+      {
+       "title": "Gretsch - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gretsch"
+      },
+      {
+       "title": "Fender (company) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Fender_(company)"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "PreSonus Audio Electronics",
+     "from": 2021,
+     "to": null,
+     "how": "인수",
+     "t": "2021년 11월 1일 합병 계약 발표. 2026년 1월 Studio One Pro를 Fender Studio Pro로, Quantum·AudioBox 인터페이스를 Fender 이름으로 바꿨고, PreSonus 브랜드는 스피커·모니터·믹서에 남음.",
+     "sources": [
+      {
+       "title": "Fender to acquire PreSonus (Sound On Sound)",
+       "url": "https://www.soundonsound.com/news/fender-acquire-presonus"
+      },
+      {
+       "title": "Studio One becomes Fender Studio Pro (Sound On Sound)",
+       "url": "https://www.soundonsound.com/news/studio-one-becomes-fender-studio-pro"
+      }
+     ]
+    },
+    {
+     "co": "gl",
+     "coName": null,
+     "from": 2026,
+     "to": null,
+     "how": "인수",
+     "t": "G&L은 2025년 9월 생산 인력을 모두 내보내며 사실상 문을 닫았다. 2026년 12월 2일 Fender가 G&L의 지식재산·브랜드·상표와 Leo Fender의 이름·초상 관련 권리를 인수했다고 발표.",
+     "sources": [
+      {
+       "title": "Fender acquires G&L (Guitar Player)",
+       "url": "https://www.guitarplayer.com/guitars/electric-guitars/fender-acquires-g-and-l-bringing-this-important-chapter-of-leo-fenders-work-home"
+      },
+      {
+       "title": "G&L Musical Instruments - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/G%26L_Musical_Instruments"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Fender (company) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fender_(company)"
+    },
+    {
+     "title": "Fender announces change in ownership (Guitar World)",
+     "url": "https://www.guitarworld.com/news/fender-announces-change-in-ownership"
+    },
+    {
+     "title": "Fender Musical Instruments Company History (FundingUniverse)",
+     "url": "https://www.fundinguniverse.com/company-histories/fender-musical-instruments-company-history/"
+    }
+   ]
+  },
+  {
+   "id": "gibson",
+   "name": "Gibson Brands, Inc. (옛 Gibson Guitar Corporation)",
+   "ko": "깁슨 브랜즈",
+   "kind": "instrument-group",
+   "country": "미국",
+   "co": "gibson",
+   "blurb": "1986년 1월 Henry Juszkiewicz, David Berryman, Gary Zebrowski가 Norlin에서 Gibson을 사들인 뒤 Steinberger, Dobro, Kramer, Baldwin 등 기타·건반·드럼 브랜드와 TEAC, Philips 오디오 사업 같은 가전·음향 사업까지 넓혔다. 확장은 부채를 키웠고 2018년 5월 Chapter 11 파산보호를 신청했다. 같은 해 11월 KKR이 이끄는 투자자 그룹이 회사를 넘겨받은 뒤 비주력 사업을 정리하고 2021년 Mesa/Boogie를 사들였다.",
+   "holdings": [
+    {
+     "co": "epiphone",
+     "coName": null,
+     "from": 1957,
+     "to": null,
+     "how": "인수",
+     "t": "1957년 CMI 시절 Gibson 산하로 들어왔고, 1986년 매각 이후에도 Gibson의 보급형 브랜드로 남음.",
+     "sources": [
+      {
+       "title": "Gibson - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+      }
+     ]
+    },
+    {
+     "co": "steinberger",
+     "coName": null,
+     "from": 1987,
+     "to": null,
+     "how": "인수",
+     "t": "1987년 Steinberger를 인수. 1990년대 중반 판매를 멈췄다가 2006년 Synapse 시리즈를 냈다. 이름 권리는 Gibson에 남아 Ned Steinberger는 새 악기에 쓸 수 없다.",
+     "sources": [
+      {
+       "title": "Steinberger - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Steinberger"
+      }
+     ]
+    },
+    {
+     "co": "oberheim",
+     "coName": null,
+     "from": 1988,
+     "to": 2019,
+     "how": "인수",
+     "t": "1988년 초 두 번째 파산 뒤 Oberheim을 인수. 2000년 이탈리아 Viscount에 상표를 빌려줬고, 2019년 7월 상표와 지식재산을 Tom Oberheim에게 돌려줌.",
+     "sources": [
+      {
+       "title": "Oberheim Electronics - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Oberheim_Electronics"
+      }
+     ]
+    },
+    {
+     "co": "dobro",
+     "coName": null,
+     "from": 1993,
+     "to": null,
+     "how": "인수",
+     "t": "1993년 OMI(Original Musical Instrument Company)를 Dobro 이름과 함께 인수.",
+     "sources": [
+      {
+       "title": "Dobro - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Dobro"
+      }
+     ]
+    },
+    {
+     "co": "slingerland",
+     "coName": null,
+     "from": 1994,
+     "to": 2019,
+     "how": "인수",
+     "t": "1994년 Gretsch에서 Slingerland를 인수. 2019년 11월 Drum Workshop에 브랜드를 넘김. 위키백과 문서 안에서도 인수 시기 서술이 엇갈린다(1980년대 초 vs 1994년).",
+     "sources": [
+      {
+       "title": "Slingerland Drum Company - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Slingerland_Drum_Company"
+      },
+      {
+       "title": "Gibson - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+      }
+     ]
+    },
+    {
+     "co": "kramer",
+     "coName": null,
+     "from": 1997,
+     "to": null,
+     "how": "인수",
+     "t": "1997년 파산 절차에서 Kramer 브랜드를 인수. 2020년 1월 NAMM에서 새 라인으로 다시 내놓음.",
+     "sources": [
+      {
+       "title": "Kramer Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Kramer_Guitars"
+      },
+      {
+       "title": "Gibson - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+      }
+     ]
+    },
+    {
+     "co": "trace-elliot",
+     "coName": null,
+     "from": 1998,
+     "to": null,
+     "how": "인수",
+     "t": "1998년 Trace Elliot 이사들이 세운 회사를 Trace Elliot USA로 인수. 2002년 1월 영국 공장을 닫고 일부 제품만 미국으로 옮김. 2005년 Peavey가 북미 유통권을 얻었다.",
+     "sources": [
+      {
+       "title": "Trace Elliot - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Trace_Elliot"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Baldwin Piano Company",
+     "from": 2001,
+     "to": null,
+     "how": "인수",
+     "t": "2001년 두 번째 파산에 들어간 Baldwin을 인수. Baldwin은 2008년 미국 내 새 피아노 생산을 멈추고 중국 공장에서 만든다.",
+     "sources": [
+      {
+       "title": "Baldwin Piano Company - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Baldwin_Piano_Company"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Stanton Group (Stanton, KRK Systems, Cerwin-Vega)",
+     "from": 2011,
+     "to": null,
+     "how": "인수",
+     "t": "2011년 Stanton DJ, KRK Systems, Cerwin-Vega를 거느린 Stanton Group을 인수. 2020년 6월 Cerwin-Vega는 Cerwin Vega Inc.에, 2021년 5월 Stanton은 inMusic에 매각.",
+     "sources": [
+      {
+       "title": "Gibson - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "TEAC Corporation (TASCAM)",
+     "from": 2013,
+     "to": null,
+     "how": "지분 인수",
+     "t": "2013년 TEAC 지분 54.42%를 사들여 과반 주주가 됨. 2018년 Gibson 파산 뒤 TEAC는 독자 운영을 이어간다고 밝혔다. 지분 처분 시기는 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "TEAC Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/TEAC_Corporation"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Gibson Innovations (옛 Philips WOOX 오디오 사업)",
+     "from": 2014,
+     "to": 2018,
+     "how": "인수",
+     "t": "2014년 Royal Philips에서 WOOX 가전 오디오 사업을 인수. 2018년 파산 절차에서 청산.",
+     "sources": [
+      {
+       "title": "Gibson - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+      }
+     ]
+    },
+    {
+     "co": "mesa",
+     "coName": null,
+     "from": 2021,
+     "to": null,
+     "how": "인수",
+     "t": "2021년 1월 6일 Mesa/Boogie 인수 발표. 창업자 Randall Smith는 Gibson에 합류했다가 2024년 중반 떠남.",
+     "sources": [
+      {
+       "title": "Mesa Boogie - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Mesa_Boogie"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Gibson - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+    },
+    {
+     "title": "Norlin Corporation - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Norlin_Corporation"
+    }
+   ]
+  },
+  {
+   "id": "yamaha",
+   "name": "Yamaha Corporation",
+   "ko": "야마하",
+   "kind": "instrument-group",
+   "country": "일본",
+   "co": "yamaha",
+   "blurb": "1887년 Torakusu Yamaha가 하마마쓰에서 리드 오르간 제조로 시작한 세계 최대급 악기 회사다. 1980년대 말 Korg 경영권 지분과 Sequential Circuits를 사들였고, 2000년대 이후 Steinberg, Bösendorfer, Line 6, Ampeg, Córdoba Music Group(Guild 포함)을 인수했다. 기타 쪽 자회사들은 2018년 무렵 Yamaha Guitar Group으로 묶였다.",
+   "holdings": [
+    {
+     "co": "korg",
+     "coName": null,
+     "from": 1987,
+     "to": 1993,
+     "how": "지분 인수",
+     "t": "1987년 Korg 지분 51%를 사들여 경영권을 쥠(우호적 인수). 두 회사는 각자 제품 개발과 판매를 계속했고, 1993년 Korg의 Tsutomu Katoh가 지분 대부분을 되사들임.",
+     "sources": [
+      {
+       "title": "Yamaha Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Yamaha_Corporation"
+      },
+      {
+       "title": "Korg - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Korg"
+      }
+     ]
+    },
+    {
+     "co": "sequential",
+     "coName": null,
+     "from": 1987,
+     "to": 2015,
+     "how": "인수",
+     "t": "문을 닫은 Sequential Circuits를 인수(Sequential 문서는 1987년, Yamaha 문서는 1988년). 1989년 TX16W 부진 뒤 이름을 쓰지 않았고, 2015년 1월 Dave Smith에게 Sequential Circuits 브랜드를 돌려줌.",
+     "sources": [
+      {
+       "title": "Sequential (company) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Sequential_(company)"
+      },
+      {
+       "title": "Yamaha Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Yamaha_Corporation"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Steinberg Media Technologies",
+     "from": 2005,
+     "to": null,
+     "how": "인수",
+     "t": "2005년 1월 독일 음악 소프트웨어 회사 Steinberg를 Pinnacle Systems에서 인수.",
+     "sources": [
+      {
+       "title": "Yamaha Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Yamaha_Corporation"
+      }
+     ]
+    },
+    {
+     "co": "rogers",
+     "coName": null,
+     "from": 2006,
+     "to": 2013,
+     "how": "인수",
+     "t": "2006년 8월 Yamaha Corporation of America가 Brook Mays Music 파산 경매에서 Rogers 드럼의 지식재산을 취득. 2013년 Dixon Drums 사장 Joseph Chen에게 넘어감.",
+     "sources": [
+      {
+       "title": "Rogers Drums - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Rogers_Drums"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Bösendorfer",
+     "from": 2008,
+     "to": null,
+     "how": "인수",
+     "t": "2008년 2월 1일부터 오스트리아 피아노 회사 Bösendorfer가 Yamaha 자회사로 운영됨.",
+     "sources": [
+      {
+       "title": "Yamaha Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Yamaha_Corporation"
+      }
+     ]
+    },
+    {
+     "co": "line6",
+     "coName": null,
+     "from": 2014,
+     "to": null,
+     "how": "인수",
+     "t": "2013년 12월 Yamaha의 인수가 확정되어 2014년부터 자회사. 2017년 Yamaha 첫 기타 사업부에 편입되었고, 이 사업부가 Yamaha Guitar Group이 됨.",
+     "sources": [
+      {
+       "title": "Line 6 (company) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Line_6_(company)"
+      }
+     ]
+    },
+    {
+     "co": "ampeg",
+     "coName": null,
+     "from": 2018,
+     "to": null,
+     "how": "인수",
+     "t": "2018년 Yamaha Guitar Group이 구조조정 중이던 LOUD Audio LLC에서 Ampeg 브랜드를 인수.",
+     "sources": [
+      {
+       "title": "Ampeg - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ampeg"
+      }
+     ]
+    },
+    {
+     "co": "guild",
+     "coName": null,
+     "from": 2023,
+     "to": null,
+     "how": "인수",
+     "t": "2023년 2월 Yamaha Guitar Group이 Córdoba Music Group을 인수하면서 Córdoba, Guild, DeArmond 픽업, HumiCase를 함께 얻음.",
+     "sources": [
+      {
+       "title": "Yamaha Guitar Group acquires Córdoba and Guild Guitars (Guitar World)",
+       "url": "https://www.guitarworld.com/news/yamaha-guitar-group-acquires-cordoba-and-guild-guitars"
+      },
+      {
+       "title": "Guild Guitar Company - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Guild_Guitar_Company"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Córdoba Music Group",
+     "from": 2023,
+     "to": null,
+     "how": "인수",
+     "t": "2023년 2월 6일 Yamaha Guitar Group이 인수를 발표. 클래식 기타 브랜드 Córdoba를 포함하며 미국에서 Savarez·Aquila 현을 유통한다.",
+     "sources": [
+      {
+       "title": "Yamaha Guitar Group acquires Córdoba and Guild Guitars (Guitar World)",
+       "url": "https://www.guitarworld.com/news/yamaha-guitar-group-acquires-cordoba-and-guild-guitars"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "sequential",
+     "note": "기존 기록은 Yamaha의 Sequential Circuits 보유를 1987-2015로 적는다. 위키백과 Sequential 문서는 1987년, Yamaha Corporation 문서는 1988년으로 적어 시작 연도가 엇갈린다. 끝 연도 2015년(1월 브랜드 반환)은 맞다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Yamaha Corporation - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Yamaha_Corporation"
+    }
+   ]
+  },
+  {
+   "id": "roland",
+   "name": "Roland Corporation",
+   "ko": "롤랜드",
+   "kind": "instrument-group",
+   "country": "일본",
+   "co": "roland",
+   "blurb": "Ace Electronic(Ace Tone)을 떠난 Ikutaro Kakehashi가 1972년 4월 오사카에서 세운 전자악기 회사다. 이펙터 회사 MEG Electronics(현 BOSS)를 계열로 두었고, 1987년 Rhodes 이름을, 2022년 Drum Workshop을 사들였다. 2014년 CEO Junichi Miki가 Taiyo Pacific Partners의 지원으로 경영자 인수(MBO)를 해 상장을 폐지했고(창업자는 반대), 2020년 12월 도쿄증권거래소에 다시 상장했다.",
+   "holdings": [
+    {
+     "co": "boss",
+     "coName": null,
+     "from": 1973,
+     "to": null,
+     "how": "설립",
+     "t": "1973년 오사카에서 이펙터 제조사 MEG Electronics Corporation(현 BOSS Corporation)이 세워짐. 1976년 CE-1 Chorus Ensemble이 첫 BOSS 브랜드 제품, 1977년 OD-1·SP-1·PH-1이 첫 컴팩트 페달. Roland 계열사로 출발했는지, 언제 정식 자회사가 됐는지는 확인한 자료에 나오지 않는다.",
+     "sources": [
+      {
+       "title": "BOSS History",
+       "url": "https://www.boss.info/uk/company/history/history/?lang=en-GB"
+      },
+      {
+       "title": "Boss Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Boss_Corporation"
+      }
+     ]
+    },
+    {
+     "co": "rhodes",
+     "coName": null,
+     "from": 1987,
+     "to": 1997,
+     "how": "인수",
+     "t": "1987년 William Schultz에게서 이미 생산이 끊긴 Rhodes 이름과 사업을 인수. 1997년 Harold Rhodes가 Rhodes 피아노 권리를 되찾음.",
+     "sources": [
+      {
+       "title": "Rhodes piano - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Rhodes_piano"
+      },
+      {
+       "title": "Roland Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Roland_Corporation"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Roland DG Corporation (옛 Amdek)",
+     "from": 1983,
+     "to": null,
+     "how": "설립",
+     "t": "Roland 계열 Amdek이 1983년 Roland DG Corporation이 됨(컴퓨터 주변기기·출력 장비). Amdek 설립 연도와 현재 지분 관계는 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Roland Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Roland_Corporation"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "V-MODA",
+     "from": 2016,
+     "to": null,
+     "how": "인수",
+     "t": "헤드폰 브랜드 V-MODA가 2016년 8월 8일 Roland 계열이 됨.",
+     "sources": [
+      {
+       "title": "Roland Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Roland_Corporation"
+      }
+     ]
+    },
+    {
+     "co": "dw",
+     "coName": null,
+     "from": 2022,
+     "to": null,
+     "how": "인수",
+     "t": "2022년 9월 12일 Drum Workshop 전 지분 인수 계약 발표, 10월 3일 연결 자회사가 됨. 위키백과는 인수가를 6,500만 달러로 적는다. DW Drums, PDP, Latin Percussion, Gretsch Drums, Slingerland가 DW 산하 브랜드로 함께 들어옴.",
+     "sources": [
+      {
+       "title": "Drum Workshop joins Roland Corporation (Roland)",
+       "url": "https://roland.com/us/company/press_releases/2022/DRUM-WORKSHOP-JOINS-ROLAND-CORPORATION"
+      },
+      {
+       "title": "Drum Workshop - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Drum_Workshop"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "rhodes",
+     "note": "기존 기록은 'Joe Brandstetter (Rhodes Music Corporation) 1997-'로 적지만, 위키백과 Rhodes piano 문서에 따르면 1997년 권리를 되찾은 사람은 Harold Rhodes 본인이고, Joe Brandstetter가 이름 권리를 얻어 Rhodes Music Corporation을 다시 세운 것은 2007년이다. 1997–2007 Harold Rhodes, 2007– Brandstetter로 나눠야 한다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Roland Corporation - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Roland_Corporation"
+    },
+    {
+     "title": "Going private: the Taiyo Pacific MBO (2014) (the-shashi)",
+     "url": "https://the-shashi.com/en/tse/7944/decisions/mbo-2014/"
+    }
+   ]
+  },
+  {
+   "id": "korg",
+   "name": "Korg Inc. / Korg USA",
+   "ko": "코르그",
+   "kind": "instrument-group",
+   "country": "일본",
+   "co": "korg",
+   "blurb": "1962년 도쿄에서 Tsutomu Katoh와 Tadashi Osanai가 세운 전자악기 회사다. 1987년 Yamaha에 경영권 지분을 넘겼다가 1993년 되사들였고, 1992년 Rose Morris 지분과 함께 Vox를 얻었다. 미국 법인 Korg USA는 수십 년간 Marshall의 미국 독점 유통을 맡았고(2010년 종료), 2019년 이후 Spector, Aguilar, Darkglass 같은 베이스 브랜드를 잇달아 사들였다.",
+   "holdings": [
+    {
+     "co": "univox",
+     "coName": null,
+     "from": 1985,
+     "to": 1987,
+     "approx": true,
+     "how": "인수",
+     "t": "1985년 Univox 이름을 가진 Unicord를 인수. 이후 Univox 제품은 만들지 않았고 상표도 갱신하지 않았다. 위키백과는 판 쪽을 Wickes Companies로도 적어 서술이 엇갈리며, 끝 연도 1987년은 정보상자에만 있다.",
+     "sources": [
+      {
+       "title": "Univox - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Univox"
+      }
+     ]
+    },
+    {
+     "co": "vox",
+     "coName": null,
+     "from": 1992,
+     "to": null,
+     "how": "지분 인수",
+     "t": "1992년 영국 Rose Morris의 과반 지분을 사들이며 Vox 제품군을 얻음. 그 뒤로 Vox는 Korg 소유.",
+     "sources": [
+      {
+       "title": "Vox (musical equipment) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Vox_(musical_equipment)"
+      },
+      {
+       "title": "Korg - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Korg"
+      }
+     ]
+    },
+    {
+     "co": "spector",
+     "coName": null,
+     "from": 2019,
+     "to": null,
+     "how": "인수",
+     "t": "2015년부터 Spector 수입 베이스의 유통을 맡아 오던 Korg USA가 2019년 1월 Spector Bass Company를 인수. 우드스톡의 미국 커스텀숍은 그대로 둠.",
+     "sources": [
+      {
+       "title": "Korg USA Acquires Spector Basses (No Treble)",
+       "url": "https://www.notreble.com/buzz/2019/01/17/korg-usa-acquires-spector-basses/"
+      }
+     ]
+    },
+    {
+     "co": "aguilar",
+     "coName": null,
+     "from": 2021,
+     "to": null,
+     "how": "인수",
+     "t": "2021년 1월 Korg USA가 Aguilar Amplification을 인수. 회사 이름은 Aguilar Musical Instruments가 되었고 Korg 산하의 별도 회사로 운영.",
+     "sources": [
+      {
+       "title": "Korg USA announces acquisition of Aguilar Amplification (Guitar World)",
+       "url": "https://www.guitarworld.com/news/korg-usa-announces-acquisition-of-aguilar-amplification"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Darkglass Electronics",
+     "from": 2022,
+     "to": null,
+     "how": "지분 인수",
+     "t": "2022년 Korg USA가 핀란드 헬싱키의 베이스 장비 회사 Darkglass Electronics의 과반 지분을 인수. 창업자 Douglas Castro는 CEO에서 물러남. MusicRadar는 2022년 5월, 위키백과 Korg 문서는 2022년 9월로 적는다.",
+     "sources": [
+      {
+       "title": "Korg USA acquires majority interest in Darkglass (MusicRadar)",
+       "url": "https://www.musicradar.com/news/korg-darkglass-electronics-bass-acquisition"
+      },
+      {
+       "title": "Korg - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Korg"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Korg - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Korg"
+    }
+   ]
+  },
+  {
+   "id": "hoshino",
+   "name": "Hoshino Gakki Co., Ltd.",
+   "ko": "호시노 악기",
+   "kind": "instrument-group",
+   "country": "일본",
+   "co": null,
+   "blurb": "1908년 Matsujiro Hoshino가 나고야에서 연 서점 Hoshino Shoten의 악기 판매 부문에서 출발해 Ibanez 기타와 Tama 드럼을 거느린 회사가 됐다. 직접 공장(Tama 제작소)도 두었지만 Ibanez 기타는 주로 FujiGen 같은 협력 공장이 만들었고, 1980년대 말부터는 한국·중국·인도네시아 공장으로 넓혔다. 이펙터는 Nisshin Onpa(Maxon)가 개발한 페달을 Ibanez 이름으로 팔았다.",
+   "holdings": [
+    {
+     "co": "ibanez",
+     "coName": null,
+     "from": 1935,
+     "to": null,
+     "how": "설립",
+     "t": "1929년 스페인 제작자 Salvador Ibáñez의 기타를 수입하다가 1935년 'Ibanez Salvador' 이름으로 자체 기타를 만들기 시작, 뒤에 'Ibanez'로 줄임. 1971년(Ibanez 문서는 1972년 9월) 미국 유통망 Elger를 열었고 Elger는 Hoshino USA로 이름을 바꿈(1980년설·1981년설).",
+     "sources": [
+      {
+       "title": "Hoshino Gakki - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Hoshino_Gakki"
+      },
+      {
+       "title": "Ibanez - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ibanez"
+      }
+     ]
+    },
+    {
+     "co": "tama",
+     "coName": null,
+     "from": 1974,
+     "to": null,
+     "how": "설립",
+     "t": "1962년 일렉트릭 기타·앰프를 만들 Tama 제작소 공장을 열었고, 1974년부터 자사 드럼에 Tama 이름을 씀. 1981년 이 공장을 바탕으로 Hoshino Gakki Mfg를 세움.",
+     "sources": [
+      {
+       "title": "Hoshino Gakki - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Hoshino_Gakki"
+      }
+     ]
+    },
+    {
+     "co": "maxon",
+     "coName": null,
+     "from": 1972,
+     "to": null,
+     "approx": true,
+     "how": "라이선스",
+     "t": "Maxon 브랜드를 가진 Nisshin Onpa가 1970년대 개발한 이펙트 페달을 Hoshino가 일본 밖에서 Ibanez 이름으로 판매함. Tube Screamer가 대표 예.",
+     "sources": [
+      {
+       "title": "Ibanez - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ibanez"
+      },
+      {
+       "title": "Hoshino Gakki - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Hoshino_Gakki"
+      }
+     ]
+    },
+    {
+     "co": "fujigen",
+     "coName": null,
+     "from": 1969,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: FujiGen이 1969년부터 Ibanez 기타 대부분을 만들었고 1970년대에는 거의 독점 생산처였다. 1980년대 중후반 이후 생산이 다른 아시아 나라로 넓어짐.",
+     "sources": [
+      {
+       "title": "Hoshino Gakki - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Hoshino_Gakki"
+      },
+      {
+       "title": "Ibanez - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ibanez"
+      }
+     ]
+    },
+    {
+     "co": "cort",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: Ibanez 일련번호 자료는 한국의 Cor-Tek(Cort)과 Samick(1990–1995), 인도네시아 Cor-Tek 공장을 Ibanez 제작처로 적는다. Cort 쪽 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Ibanez - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ibanez"
+      }
+     ]
+    },
+    {
+     "co": "samick",
+     "coName": null,
+     "from": 1990,
+     "to": 1995,
+     "how": null,
+     "t": "OEM 생산: 위키백과 Ibanez 일련번호 항목에 Samick이 1990–1995년 Ibanez 제작처로 나온다.",
+     "sources": [
+      {
+       "title": "Ibanez - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ibanez"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Hoshino Gakki - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hoshino_Gakki"
+    },
+    {
+     "title": "Ibanez - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ibanez"
+    }
+   ]
+  },
+  {
+   "id": "inmusic",
+   "name": "inMusic Brands",
+   "ko": "인뮤직",
+   "kind": "instrument-group",
+   "country": "미국",
+   "co": null,
+   "blurb": "Jack O'Donnell이 1992년 Numark의 자산을 사들인 것에서 시작해, Alesis, Akai Professional, M-Audio, Denon DJ, Rane, Moog를 차례로 흡수한 미국 로드아일랜드 기반의 음악 기술 그룹이다. 2026년에는 파산 절차에 들어간 Native Instruments(iZotope, Plugin Alliance, Brainworx 포함)를 인수하기로 했다. Moog 인수 석 달 뒤 Asheville 본사 인력 절반 이상을 내보냈고, Native Instruments 인수 뒤에도 약 100명 감원 보도가 나왔다(회사 측 공식 확인은 없음).",
+   "holdings": [
+    {
+     "co": null,
+     "coName": "Numark",
+     "from": 1992,
+     "to": null,
+     "how": "인수",
+     "t": "1971년 설립된 DJ 장비 회사. 1992년 당시 Stanton Magnetics에 있던 Jack O'Donnell이 Numark 자산 매각 소식을 듣고 개인적으로 사들임.",
+     "sources": [
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      }
+     ]
+    },
+    {
+     "co": "alesis",
+     "coName": null,
+     "from": 2001,
+     "to": null,
+     "how": "인수",
+     "t": "2001년 O'Donnell이 Alesis를 인수.",
+     "sources": [
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      }
+     ]
+    },
+    {
+     "co": "akai",
+     "coName": null,
+     "from": 2005,
+     "to": null,
+     "how": "인수",
+     "t": "2005년 Akai Professional 사업부를 인수(Akai 브랜드 전체가 아닌 프로 음향 부문). Roger Linn은 이후 Akai가 자신의 로열티 지급을 멈췄다고 주장했다.",
+     "sources": [
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "M-Audio / AIR Software Group",
+     "from": 2012,
+     "to": null,
+     "how": "인수",
+     "t": "2012년 7월 Avid Technology에서 M-Audio와 AIR Software Group을 1,700만 달러에 인수. 같은 해 2월에는 Sonivox를 인수.",
+     "sources": [
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Denon DJ · Denon Professional · Marantz Professional",
+     "from": 2014,
+     "to": null,
+     "how": "인수",
+     "t": "2014년 4월 D&M Holdings에서 세 브랜드를 인수.",
+     "sources": [
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Rane Corporation",
+     "from": 2016,
+     "to": null,
+     "how": "인수",
+     "t": "2016년 7월 DJ 믹서 회사 Rane을 인수.",
+     "sources": [
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Stanton",
+     "from": 2020,
+     "to": null,
+     "how": "인수",
+     "t": "Gibson Brands에서 Stanton을 인수. inMusic 문서는 2020년 5월, Gibson 문서는 2021년 5월 21일로 적는다.",
+     "sources": [
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      },
+      {
+       "title": "Gibson - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gibson_Brands"
+      }
+     ]
+    },
+    {
+     "co": "moog",
+     "coName": null,
+     "from": 2023,
+     "to": null,
+     "how": "인수",
+     "t": "2023년 6월 Moog Music을 인수. 2023년 9월 Asheville 본사 직원 절반 이상이 해고됨.",
+     "sources": [
+      {
+       "title": "Moog Music - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Moog_Music"
+      },
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      }
+     ]
+    },
+    {
+     "co": "native-instruments",
+     "coName": null,
+     "from": 2026,
+     "to": null,
+     "how": "인수",
+     "t": "Native Instruments가 2026년 1월 27일 예비 파산 절차, 3월 정식 파산 절차에 들어간 뒤 5월 8일 inMusic 인수 계약을 발표. iZotope, Plugin Alliance, Brainworx도 함께 넘어감. 7월 약 100명 감원 보도가 있었으나 회사 측 공식 확인은 없다.",
+     "sources": [
+      {
+       "title": "Native Instruments to be acquired by inMusic (Sound On Sound)",
+       "url": "https://www.soundonsound.com/news/native-instruments-be-acquired-inmusic"
+      },
+      {
+       "title": "Native Instruments acquired by inMusic following insolvency (Mixmag)",
+       "url": "https://mixmag.net/read/native-instruments-acquired-by-inmusic-following-insolvency-news"
+      },
+      {
+       "title": "Native Instruments - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Native_Instruments"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "akai",
+     "note": "기존 기록은 inMusic(Akai Professional) 보유 시작을 2004년으로 적지만, 위키백과 inMusic Brands 문서는 O'Donnell이 Akai Professional 사업부를 산 해를 2005년으로 적는다. 또 기존 기록의 'Grande Holdings(Akai 브랜드) 1999-'와 겹치므로 inMusic 쪽은 '프로 음향 부문'만이라고 구분해 적어야 한다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "inMusic Brands - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+    },
+    {
+     "title": "inMusic acquiring Native Instruments (Gearnews)",
+     "url": "https://www.gearnews.com/inmusic-native-instruments/"
+    }
+   ]
+  },
+  {
+   "id": "focusrite",
+   "name": "Focusrite plc (Focusrite Group)",
+   "ko": "포커스라이트",
+   "kind": "instrument-group",
+   "country": "영국",
+   "co": null,
+   "blurb": "1985년 Rupert Neve가 세운 Focusrite를 1989년 Soundcraft 공동창업자 Phil Dudderidge가 자산 인수로 되살렸고, 2014년 AIM에 상장했다. 2004년 Novation을 시작으로 스튜디오 모니터(ADAM Audio), 공연 음향(Martin Audio, Linea Research, OutBoard), 신스(Sequential, Oberheim), 플러그인(Sonnox)으로 사업을 넓혔다.",
+   "holdings": [
+    {
+     "co": "novation",
+     "coName": null,
+     "from": 2004,
+     "to": null,
+     "how": "인수",
+     "t": "2004년 8월 전자악기 제조사 Novation을 인수해 자회사로 둠.",
+     "sources": [
+      {
+       "title": "Focusrite - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Focusrite"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "ADAM Audio",
+     "from": 2019,
+     "to": null,
+     "how": "인수",
+     "t": "2019년 7월 독일 스튜디오 모니터 제조사 ADAM Audio를 인수.",
+     "sources": [
+      {
+       "title": "Focusrite - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Focusrite"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Martin Audio",
+     "from": 2019,
+     "to": null,
+     "how": "인수",
+     "t": "2019년 12월 영국 공연용 스피커 회사 Martin Audio를 인수.",
+     "sources": [
+      {
+       "title": "Focusrite - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Focusrite"
+      }
+     ]
+    },
+    {
+     "co": "sequential",
+     "coName": null,
+     "from": 2021,
+     "to": null,
+     "how": "인수",
+     "t": "2021년 4월 Sequential을 완전 자회사로 인수. Dave Smith는 회사를 계속 이끌다가 2022년 5월 31일 세상을 떠났다.",
+     "sources": [
+      {
+       "title": "Focusrite buys Sequential (MusicRadar)",
+       "url": "https://www.musicradar.com/news/focusrite-buys-sequential-taking-ownership-of-dave-smiths-analogue-synths"
+      },
+      {
+       "title": "Sequential (company) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Sequential_(company)"
+      }
+     ]
+    },
+    {
+     "co": "oberheim",
+     "coName": null,
+     "from": 2022,
+     "to": null,
+     "approx": true,
+     "how": "인수",
+     "t": "2019년 Gibson에서 상표를 돌려받은 Tom Oberheim과 함께 2022년 Sequential이 OB-X8을 만들었다. Focusrite 회사 페이지는 Oberheim을 자사 브랜드로 올리고 Tom Oberheim과 함께 제품을 만든다고 적는다. 상표·지식재산 인수 시점은 원문(연차보고서)으로 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Oberheim (Focusrite plc)",
+       "url": "https://focusriteplc.com/oberheim/"
+      },
+      {
+       "title": "Oberheim Electronics - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Oberheim_Electronics"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Linea Research",
+     "from": 2022,
+     "to": null,
+     "how": "인수",
+     "t": "2022년 3월 영국 앰프·음향 장비 회사 Linea Research Holdings를 1,260만 파운드에 인수.",
+     "sources": [
+      {
+       "title": "Focusrite - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Focusrite"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Sonnox",
+     "from": 2022,
+     "to": null,
+     "how": "인수",
+     "t": "2022년 12월 20일 영국 오디오 플러그인 회사 Sonnox를 인수. Focusrite의 첫 오디오 소프트웨어 인수.",
+     "sources": [
+      {
+       "title": "Sonnox announces acquisition by the Focusrite Group (ProSoundWeb)",
+       "url": "https://www.prosoundweb.com/sonnox-announces-acquisition-by-the-focusrite-group/"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "OutBoard (TiMax)",
+     "from": 2023,
+     "to": null,
+     "how": "인수",
+     "t": "2023년 12월 TiMax 몰입형 음향 플랫폼을 만드는 Sheriff Technology(OutBoard)를 인수.",
+     "sources": [
+      {
+       "title": "Focusrite announces acquisition of OutBoard / TiMax (ProSoundWeb)",
+       "url": "https://www.prosoundweb.com/focusrite-announces-acquisition-of-outboard-timax/"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "oberheim",
+     "note": "기존 기록은 'Gibson 1988-2019'에서 끝난다. 위키백과에 따르면 Gibson은 2019년 7월 상표와 지식재산을 Tom Oberheim에게 돌려줬고, 현재 Focusrite plc가 Oberheim을 자사 브랜드로 올려 두고 있다(Sequential과 함께 OB-X8 등 생산). 'Tom Oberheim 2019-'와 Focusrite 보유(시작 연도 미확인)를 더해야 한다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Focusrite - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Focusrite"
+    }
+   ]
+  },
+  {
+   "id": "music-tribe",
+   "name": "Music Tribe (옛 Music Group)",
+   "ko": "뮤직 트라이브",
+   "kind": "instrument-group",
+   "country": "필리핀",
+   "co": null,
+   "blurb": "스위스 출신 엔지니어 Uli Behringer가 1989년 독일에서 세운 Behringer를 모체로 한 지주회사로, 본사는 필리핀 마카티에 있으며 2017년 12월 Music Group에서 Music Tribe로 이름을 바꿨다. 1990년 생산을 중국으로 옮겨 저가 음향 장비로 컸고, Midas·Klark Teknik·Turbosound·TC Group을 사들였다. Mackie(1997)와 Roland(2005–2006)에게 디자인 모방으로 소송을 당한 적이 있고, 2016년부터는 특허가 끝난 옛 신스·드럼머신을 복제한 제품을 내며 논쟁을 낳았다.",
+   "holdings": [
+    {
+     "co": "behringer",
+     "coName": null,
+     "from": 1989,
+     "to": null,
+     "how": "설립",
+     "t": "1989년 1월 25일 독일 Willich에서 설립. 1990년 생산비를 줄이려고 생산을 중국 본토로 옮김. 2000년 5월 Intersil에서 CoolAudio 기술 권리를 인수.",
+     "sources": [
+      {
+       "title": "Behringer - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Behringer"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Midas · Klark Teknik",
+     "from": 2009,
+     "to": null,
+     "how": "인수",
+     "t": "2009년 12월 Bosch Communications Systems에서 콘솔 브랜드 Midas와 Klark Teknik을 인수.",
+     "sources": [
+      {
+       "title": "Music Tribe - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Music_Tribe"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Turbosound",
+     "from": 2012,
+     "to": null,
+     "how": "인수",
+     "t": "2012년 영국 스피커 제조사 Turbosound를 인수.",
+     "sources": [
+      {
+       "title": "Music Tribe - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Music_Tribe"
+      }
+     ]
+    },
+    {
+     "co": "tc-electronic",
+     "coName": null,
+     "from": 2015,
+     "to": null,
+     "how": "인수",
+     "t": "2015년 4월 TC Group을 인수하면서 TC Electronic, TC-Helicon, Tannoy, Lab.gruppen, Lake를 함께 얻음.",
+     "sources": [
+      {
+       "title": "Music Tribe - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Music_Tribe"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Tannoy · Lab.gruppen · TC-Helicon · Lake",
+     "from": 2015,
+     "to": null,
+     "how": "인수",
+     "t": "2015년 TC Group 인수에 포함된 스피커·파워앰프·보컬 이펙터 브랜드.",
+     "sources": [
+      {
+       "title": "Music Tribe - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Music_Tribe"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Music Tribe - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Music_Tribe"
+    },
+    {
+     "title": "Behringer - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Behringer"
+    }
+   ]
+  },
+  {
+   "id": "harman",
+   "name": "Harman International Industries",
+   "ko": "하만 인터내셔널",
+   "kind": "conglomerate",
+   "country": "미국",
+   "co": null,
+   "blurb": "Sidney Harman과 Bernard Kardon이 1953년 세운 Harman Kardon에서 시작한 음향 그룹으로, JBL·AKG·Lexicon·DOD/DigiTech 같은 프로 음향·악기 브랜드를 거느렸다. 2017년 3월 Samsung Electronics가 80억 달러에 인수해 독립 자회사로 두고 있다. 이후 Studer(2021), DOD/DigiTech(2022) 같은 프로 음향·악기 브랜드를 매각했다.",
+   "holdings": [
+    {
+     "co": "lexicon",
+     "coName": null,
+     "from": 1993,
+     "to": null,
+     "how": "인수",
+     "t": "1993년 디지털 리버브 회사 Lexicon을 인수.",
+     "sources": [
+      {
+       "title": "Lexicon (company) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Lexicon_(company)"
+      }
+     ]
+    },
+    {
+     "co": "akg",
+     "coName": null,
+     "from": 1994,
+     "to": null,
+     "how": "인수",
+     "t": "1994년 오스트리아 마이크 회사 AKG를 인수. 2017년 빈 본사·생산·엔지니어링 시설을 닫고 브랜드 본부를 캘리포니아로 옮김.",
+     "sources": [
+      {
+       "title": "AKG Acoustics - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/AKG_Acoustics"
+      }
+     ]
+    },
+    {
+     "co": "dod",
+     "coName": null,
+     "from": 1990,
+     "to": 2022,
+     "how": "인수",
+     "t": "1974년 David DiFrancesco와 John Johnson이 세운 DOD Electronics를 1990–1991년 인수. 2022년 4월 Cort의 모회사 Cortek에 매각.",
+     "sources": [
+      {
+       "title": "DigiTech - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/DigiTech"
+      }
+     ]
+    },
+    {
+     "co": "digitech",
+     "coName": null,
+     "from": 1990,
+     "to": 2022,
+     "how": "인수",
+     "t": "DOD의 브랜드 DigiTech도 DOD 인수와 함께 Harman 소유가 됨. 2022년 4월 DOD와 함께 Cortek에 매각.",
+     "sources": [
+      {
+       "title": "DigiTech - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/DigiTech"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Studer",
+     "from": null,
+     "to": 2021,
+     "how": "인수",
+     "t": "스위스 녹음 장비 회사 Studer를 보유하다가 2021년 Evertz Microsystems에 매각. 인수 연도는 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Harman International - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Harman_International"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Sound United (Bowers & Wilkins, Marantz, Denon, Polk Audio)",
+     "from": 2025,
+     "to": null,
+     "how": "인수",
+     "t": "2025년 Masimo에서 Sound United 브랜드들을 사들이기로 합의.",
+     "sources": [
+      {
+       "title": "Harman International - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Harman_International"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "dod",
+     "note": "기존 기록은 Harman 보유를 1990-2022로 적는데, 위키백과 DigiTech 문서는 매각 시점을 '1990–1991'로 폭을 두어 적는다. 시작 연도는 대략(approx)으로 표시하는 편이 정확하다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Harman International - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Harman_International"
+    }
+   ]
+  },
+  {
+   "id": "peavey",
+   "name": "Peavey Electronics Corporation",
+   "ko": "피비 일렉트로닉스",
+   "kind": "instrument-group",
+   "country": "미국",
+   "co": "peavey",
+   "blurb": "Hartley Peavey가 1965년 미시시피주 메리디언에서 세운 비상장 음향·악기 회사다. 기타·베이스 앰프에 더해 Crest Audio, MediaMatrix, Trace Elliot, Budda 같은 브랜드를 거느린다. 2004년부터 제품 대부분을 해외에서 만들고 있으며, 2014년 영국 유통·생산을 접고 메리디언 공장 한 곳을 닫았다.",
+   "holdings": [
+    {
+     "co": null,
+     "coName": "MediaMatrix",
+     "from": 1993,
+     "to": null,
+     "how": "설립",
+     "t": "1993년 Peavey Commercial Audio의 제품 라인으로 시작한 네트워크 음향 제어 시스템.",
+     "sources": [
+      {
+       "title": "The History of Peavey Commercial Audio",
+       "url": "https://peaveycommercialaudio.com/history/"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Crest Audio",
+     "from": 1999,
+     "to": null,
+     "how": "인수",
+     "t": "1970년대 말 Jean-Pierre Prideaux가 캘리포니아에서 세운 파워앰프·콘솔 회사. 1999년 Peavey가 인수(Mix 기사 한 곳은 1998년으로 적음).",
+     "sources": [
+      {
+       "title": "Crest Audio - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Crest_Audio"
+      },
+      {
+       "title": "The History of Peavey Commercial Audio",
+       "url": "https://peaveycommercialaudio.com/history/"
+      }
+     ]
+    },
+    {
+     "co": "trace-elliot",
+     "coName": null,
+     "from": 2005,
+     "to": null,
+     "how": "유통",
+     "t": "2005년 4월 Trace Elliot 브랜드의 북미 유통권을 얻음. 위키백과 정보상자는 현재 모회사를 Peavey Electronics Europe으로 적지만, 소유권 이전 시점은 본문에 없다.",
+     "sources": [
+      {
+       "title": "Trace Elliot - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Trace_Elliot"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Budda Amplification",
+     "from": null,
+     "to": null,
+     "how": "인수",
+     "t": "1995년 Jeff Bober와 Scot Sier가 세운 부티크 앰프 브랜드. 현재 Peavey가 소유하고 생산한다. 인수 연도는 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Budda Amplification - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Budda_Amplification"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Peavey Electronics - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Peavey_Electronics"
+    }
+   ]
+  },
+  {
+   "id": "dunlop",
+   "name": "Dunlop Manufacturing, Inc. (Jim Dunlop)",
+   "ko": "던롭 매뉴팩처링",
+   "kind": "instrument-group",
+   "country": "미국",
+   "co": "dunlop",
+   "blurb": "Jim Dunlop Sr.가 1965년 집에서 시작한 피크·액세서리 회사가 1970–90년대에 생산이 끊긴 이펙터 이름들을 사들이거나 되살리며 큰 페달 회사가 됐다. Cry Baby 와우, MXR, Fuzz Face, Rockman, Way Huge가 모두 Dunlop 산하에 있다. 창업자는 2019년 2월 세상을 떠났다.",
+   "holdings": [
+    {
+     "co": null,
+     "coName": "Cry Baby",
+     "from": null,
+     "to": null,
+     "how": "인수",
+     "t": "1966년 Thomas Organ/Vox가 처음 만든 와우 페달 이름. Thomas Organ이 'Cry Baby'를 상표로 등록하지 않아 Dunlop이 이 이름을 쓸 수 있었다. Dunlop이 권리를 얻은 연도는 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Dunlop Cry Baby - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Dunlop_Cry_Baby"
+      }
+     ]
+    },
+    {
+     "co": "mxr",
+     "coName": null,
+     "from": 1987,
+     "to": null,
+     "how": "인수",
+     "t": "1972년 Keith Barr와 Terry Sherwood가 세운 MXR은 1984년 문을 닫았고, 1987년 Dunlop이 MXR 브랜드를 인수.",
+     "sources": [
+      {
+       "title": "MXR - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/MXR"
+      }
+     ]
+    },
+    {
+     "co": "dallas-arbiter",
+     "coName": null,
+     "from": 1993,
+     "to": null,
+     "how": "인수",
+     "t": "1966년 Arbiter가 내놓은 Fuzz Face의 권리를 1993년 Dunlop이 사들여 생산을 넘겨받음(Fuzz Face 제품 권리만이며, 회사 인수는 아님).",
+     "sources": [
+      {
+       "title": "Fuzz Face - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Fuzz_Face"
+      }
+     ]
+    },
+    {
+     "co": "scholz",
+     "coName": null,
+     "from": 1995,
+     "to": null,
+     "how": "인수",
+     "t": "1995년 Tom Scholz가 Rockman 제품군을 Dunlop에 팔았고, Dunlop은 매사추세츠의 SR&D 사무실을 닫음.",
+     "sources": [
+      {
+       "title": "Scholz Research & Development - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Scholz_Research_%26_Development,_Inc."
+      }
+     ]
+    },
+    {
+     "co": "way-huge",
+     "coName": null,
+     "from": 2008,
+     "to": null,
+     "how": "인수",
+     "t": "1992년 시작해 1999년 말 문을 닫은 Way Huge를 2008년 설계자 Jeorge Tripps가 Dunlop으로 옮겨 되살림.",
+     "sources": [
+      {
+       "title": "Dunlop Manufacturing - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Dunlop_Manufacturing"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "way-huge",
+     "note": "기존 기록은 Dunlop 보유 시작을 2009년으로 적지만, 위키백과 Dunlop Manufacturing 문서는 2008년에 Jeorge Tripps와 Way Huge가 Dunlop으로 옮겨 라인을 되살렸다고 적는다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dunlop Manufacturing - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dunlop_Manufacturing"
+    }
+   ]
+  },
+  {
+   "id": "kaman",
+   "name": "Kaman Music Corporation (KMC Music / Kaman Corporation)",
+   "ko": "카먼 뮤직(KMC)",
+   "kind": "distributor",
+   "country": "미국",
+   "co": null,
+   "blurb": "헬리콥터 회사 Kaman Corporation이 1966년 Ovation 기타를 만들며 악기 사업에 들어섰고, 도매상 인수로 미국 최대급 독립 악기 유통사가 됐다. Ovation·Adamas·Hamer를 만들고 Takamine 등을 유통했으며, 2007–2008년 음악 사업 전체를 1억 1,700만 달러에 Fender에 팔았다. 이후 KMC 이름은 Fender를 거쳐 2015년 JAM Industries로 넘어갔다.",
+   "holdings": [
+    {
+     "co": "ovation",
+     "coName": null,
+     "from": 1966,
+     "to": 2008,
+     "how": "설립",
+     "t": "1966년 Kaman Corp.가 Ovation Instruments를 세워 라운드백 합성 소재 기타를 판매. 1977년 그래파이트 상판의 Adamas를 내놓음. 2008년 음악 사업과 함께 Fender로 넘어감.",
+     "sources": [
+      {
+       "title": "Kaman Music Corporation History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/kaman-music-corporation-history/"
+      },
+      {
+       "title": "KMCMusicorp - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/KMCMusicorp"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Coast Wholesale Music · C. Bruno & Sons",
+     "from": 1968,
+     "to": 2008,
+     "how": "인수",
+     "t": "1968년 Coast Wholesale Music, 1971년 C. Bruno & Sons를 인수해 악기 도매 유통 사업을 키움.",
+     "sources": [
+      {
+       "title": "Kaman Music Corporation History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/kaman-music-corporation-history/"
+      }
+     ]
+    },
+    {
+     "co": "hamer",
+     "coName": null,
+     "from": 1988,
+     "to": 2008,
+     "how": "인수",
+     "t": "1988년 시카고의 고급 일렉트릭 기타 회사 Hamer를 인수. 위키백과는 Fender의 Hamer 인수를 2007년 12월 31일 또는 2008년으로 적는다.",
+     "sources": [
+      {
+       "title": "Hamer Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Hamer_Guitars"
+      },
+      {
+       "title": "Kaman Music Corporation History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/kaman-music-corporation-history/"
+      }
+     ]
+    },
+    {
+     "co": "trace-elliot",
+     "coName": null,
+     "from": 1992,
+     "to": 1997,
+     "how": "인수",
+     "t": "1992년 미국 유통을 맡던 영국 앰프 회사 Trace Elliot을 인수. 1997년 6월 Trace Elliot 경영진에게 매각.",
+     "sources": [
+      {
+       "title": "Trace Elliot - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Trace_Elliot"
+      },
+      {
+       "title": "Kaman Music Corporation History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/kaman-music-corporation-history/"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Latin Percussion (LP)",
+     "from": 2002,
+     "to": 2008,
+     "how": "인수",
+     "t": "1964년 Martin Cohen이 세운 타악기 회사 LP를 2002년 인수. 2008년 Fender로, 2014–2015년 Drum Workshop으로 넘어감.",
+     "sources": [
+      {
+       "title": "Latin Percussion - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Latin_Percussion"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Genz Benz Enclosures",
+     "from": 2003,
+     "to": 2008,
+     "how": "인수",
+     "t": "2003년 가을 베이스 앰프·캐비닛 회사 Genz Benz를 인수.",
+     "sources": [
+      {
+       "title": "Kaman Music Corporation History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/kaman-music-corporation-history/"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Takamine (미국 유통)",
+     "from": null,
+     "to": 2015,
+     "how": "유통",
+     "t": "일본 Takamine 기타의 미국 유통을 맡음. 2012년 보도자료는 KMC가 Ovation, Takamine, Hamer를 생산하거나 유통한다고 적는다. 유통 시작 연도는 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "KMCMusicorp - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/KMCMusicorp"
+      },
+      {
+       "title": "Kaman Music Corporation History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/kaman-music-corporation-history/"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "trace-elliot",
+     "note": "기존 기록의 'Kaman 1992-1997 ; Trace Elliot 이사 3인 1997-1998'은 위키백과·FundingUniverse와 일치한다. 다만 기존 기록 끝의 'Peavey Electronics (2005년 북미 유통권, 위키백과상 현 모회사) 2005-'는 위키백과 본문상 2005년 사건이 유통권 취득일 뿐이므로 소유 기록이 아니라 유통 기록으로 분리해야 한다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kaman Music Corporation History (FundingUniverse)",
+     "url": "https://www.fundinguniverse.com/company-histories/kaman-music-corporation-history/"
+    },
+    {
+     "title": "KMCMusicorp - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/KMCMusicorp"
+    }
+   ]
+  },
+  {
+   "id": "jam",
+   "name": "Exertis | JAM (옛 JAM Industries)",
+   "ko": "엑서티스 잼(JAM 인더스트리스)",
+   "kind": "distributor",
+   "country": "캐나다",
+   "co": null,
+   "blurb": "1972년 몬트리올에서 Erikson Music을 첫 사업부로 세운 악기·음향 유통 그룹이다. 도매 유통사를 잇달아 사들이며 Washburn, Randall, Oscar Schmidt, Hamer 같은 브랜드를 직접 소유하게 됐다. 2018년 아일랜드의 DCC plc에 인수되었고, 2021년 10월 Exertis | JAM으로 이름을 바꿨다.",
+   "holdings": [
+    {
+     "co": "univox",
+     "coName": null,
+     "from": 2002,
+     "to": null,
+     "how": "라이선스",
+     "t": "2002년 Univox 이름을 등록하고 중국산 Univox 브랜드 제품을 팔기 시작.",
+     "sources": [
+      {
+       "title": "Univox - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Univox"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "U.S. Music Corporation",
+     "from": 2009,
+     "to": null,
+     "how": "인수",
+     "t": "Washburn·Randall·Oscar Schmidt 등의 모회사 U.S. Music Corp.를 인수. 위키백과는 2009년 중반, JAM 회사 연표는 2005년으로 적어 서로 다르다.",
+     "sources": [
+      {
+       "title": "U.S. Music Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/U.S._Music_Corporation"
+      },
+      {
+       "title": "JAM company profile",
+       "url": "https://jamindustries.com/company-profile/"
+      }
+     ]
+    },
+    {
+     "co": "washburn",
+     "coName": null,
+     "from": 2009,
+     "to": null,
+     "how": "인수",
+     "t": "U.S. Music Corp. 인수로 Washburn 기타를 소유.",
+     "sources": [
+      {
+       "title": "JAM company profile",
+       "url": "https://jamindustries.com/company-profile/"
+      },
+      {
+       "title": "U.S. Music Corporation - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/U.S._Music_Corporation"
+      }
+     ]
+    },
+    {
+     "co": "randall",
+     "coName": null,
+     "from": 2009,
+     "to": null,
+     "how": "인수",
+     "t": "Randall은 1990년대 중반 U.S. Music Corp.에 팔렸고, 그 모회사가 된 Exertis | JAM 산하 브랜드로 남아 있다.",
+     "sources": [
+      {
+       "title": "Randall Amplifiers - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Randall_Amplifiers"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Davitt & Hanser",
+     "from": 2014,
+     "to": null,
+     "how": "인수",
+     "t": "2014년 미국에서 가장 오래된 악기 유통사 Davitt & Hanser를 인수.",
+     "sources": [
+      {
+       "title": "JAM company profile",
+       "url": "https://jamindustries.com/company-profile/"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "KMC Music · B&J Music",
+     "from": 2015,
+     "to": null,
+     "how": "인수",
+     "t": "2015년 2월 Fender에서 KMC Music의 도매 유통 사업과 B&J Music 상호, 일부 자체 브랜드를 인수.",
+     "sources": [
+      {
+       "title": "FMIC sells KMC distribution to JAM (Music Inc.)",
+       "url": "https://www.musicincmag.com/legacy/News/2015/1502011/150211_FENDER_SALE.html"
+      },
+      {
+       "title": "KMCMusicorp - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/KMCMusicorp"
+      }
+     ]
+    },
+    {
+     "co": "hamer",
+     "coName": null,
+     "from": 2015,
+     "to": null,
+     "how": "인수",
+     "t": "KMC 인수 뒤 KMC Music이 NAMM 2017에서 수입 Hamer 기타의 재출시를 발표.",
+     "sources": [
+      {
+       "title": "Hamer Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Hamer_Guitars"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "The Music People (OnStage)",
+     "from": 2020,
+     "to": null,
+     "how": "인수",
+     "t": "2020년 음향 유통사 The Music People을 인수하며 OnStage 브랜드를 얻음.",
+     "sources": [
+      {
+       "title": "JAM company profile",
+       "url": "https://jamindustries.com/company-profile/"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "hamer",
+     "note": "기존 기록은 'JAM Industries 2015-'로 적는다. Fender→JAM 매각 보도(Music Inc.)는 KMC 유통 사업과 '일부 자체 브랜드'를 넘겼다고만 하고 Hamer를 명시하지 않는다. 위키백과 Hamer 문서도 2017년 KMC Music의 재출시만 적는다. 2015년 이전(2013년)에 Fender가 Hamer 생산을 끝냈다는 점과 함께, JAM 보유 시작 연도는 '2015년(추정)'으로 표시하는 편이 정확하다."
+    },
+    {
+     "co": "washburn",
+     "note": "JAM의 U.S. Music Corp.(Washburn) 인수 연도는 자료마다 다르다. 위키백과는 2009년 중반, JAM 공식 연표는 2005년. 기존 기록 '2009-'는 위키백과 쪽을 따른 것이다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "JAM company profile",
+     "url": "https://jamindustries.com/company-profile/"
+    },
+    {
+     "title": "U.S. Music Corporation - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/U.S._Music_Corporation"
+    }
+   ]
+  },
+  {
+   "id": "gear4music",
+   "name": "Gear4music (Holdings) plc",
+   "ko": "기어포뮤직",
+   "kind": "distributor",
+   "country": "영국",
+   "co": null,
+   "blurb": "Andrew Wass가 노스요크셔에서 시작해 2003년 온라인 판매로 커진 영국 악기 소매업체로, 2015년 6월 AIM에 상장했다. 자체 브랜드를 키우는 과정에서 2021년 Eden(베이스 앰프)과 Premier(드럼) 같은 옛 브랜드를 사들였다. 2024년 Studiospares를 인수했고, 2025년에는 파산한 경쟁 소매업체 PMT와 GAK의 재고·디지털 자산을 샀다.",
+   "holdings": [
+    {
+     "co": "eden",
+     "coName": null,
+     "from": 2021,
+     "to": null,
+     "how": "인수",
+     "t": "2021년 3월 Marshall Amplification에서 Eden Amplification 브랜드를 인수해 자체 브랜드군에 넣음.",
+     "sources": [
+      {
+       "title": "Eden Electronics - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Eden_Electronics"
+      },
+      {
+       "title": "Gear4music - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gear4music"
+      }
+     ]
+    },
+    {
+     "co": "premier",
+     "coName": null,
+     "from": 2021,
+     "to": null,
+     "how": "인수",
+     "t": "2015년 무렵부터 활동이 멈춰 있던 영국 드럼 브랜드 Premier를 2021년 7월 인수하고 2022년 다시 내놓음.",
+     "sources": [
+      {
+       "title": "Premier Percussion - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Premier_Percussion"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "AV Distribution Ltd (AV Online → AV.com)",
+     "from": 2021,
+     "to": null,
+     "how": "인수",
+     "t": "2021년 말 AV Online을 운영하던 AV Distribution을 인수해 AV.com으로 바꿈.",
+     "sources": [
+      {
+       "title": "Gear4music - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gear4music"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Studiospares",
+     "from": 2024,
+     "to": null,
+     "how": "인수",
+     "t": "2024년 10월 영국 스튜디오 장비 공급업체 Studiospares를 인수.",
+     "sources": [
+      {
+       "title": "Gear4music - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gear4music"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "premier",
+     "note": "기존 기록은 'Yamaha와 합병 관계 1987-1992 ; Gear4music 2021-'만 적는다. 위키백과에 따르면 그 사이 1995년 Verity Group이 Premier를 인수했고, 2007년 Ken Tonkin이 회사를 넘겨받아 Kibworth로 옮겼다. 1995년 Verity Group 보유를 더해야 한다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gear4music - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gear4music"
+    }
+   ]
+  },
+  {
+   "id": "steinway",
+   "name": "Steinway Musical Instruments / Conn-Selmer",
+   "ko": "스타인웨이 뮤지컬 인스트루먼츠 · 콘-셀머",
+   "kind": "instrument-group",
+   "country": "미국",
+   "co": null,
+   "blurb": "관악기 회사 Selmer Industries가 1995년 Steinway Musical Properties를 사들이며 생긴 그룹으로, 1996년 Steinway Musical Instruments로 이름을 바꾸고 뉴욕증권거래소에 상장했다. 피아노(Steinway)와 관악기·드럼(Conn-Selmer: Bach, Conn, King, Selmer, Leblanc, Ludwig)을 함께 거느린다. 2013년 Paulson & Co.가 인수해 비상장사가 되었고, 2022년 추진한 재상장은 2023년 5월 철회됐다. Conn-Selmer는 2006년과 2011년 공장 파업을 겪었고, 2026년 1월 오하이오 Eastlake 공장 일을 대부분 중국으로 옮겨 150개 일자리를 없애겠다고 밝혔다.",
+   "holdings": [
+    {
+     "co": "ludwig",
+     "coName": null,
+     "from": 1981,
+     "to": null,
+     "how": "인수",
+     "t": "1981년 11월 4일 William F. Ludwig II가 회사를 Selmer에 매각. 2002–2003년 Selmer와 UMI가 합쳐진 Conn-Selmer의 브랜드가 됨.",
+     "sources": [
+      {
+       "title": "Ludwig Drums - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ludwig_Drums"
+      },
+      {
+       "title": "Conn-Selmer - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Conn-Selmer"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Steinway & Sons",
+     "from": 1995,
+     "to": null,
+     "how": "합병",
+     "t": "1995년 Selmer Industries가 Steinway & Sons의 모회사 Steinway Musical Properties를 인수(합병). 1996년 7월 그룹 이름을 Steinway Musical Instruments로 바꿈.",
+     "sources": [
+      {
+       "title": "Steinway Musical Instruments - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Steinway_Musical_Instruments"
+      },
+      {
+       "title": "Steinway & Sons - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Steinway_%26_Sons"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Vincent Bach Corporation",
+     "from": 1961,
+     "to": null,
+     "how": "인수",
+     "t": "1961년 Selmer가 금관악기 회사 Vincent Bach를 인수, 1965년 생산을 엘크하트로 옮김.",
+     "sources": [
+      {
+       "title": "Conn-Selmer - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Conn-Selmer"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "United Musical Instruments (C.G. Conn, King, Holton 등)",
+     "from": 2000,
+     "to": null,
+     "how": "인수",
+     "t": "2000년 Conn·King 등을 가진 United Musical Instruments를 인수하고, 2003년 1월 Selmer와 합쳐 Conn-Selmer를 만듦.",
+     "sources": [
+      {
+       "title": "Steinway Musical Instruments - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Steinway_Musical_Instruments"
+      },
+      {
+       "title": "Conn-Selmer - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Conn-Selmer"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "G. Leblanc",
+     "from": 2004,
+     "to": null,
+     "how": "인수",
+     "t": "2004년 관악기 회사 Leblanc을 인수하며 Yanagisawa 색소폰의 미국·캐나다 독점권도 얻음.",
+     "sources": [
+      {
+       "title": "Conn-Selmer - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Conn-Selmer"
+      },
+      {
+       "title": "Steinway Musical Instruments - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Steinway_Musical_Instruments"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "ludwig",
+     "note": "기존 기록은 'C.G. Conn (Ludwig & Ludwig 상표) 1929-1955'로 적지만, 위키백과 Ludwig Drums 문서는 Conn 매각 시점을 '1920년대 말'로만 적어 1929년은 확인되지 않는다(approx로 둘 것). 또 'The Selmer Company (1995년 Steinway Musical Instruments로 개편)'은 정확히는 1995년 Selmer가 Steinway를 인수하고 1996년 7월 이름을 Steinway Musical Instruments로 바꾼 것이다. Conn-Selmer 출범은 위키백과 안에서도 2002년(Ludwig 문서)과 2003년 1월(Steinway·Conn-Selmer 문서)로 엇갈린다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Steinway Musical Instruments - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Steinway_Musical_Instruments"
+    },
+    {
+     "title": "Conn-Selmer - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Conn-Selmer"
+    },
+    {
+     "title": "Steinway withdraws $100 million IPO (Renaissance Capital)",
+     "url": "https://www.renaissancecapital.com/IPO-Center/News/98986/piano-maker-steinway-musical-instruments-holdings-withdraws-100-million-ipo"
+    }
+   ]
+  },
+  {
+   "id": "marshall-group",
+   "name": "Marshall Group AB (Marshall Amplification 포함)",
+   "ko": "마샬 그룹",
+   "kind": "instrument-group",
+   "country": "스웨덴 / 영국",
+   "co": null,
+   "blurb": "1962년 Jim Marshall이 런던에서 세운 Marshall Amplification은 60년 넘게 가족 회사였다. 2023년 3월 Marshall 브랜드 헤드폰·스피커를 만들던 스웨덴 Zound Industries가 Marshall Amplification을 사들여 Marshall Group이 되었고, Marshall 가문은 24% 지분으로 최대주주가 됐다. 2025년 1월 중국계 HSG(HongShan Capital Group) 펀드가 기업가치 11억 유로로 과반 지분을 사기로 했고, 가문은 20% 남짓을 유지한다.",
+   "holdings": [
+    {
+     "co": "marshall",
+     "coName": null,
+     "from": 2023,
+     "to": null,
+     "how": "합병",
+     "t": "2023년 3월 Zound Industries가 Marshall Amplification을 인수해 두 회사가 Marshall Group으로 합쳐짐. Marshall 가문은 새 회사 지분 24%를 가짐. 2010년부터 Zound는 Marshall과 제휴해 헤드폰·블루투스 스피커를 만들어 왔다.",
+     "sources": [
+      {
+       "title": "Marshall has been sold to Swedish speaker company Zound (MusicRadar)",
+       "url": "https://www.musicradar.com/news/marshall-amps-sold-to-zound-industries"
+      },
+      {
+       "title": "Marshall Amplification - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Marshall_Amplification"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Natal Drums",
+     "from": 2010,
+     "to": null,
+     "how": "인수",
+     "t": "1958년 세워진 영국 타악기 브랜드. 2010년 Musikmesse에서 Marshall Amplification이 인수를 발표했고, 2023년 Zound 거래에 Marshall 자회사로 함께 포함됨.",
+     "sources": [
+      {
+       "title": "Natal Drums - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Natal_Drums"
+      },
+      {
+       "title": "Marshall has been sold to Swedish speaker company Zound (MusicRadar)",
+       "url": "https://www.musicradar.com/news/marshall-amps-sold-to-zound-industries"
+      }
+     ]
+    },
+    {
+     "co": "eden",
+     "coName": null,
+     "from": 2011,
+     "to": 2021,
+     "how": "인수",
+     "t": "2011년 12월 Marshall Amplification이 U.S. Music Corp.에서 Eden을 인수. 2021년 3월 Gear4music에 매각.",
+     "sources": [
+      {
+       "title": "Eden Electronics - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Eden_Electronics"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Marshall Records",
+     "from": 2017,
+     "to": null,
+     "how": "설립",
+     "t": "2017년 초 Marshall Amplification이 음반 레이블을 시작. 2023년 Zound 거래에 Marshall Live Agency와 함께 포함됨.",
+     "sources": [
+      {
+       "title": "Marshall Amplification - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Marshall_Amplification"
+      },
+      {
+       "title": "Marshall has been sold to Swedish speaker company Zound (MusicRadar)",
+       "url": "https://www.musicradar.com/news/marshall-amps-sold-to-zound-industries"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "marshall",
+     "note": "기존 기록 'HSG(옛 Sequoia China) 펀드 과반, 마샬 가문 20% 이상 2025-'는 Marshall Group 공식 발표(2025년 1월 24일)와 맞다. 다만 이 발표 당시 거래는 규제 승인 조건부였고, 파는 쪽은 Altor, Telia Company, Time for Growth, Zenith VC였다. 완료 시점은 확인하지 못했다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Marshall to turn up the volume with HSG as new majority shareholder (Marshall Group)",
+     "url": "https://group.marshall.com/2025/01/24/marshall-to-turn-up-the-volume-with-hsg-as-new-majority-shareholder/"
+    },
+    {
+     "title": "HSG acquires majority stake of Marshall (Guitar World)",
+     "url": "https://www.guitarworld.com/music-industry/hsg-acquires-majority-stake-of-marshall"
+    }
+   ]
+  },
+  {
+   "id": "avid",
+   "name": "Avid Technology",
+   "ko": "아비드 테크놀로지",
+   "kind": "conglomerate",
+   "country": "미국",
+   "co": null,
+   "blurb": "1987년 8월 Bill Warner가 세운 영상 편집 장비 회사로, 1990년대 중반 Digidesign을 사들이며 Pro Tools를 통해 음악 녹음 시장의 중심에 섰다. 2000년대 M-Audio, Sibelius, Euphonix를 사들였으나 2012년 M-Audio 등 소비자용 음악 사업을 inMusic에 넘겼다. 2023년 11월 사모펀드 STG 계열이 14억 달러에 인수해 비상장사가 됐다.",
+   "holdings": [
+    {
+     "co": null,
+     "coName": "Digidesign (Pro Tools)",
+     "from": 1995,
+     "to": null,
+     "how": "인수",
+     "t": "1984년 Peter Gotcher와 Evan Brooks가 세운 Digidesign을 인수(Digidesign 문서는 1995년, Avid 문서의 인수 표는 1994년). 2010–2011년 Digidesign 이름을 없애고 Avid Audio로 통합.",
+     "sources": [
+      {
+       "title": "Digidesign - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Digidesign"
+      },
+      {
+       "title": "Avid Technology - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Avid_Technology"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "M-Audio",
+     "from": 2004,
+     "to": 2012,
+     "how": "인수",
+     "t": "2004년 무렵 오디오 인터페이스 회사 M-Audio를 인수(위키백과 표에서 연도가 모호함). 2012년 Wizoo와 함께 inMusic에 매각.",
+     "sources": [
+      {
+       "title": "Avid Technology - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Avid_Technology"
+      },
+      {
+       "title": "inMusic Brands - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/InMusic_Brands"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Sibelius Software",
+     "from": 2006,
+     "to": null,
+     "how": "인수",
+     "t": "2006년 악보 소프트웨어 Sibelius를 2,300만 달러 이상에 인수.",
+     "sources": [
+      {
+       "title": "Digidesign - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Digidesign"
+      },
+      {
+       "title": "Avid Technology - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Avid_Technology"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Euphonix",
+     "from": 2010,
+     "to": null,
+     "how": "인수",
+     "t": "2010년 디지털 믹싱 콘솔·컨트롤 서피스 회사 Euphonix를 인수.",
+     "sources": [
+      {
+       "title": "Avid Technology - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Avid_Technology"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "Avid Technology - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Avid_Technology"
+    }
+   ]
+  },
+  {
+   "id": "sears",
+   "name": "Sears, Roebuck and Co.",
+   "ko": "시어스 로벅",
+   "kind": "distributor",
+   "country": "미국",
+   "co": null,
+   "blurb": "미국 최대의 우편 주문 소매업체로, 1916년부터 1972년까지 자체 상표 Silvertone으로 축음기·라디오와 기타·앰프를 팔았다. 악기 자체는 Harmony, Kay, Danelectro, Valco 등 다른 회사가 만들었고, 싼값의 Silvertone 기타는 많은 미국 연주자의 첫 악기가 됐다. 1916년에는 Harmony를 직접 사들이기도 했다.",
+   "holdings": [
+    {
+     "co": "silvertone",
+     "coName": null,
+     "from": 1916,
+     "to": 1972,
+     "how": "설립",
+     "t": "1915년 말 Silvertone 상표를 출원해 1916년 초 승인받고, 1916년 봄 카탈로그부터 판매. 1972년까지 사용. 2001년 삼익악기(Samick Music)가 브랜드 권리를 샀고, 2021년 12월 RBI Music이 모든 권리를 인수.",
+     "sources": [
+      {
+       "title": "Silvertone (brand) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Silvertone_(brand)"
+      }
+     ]
+    },
+    {
+     "co": "harmony",
+     "coName": null,
+     "from": 1916,
+     "to": null,
+     "how": "인수",
+     "t": "1916년 우쿨렐레 시장을 잡으려고 Harmony를 인수. Harmony는 Silvertone 기타도 만들었다. 위키백과 본문은 Sears의 보유가 끝난 시점을 밝히지 않는다(회장 Joe Kraus가 경영진과 갈등 뒤 지분을 사들여 독립시켰다고만 적음).",
+     "sources": [
+      {
+       "title": "Harmony Company - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Harmony_Company"
+      },
+      {
+       "title": "Silvertone (brand) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Silvertone_(brand)"
+      }
+     ]
+    },
+    {
+     "co": "danelectro",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: Danelectro가 Silvertone 기타·앰프를 만들었다. 1448·1449 모델은 1960년대 초중반 Danelectro 제작품.",
+     "sources": [
+      {
+       "title": "Silvertone (brand) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Silvertone_(brand)"
+      }
+     ]
+    },
+    {
+     "co": "kay",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: Kay도 Silvertone 악기를 만든 회사 중 하나. 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Silvertone (brand) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Silvertone_(brand)"
+      }
+     ]
+    },
+    {
+     "co": "valco",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: Valco가 Silvertone 악기·앰프를 만든 회사 중 하나. 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Silvertone (brand) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Silvertone_(brand)"
+      }
+     ]
+    },
+    {
+     "co": "teisco",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: 일본 Teisco도 Silvertone 제품을 만든 회사로 나온다. 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Silvertone (brand) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Silvertone_(brand)"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "harmony",
+     "note": "기존 기록의 'Sears, Roebuck and Co. 1916-1940'에서 1916년 인수는 위키백과와 맞지만, 1940년 종료는 위키백과 본문에서 확인되지 않는다(본문은 Joe Kraus가 지분을 사들여 독립시켰다고만 하고 연도를 적지 않음). 또 'BandLab 2018-'에 대해 위키백과 정보상자는 현 소유자를 Vista Musical Instruments로 적어 본문과 엇갈린다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Silvertone (brand) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Silvertone_(brand)"
+    },
+    {
+     "title": "Harmony Company - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Harmony_Company"
+    }
+   ]
+  },
+  {
+   "id": "cortek",
+   "name": "Cor-Tek Corporation (Cortek / Cort)",
+   "ko": "콜텍",
+   "kind": "instrument-group",
+   "country": "한국",
+   "co": "cort",
+   "blurb": "1960년 박정규가 피아노 수입상(수도피아노)으로 세워 1973년 기타 제조로 돌아선 회사로, 자체 브랜드 Cort와 함께 Ibanez, PRS SE, Squier, G&L Tribute 등 해외 브랜드 기타를 위탁 생산해 왔다. 2007년 대전 공장 폐쇄와 인천 공장 대량 해고로 긴 노동 분쟁을 겪었고, 2019년 회사가 사과하고 해고자를 복직시켰다. 2022년 Harman에서 이펙터 브랜드 DOD와 DigiTech를 사들였다.",
+   "holdings": [
+    {
+     "co": "dod",
+     "coName": null,
+     "from": 2022,
+     "to": null,
+     "how": "인수",
+     "t": "2022년 4월 Harman International에서 DOD를 인수.",
+     "sources": [
+      {
+       "title": "DigiTech - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/DigiTech"
+      }
+     ]
+    },
+    {
+     "co": "digitech",
+     "coName": null,
+     "from": 2022,
+     "to": null,
+     "how": "인수",
+     "t": "2022년 4월 DOD와 함께 DigiTech 브랜드를 인수.",
+     "sources": [
+      {
+       "title": "DigiTech - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/DigiTech"
+      }
+     ]
+    },
+    {
+     "co": "ibanez",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: Cort가 만드는 대표적 해외 브랜드 가운데 하나로 Ibanez가 꼽힌다. Ibanez 일련번호 자료에도 한국·인도네시아 Cor-Tek 공장이 나온다. 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Cort Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Cort_Guitars"
+      },
+      {
+       "title": "Ibanez - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ibanez"
+      }
+     ]
+    },
+    {
+     "co": "prs",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: PRS의 보급형 SE 라인을 만든 곳으로 위키백과가 꼽는다. 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Cort Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Cort_Guitars"
+      }
+     ]
+    },
+    {
+     "co": "squier",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: Fender의 Squier 기타 일부를 만듦. 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Cort Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Cort_Guitars"
+      }
+     ]
+    },
+    {
+     "co": "gl",
+     "coName": null,
+     "from": null,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: G&L의 수입형 Tribute 시리즈를 만듦. 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "Cort Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Cort_Guitars"
+      }
+     ]
+    },
+    {
+     "co": "steinberger",
+     "coName": null,
+     "from": 1980,
+     "to": 1989,
+     "approx": true,
+     "how": "라이선스",
+     "t": "1980년대 Ned Steinberger의 라이선스로 헤드리스 기타를 만들어 Hohner와 Kramer에 공급.",
+     "sources": [
+      {
+       "title": "Cort Guitars - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Cort_Guitars"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "dod",
+     "note": "기존 기록은 'Samsung Electronics (Harman 모회사) 2017-2022'를 DOD 소유자로 따로 적는다. Samsung은 Harman의 모회사일 뿐 DOD를 직접 보유한 것은 아니므로 별도 소유 기간이 아닌 'Harman(2017년부터 Samsung 자회사)'으로 묶어 적는 편이 정확하다. DigiTech도 같다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cort Guitars - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cort_Guitars"
+    }
+   ]
+  },
+  {
+   "id": "samick",
+   "name": "Samick Musical Instruments Co., Ltd.",
+   "ko": "삼익악기",
+   "kind": "instrument-group",
+   "country": "한국",
+   "co": "samick",
+   "blurb": "1958년 이효익이 세운 피아노 회사로, 1980년대 후반 일본 Matsumoku가 문을 닫자 그 OEM 계약 상당수를 넘겨받으며 세계 기타 위탁 생산의 큰 몫을 맡았다. 2000년대에는 경쟁사 영창악기의 경영권을 쥐었다가 독과점 판정으로 물러났고, 독일 Seiler를 사고 Steinway 지분을 32%까지 늘렸으나 2013년 Paulson에게 인수전에서 밀렸다. Silvertone 브랜드를 20년 가까이 보유했다.",
+   "holdings": [
+    {
+     "co": null,
+     "coName": "Matsumoku OEM 계약 (Aria Pro II, Vantage, Washburn 등)",
+     "from": 1987,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: 1987년 일본 Matsumoku가 문을 닫자 Aria Pro II, Vantage, Washburn 등의 OEM 계약 대부분을 넘겨받음. 1990년 자체 기타 브랜드를 세움.",
+     "sources": [
+      {
+       "title": "Samick - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Samick"
+      }
+     ]
+    },
+    {
+     "co": "ibanez",
+     "coName": null,
+     "from": 1990,
+     "to": 1995,
+     "how": null,
+     "t": "OEM 생산: 위키백과 Ibanez 일련번호 항목에 Samick이 1990–1995년 Ibanez 제작처로 나온다.",
+     "sources": [
+      {
+       "title": "Ibanez - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ibanez"
+      }
+     ]
+    },
+    {
+     "co": "kramer",
+     "coName": null,
+     "from": 1998,
+     "to": 2009,
+     "how": null,
+     "t": "OEM 생산: 1998–2009년 Gibson을 위해 새 Kramer 기타를 만듦.",
+     "sources": [
+      {
+       "title": "Samick - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Samick"
+      }
+     ]
+    },
+    {
+     "co": "silvertone",
+     "coName": null,
+     "from": 2001,
+     "to": 2021,
+     "how": "인수",
+     "t": "2001년 Sears의 옛 상표 Silvertone의 권리를 사들여 새 악기와 옛 모델 복각을 냄. 2020년 RBI Music이 독점 유통사가 되었고, 2021년 12월 RBI가 모든 권리를 인수.",
+     "sources": [
+      {
+       "title": "Silvertone (brand) - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Silvertone_(brand)"
+      }
+     ]
+    },
+    {
+     "co": "young-chang",
+     "coName": null,
+     "from": 2004,
+     "to": 2005,
+     "approx": true,
+     "how": "지분 인수",
+     "t": "2004년 경쟁사 영창악기의 경영권 지분을 얻었으나 약 1년 뒤 독과점 판정으로 합병이 무산됨.",
+     "sources": [
+      {
+       "title": "Samick - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Samick"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Seiler (독일 피아노)",
+     "from": 2008,
+     "to": null,
+     "how": "인수",
+     "t": "2008년 10월 독일 피아노 회사 Seiler 인수를 발표.",
+     "sources": [
+      {
+       "title": "Samick - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Samick"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Steinway Musical Instruments (지분)",
+     "from": 2009,
+     "to": 2013,
+     "how": "지분 인수",
+     "t": "2009년 말 지분 16.5%를 사들여 2010년 11월 32%까지 늘림. 2013년 Steinway 비상장화 때 John Paulson이 더 높은 값을 불러 인수했다.",
+     "sources": [
+      {
+       "title": "Samick - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Samick"
+      },
+      {
+       "title": "Steinway & Sons - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Steinway_%26_Sons"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "young-chang",
+     "note": "기존 기록은 영창악기의 소유를 '현대산업개발(HDC) 2006-'만 적는다. 위키백과 Samick 문서에 따르면 그 앞서 2004년 삼익악기가 영창악기의 경영권 지분을 얻었다가 약 1년 뒤 독과점 판정으로 합병이 무산되었다. 이 기간을 더해야 한다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Samick - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Samick"
+    }
+   ]
+  },
+  {
+   "id": "fujigen",
+   "name": "FujiGen Inc. (옛 Fuji Gengakki)",
+   "ko": "후지겐",
+   "kind": "instrument-group",
+   "country": "일본",
+   "co": "fujigen",
+   "blurb": "1960년 나가노현 마쓰모토에서 바이올린·클래식 기타로 시작한 Fuji Gengakki는 1962년 일렉트릭 기타를 만들기 시작해 일본 최대급 OEM 기타 공장이 됐다. 1970년대부터 Ibanez, Greco, Yamaha 등의 기타를, 1980년대 초부터 1990년대 후반까지 Fender Japan 기타를 만들었다. 지금은 자체 브랜드 FGN을 내면서 Ibanez와 Epiphone OEM도 이어간다.",
+   "holdings": [
+    {
+     "co": "ibanez",
+     "coName": null,
+     "from": 1969,
+     "to": null,
+     "how": null,
+     "t": "OEM 생산: Hoshino Gakki의 Ibanez 기타를 만듦. Hoshino 문서는 1969년부터 대부분을 만들었고 1970년대에는 거의 독점 생산처였다고 적는다. 지금도 적은 양을 만든다.",
+     "sources": [
+      {
+       "title": "FujiGen - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/FujiGen"
+      },
+      {
+       "title": "Hoshino Gakki - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Hoshino_Gakki"
+      }
+     ]
+    },
+    {
+     "co": "greco",
+     "coName": null,
+     "from": 1970,
+     "to": null,
+     "approx": true,
+     "how": null,
+     "t": "OEM 생산: 1970년대부터 Kanda Shokai의 Greco 기타를 만듦. 종료 시기는 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "FujiGen - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/FujiGen"
+      }
+     ]
+    },
+    {
+     "co": "yamaha",
+     "coName": null,
+     "from": 1970,
+     "to": null,
+     "approx": true,
+     "how": null,
+     "t": "OEM 생산: 1970년대 OEM 고객 가운데 Yamaha가 있었다. 기간은 확인하지 못했다.",
+     "sources": [
+      {
+       "title": "FujiGen - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/FujiGen"
+      }
+     ]
+    },
+    {
+     "co": "roland",
+     "coName": null,
+     "from": 1977,
+     "to": null,
+     "approx": true,
+     "how": null,
+     "t": "합작 생산: 1977–78년 Roland와 합작으로 기타 신디사이저를 생산.",
+     "sources": [
+      {
+       "title": "FujiGen - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/FujiGen"
+      }
+     ]
+    },
+    {
+     "co": "fender",
+     "coName": null,
+     "from": 1982,
+     "to": 1997,
+     "approx": true,
+     "how": null,
+     "t": "OEM 생산: 1981–82년부터 1996–97년까지 Fender Japan 기타를 만듦. Fender Japan은 1982년 Fender, Kanda Shokai, Yamano Music의 합작으로 세워졌다.",
+     "sources": [
+      {
+       "title": "FujiGen - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/FujiGen"
+      },
+      {
+       "title": "Fender Musical Instruments Company History (FundingUniverse)",
+       "url": "https://www.fundinguniverse.com/company-histories/fender-musical-instruments-company-history/"
+      }
+     ]
+    },
+    {
+     "co": "gibson",
+     "coName": null,
+     "from": 1992,
+     "to": 1998,
+     "approx": true,
+     "how": null,
+     "t": "OEM 생산: 1992년 중후반부터 1998년까지 일본 내수용 Orville by Gibson 계약 일부를 맡음.",
+     "sources": [
+      {
+       "title": "FujiGen - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/FujiGen"
+      }
+     ]
+    },
+    {
+     "co": "epiphone",
+     "coName": null,
+     "from": 1998,
+     "to": null,
+     "approx": true,
+     "how": null,
+     "t": "OEM 생산: 1998년 이후 Epiphone Japan 솔리드 바디 기타와 일부 Gretsch 모델을 만듦. 지금도 적은 양의 Epiphone을 만든다.",
+     "sources": [
+      {
+       "title": "FujiGen - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/FujiGen"
+      }
+     ]
+    }
+   ],
+   "fixes": [],
+   "sources": [
+    {
+     "title": "FujiGen - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/FujiGen"
+    }
+   ]
+  },
+  {
+   "id": "baldwin",
+   "name": "Baldwin Piano Company (D.H. Baldwin & Company)",
+   "ko": "볼드윈 피아노",
+   "kind": "instrument-group",
+   "country": "미국",
+   "co": null,
+   "blurb": "미국 신시내티의 피아노 회사로, 1960년대 기타 붐 때 영국 Burns와 미국 Gretsch를 사들여 기타 시장에 들어섰다. 지주회사가 1983년 파산한 뒤 1984년 피아노 사업이 경영진에게 팔렸고, 1988년 Wurlitzer의 피아노 사업을 인수했다. 2001년 다시 파산해 Gibson에 넘어갔다.",
+   "holdings": [
+    {
+     "co": "burns",
+     "coName": null,
+     "from": 1965,
+     "to": 1970,
+     "how": "인수",
+     "t": "1965년 10월 Ormston Burns Ltd를 38만 달러에 인수해 Baldwin-Burns로 바꿈. 1970년 기타 생산을 끝냄.",
+     "sources": [
+      {
+       "title": "Burns London - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Burns_London"
+      },
+      {
+       "title": "Baldwin Piano Company - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Baldwin_Piano_Company"
+      }
+     ]
+    },
+    {
+     "co": "gretsch",
+     "coName": null,
+     "from": 1967,
+     "to": 1985,
+     "how": "인수",
+     "t": "1967년 Gretsch를 인수하고 1969년 생산을 브루클린에서 아칸소주 DeQueen으로 옮김. Gretsch 가문이 회사를 되찾은 해를 Gretsch 문서는 1985년, Baldwin 문서는 1989년으로 적는다.",
+     "sources": [
+      {
+       "title": "Gretsch - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gretsch"
+      },
+      {
+       "title": "Baldwin Piano Company - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Baldwin_Piano_Company"
+      }
+     ]
+    },
+    {
+     "co": "wurlitzer",
+     "coName": null,
+     "from": 1988,
+     "to": null,
+     "how": "인수",
+     "t": "1988년 Wurlitzer의 피아노 제조 자산과 브랜드를 인수(관련 보도는 1987년 12월). 이후 Baldwin과 함께 Gibson으로 넘어감.",
+     "sources": [
+      {
+       "title": "Wurlitzer - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Wurlitzer"
+      },
+      {
+       "title": "Baldwin Piano Company - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Baldwin_Piano_Company"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "wurlitzer",
+     "note": "기존 기록은 'Baldwin Piano Company 1988-2001 ; Gibson (Baldwin 통해) 2001-'로 적는다. 위키백과 Baldwin 문서는 Gibson의 Baldwin 인수를 2001년 파산 뒤로 적지만, Wurlitzer 문서는 '약 1996년'으로 적어 자료끼리 엇갈린다. 또 Gibson은 2006년 Deutsche Wurlitzer의 주크박스·자판기 브랜드도 따로 사들였다."
+    },
+    {
+     "co": "gretsch",
+     "note": "기존 기록은 Baldwin 보유를 1967-1985로 적는데, 위키백과 Baldwin 문서는 Gretsch 기타 사업이 1989년 Gretsch 가문에 되팔렸다고 적어 Gretsch 문서(1985년)와 엇갈린다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Baldwin Piano Company - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Baldwin_Piano_Company"
+    }
+   ]
+  },
+  {
+   "id": "khs",
+   "name": "KHS Musical Instruments",
+   "ko": "KHS 뮤지컬 인스트루먼츠",
+   "kind": "instrument-group",
+   "country": "대만",
+   "co": null,
+   "blurb": "1930년 대만에서 교육용품 회사 Wan Wu로 시작해 1945년 KHS로 이름을 바꿨다. 하모니카와 관악기 생산에서 출발해 Jupiter 관악기와 Mapex 드럼을 직접 만들었고, 1997년 독일 Hohner의 과반 지분을 사들이면서 Hohner 계열이던 Sonor 드럼과도 묶였다.",
+   "holdings": [
+    {
+     "co": "mapex",
+     "coName": null,
+     "from": 1989,
+     "to": null,
+     "how": "설립",
+     "t": "1989년 KHS가 OEM 타악기 생산 경험을 바탕으로 자체 드럼 브랜드 Mapex를 출시.",
+     "sources": [
+      {
+       "title": "Mapex Drums - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Mapex_Drums"
+      }
+     ]
+    },
+    {
+     "co": "hohner",
+     "coName": null,
+     "from": 1997,
+     "to": null,
+     "how": "지분 인수",
+     "t": "1997년 KHS가 영국령 토르톨라 소재 HS Investments Group을 통해 Kunz-Holding으로부터 Hohner 과반 지분을 인수. 2012년 기준 HS Investments의 지분은 75%.",
+     "sources": [
+      {
+       "title": "Hohner - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Hohner"
+      }
+     ]
+    },
+    {
+     "co": "sonor",
+     "coName": null,
+     "from": 1997,
+     "to": null,
+     "how": "지분 인수",
+     "t": "Sonor는 1991년 Hohner 그룹에 들어갔고, 1997년부터 KHS 그룹과 묶였다. 영어 위키백과 정보상자는 모회사를 KHS로 적지만, 독일어 위키백과는 1997년을 KHS와의 '협력'으로만 적어 소유 형태와 시점이 분명하지 않다.",
+     "sources": [
+      {
+       "title": "Sonor - Wikipedia (de)",
+       "url": "https://de.wikipedia.org/wiki/Sonor"
+      },
+      {
+       "title": "Sonor - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Sonor"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Ross Mallet Instruments",
+     "from": 1994,
+     "to": null,
+     "how": "인수",
+     "t": "1994년 인수.",
+     "sources": [
+      {
+       "title": "KHS Musical Instruments - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/KHS_Musical_Instruments"
+      }
+     ]
+    },
+    {
+     "co": null,
+     "coName": "Altus",
+     "from": 1990,
+     "to": null,
+     "how": "설립",
+     "t": "1990년 전문가용 플루트를 만들기 위해 Altus Co., Ltd.를 설립.",
+     "sources": [
+      {
+       "title": "KHS Musical Instruments - Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/KHS_Musical_Instruments"
+      }
+     ]
+    }
+   ],
+   "fixes": [
+    {
+     "co": "sonor",
+     "note": "기존 기록은 1997년부터 KHS가 Hohner 과반 지분 인수와 함께 Sonor를 소유했다고 적지만, 독일어 위키백과는 1997년을 KHS와의 협력으로 적는다. 확인한 자료에서는 KHS로의 소유 이전 시점이 명시되지 않았다."
+    },
+    {
+     "co": "mapex",
+     "note": "기존 기록은 KHS를 'Kaohsiung Musical Instrument'로 풀어 쓰지만, 확인한 자료(위키백과)는 이 풀이를 싣지 않고 Mapex 출범지를 타이베이로 적는다. KHS 문서는 회사가 Wan Wu에서 1945년 KHS로 개명했다고만 적는다."
+    }
+   ],
+   "sources": [
+    {
+     "title": "KHS Musical Instruments - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/KHS_Musical_Instruments"
+    },
+    {
+     "title": "Hohner - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hohner"
+    }
+   ]
+  }
+ ]
+}

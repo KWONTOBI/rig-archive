@@ -1,0 +1,152 @@
+YAMAHA = {
+ "id": "yamaha",
+ "name": "Yamaha Corporation",
+ "ko": "야마하",
+ "country": "일본",
+ "city": "시즈오카현 하마마쓰",
+ "founded": 1887,
+ "ended": None,
+ "status": "active",
+ "founders": ["Torakusu Yamaha"],
+ "blurb": "오르간 수리에서 출발해 피아노·관악기·드럼·기타·앰프·신시사이저·음향기기까지 만드는 일본 최대의 악기 회사. 스탠퍼드 대학의 FM 합성 특허를 상용화한 DX7, 녹음실에서 널리 쓰인 Recording Custom 드럼, SG 기타와 BB 베이스 등으로 대중음악의 소리에 큰 흔적을 남겼다.",
+ "owners": [],
+ "people": [
+  {"name": "Torakusu Yamaha", "ko": "야마하 도라쿠스", "role": "창업자", "note": "1887년 하마마쓰에서 고장 난 리드 오르간을 고친 일을 계기로 오르간과 피아노 제작에 나섰다."},
+  {"name": "Koichi Kawai", "ko": "가와이 고이치", "role": "초기 기술자", "note": "야마하 도라쿠스 밑에서 일을 배우고 피아노 개발에 참여한 뒤 1927년 독립해 가와이 악기를 세웠다."},
+  {"name": "John Chowning", "ko": "존 차우닝", "role": "FM 합성 개발자(라이선스 제공)", "note": "스탠퍼드 대학에서 FM 음 합성을 개발했고, 야마하가 이 특허를 라이선스해 GS1과 DX7로 상용화했다."},
+  {"name": "Dave Bristow", "ko": "데이브 브리스토", "role": "음색 디자이너", "note": "Gary Leuenberger와 함께 DX7의 공장 프리셋 음색을 만들었다."},
+  {"name": "Rich Lasner", "ko": "리치 래스너", "role": "설계자", "note": "미국 Yamaha Guitar Development(YGD)에서 Pacifica 시리즈 설계를 이끌었다."},
+  {"name": "Michael Soldano", "ko": "마이클 솔다노", "role": "협력 설계자", "note": "1990년대 야마하 진공관 기타 앰프 T 시리즈 설계에 참여했다."}
+ ],
+ "timeline": [
+  {"y": 1887, "t": "야마하 도라쿠스가 하마마쓰에서 리드 오르간을 수리한 것을 계기로 오르간 제작을 시작. 이듬해 첫 오르간을 완성했다.", "kind": "corp"},
+  {"y": 1897, "t": "Nippon Gakki Seizo(일본악기제조) 주식회사로 법인화.", "kind": "corp"},
+  {"y": 1900, "t": "일본에서 처음으로 업라이트 피아노를 제작.", "kind": "first"},
+  {"y": 1902, "t": "첫 그랜드피아노 제작.", "kind": "product", "match": ["grand piano"]},
+  {"y": 1955, "t": "모터사이클 부문을 Yamaha Motor로 분리.", "kind": "corp"},
+  {"y": 1959, "t": "트랜지스터 회로를 쓴 전자 오르간 Electone D-1 출시.", "kind": "product", "match": ["Electone"]},
+  {"y": 1966, "t": "첫 일렉트릭 기타 SG-2·SG-3, 첫 일렉트릭 베이스 SB-2, 첫 기타 앰프를 출시. 같은 해 일본산 첫 포크 기타 FG180도 나왔다.", "kind": "product", "match": ["FG180", "FG730S"]},
+  {"y": 1967, "t": "Air Seal System을 적용한 첫 드럼 세트 D20·D30 출시.", "kind": "product"},
+  {"y": 1969, "t": "콤보 오르간 YC-10으로 YC 시리즈를 시작.", "kind": "product", "match": ["YC-10", "YC-45D"]},
+  {"y": 1973, "t": "스탠퍼드 대학과 John Chowning의 FM 음 합성 특허 라이선스 계약을 맺음(1975년 독점 계약).", "kind": "corp"},
+  {"y": 1974, "t": "1973년 시제품 GX-707을 바탕으로 한 첫 신시사이저 SY-1 출시. 같은 해 Carlos Santana를 위한 SG-175를 제작했다.", "kind": "product", "match": ["SY-1", "SG-175"]},
+  {"y": 1975, "t": "대형 폴리포닉 신시사이저 GX-1 출시. 100대 미만이 만들어졌고 Keith Emerson, Stevie Wonder, John Paul Jones 등이 썼다.", "kind": "product", "match": ["GX-1"]},
+  {"y": 1975, "t": "드럼 YD9000 출시(1977년설도 있음). 1978년 Steve Gadd의 의견을 반영한 YD9000R로 이어졌고 1985년 Recording Custom이라는 이름이 붙었다.", "kind": "product", "match": ["Recording Custom", "YD9000"]},
+  {"y": 1976, "t": "넥스루 구조와 서스테인 플레이트를 갖춘 SG-2000과 SG-1000 출시. SG-2000에는 Carlos Santana의 조언이 반영됐다.", "kind": "product", "match": ["SG2000", "SG1000", "SG-2000", "SG-1000"]},
+  {"y": 1976, "t": "운반 가능한 전기 그랜드피아노 CP-70 출시(1985년까지 생산). 1978년 CP-80이 추가됐다.", "kind": "product", "match": ["CP-70", "CP-80"]},
+  {"y": 1976, "t": "첫 PA용 파워 앰프 P2200 출시.", "kind": "product", "match": ["P2200"]},
+  {"y": 1977, "t": "8음 폴리포니와 리본 컨트롤러, 애프터터치를 갖춘 CS-80 출시(1976년설도 있음).", "kind": "product", "match": ["CS-80"]},
+  {"y": 1977, "t": "BB 시리즈 베이스의 첫 모델 BB-1200 출시. 1978년 BB-2000이 뒤따랐다.", "kind": "product", "match": ["BB1200", "BB-1200", "BB-2000"]},
+  {"y": 1979, "t": "솔리드스테이트 F 시리즈 기타 앰프 출시.", "kind": "product", "match": ["F100-115"]},
+  {"y": 1981, "t": "FM 합성을 처음 적용한 야마하 신시사이저 GS1 출시(1980년설도 있음).", "kind": "product", "match": ["GS1"]},
+  {"y": 1982, "t": "SG-3000과 BB-3000 출시.", "kind": "product", "match": ["SG3000", "SG-3000"]},
+  {"y": 1983, "t": "FM 신시사이저 DX7 출시. 10만 대 넘게 팔린 첫 신시사이저가 됐고, 기본 음색은 Dave Bristow와 Gary Leuenberger가 만들었다.", "kind": "first", "match": ["DX7"]},
+  {"y": 1986, "t": "멀티 이펙트 프로세서 SPX90 출시(1985년설도 있음).", "kind": "product", "match": ["SPX90"]},
+  {"y": 1987, "t": "회사명을 Yamaha Corporation으로 변경. 같은 해 Korg의 경영권 지분과 Sequential Circuits를 인수했다(Sequential 인수는 1988년설도 있음).", "kind": "corp"},
+  {"y": 1990, "t": "미국 YGD 팀이 설계한 Pacifica 시리즈 출시. 1997년 Mike Stern 모델 Pacifica 1511MS가 나왔다.", "kind": "product", "match": ["Pacifica"], "by": "Rich Lasner"},
+  {"y": 1990, "t": "Billy Sheehan 시그니처 베이스 Attitude Limited 출시.", "kind": "product", "match": ["Attitude Limited"]},
+  {"y": 1994, "t": "Nathan East 시그니처 베이스 BB-NE 출시. 같은 해 Michael Soldano와 함께 만든 진공관 앰프 T 시리즈가 나왔다.", "kind": "product", "match": ["BBNE", "BB-NE"]},
+  {"y": 1998, "t": "Maple Custom Absolute 드럼 출시.", "kind": "product", "match": ["Maple Custom Absolute"]},
+  {"y": 2001, "t": "신시사이저 워크스테이션 MOTIF 출시. 2007년 MOTIF XS로 이어졌다.", "kind": "product", "match": ["MOTIF"]},
+  {"y": 2005, "t": "음악 소프트웨어 회사 Steinberg 인수.", "kind": "corp"},
+  {"y": 2008, "t": "오스트리아 피아노 회사 Bösendorfer를 자회사로 편입.", "kind": "corp"},
+  {"y": 2009, "t": "나일론 현 일렉트릭 어쿠스틱 NX 시리즈(NTX·NCX) 출시.", "kind": "product", "match": ["NTX", "NCX", "NX-series"]},
+  {"y": 2011, "t": "어쿠스틱 일렉트릭 기타 A 시리즈(AC3M·AC3R 등)와 THR 앰프 출시.", "kind": "product", "match": ["AC3M", "AC3R", "THR"]},
+  {"y": 2014, "t": "디지털 모델링 앰프 회사 Line 6 인수(2013년 12월 발표).", "kind": "corp"},
+  {"y": 2018, "t": "기타 부문을 Yamaha Guitar Group으로 재편하고, LOUD Audio로부터 Ampeg을 인수.", "kind": "corp"}
+ ],
+ "links": [
+  {"to": "kawai", "rel": "people", "y": 1927, "note": "야마하에서 일하던 가와이 고이치가 독립해 가와이 악기를 세움"},
+  {"to": "korg", "rel": "child", "y": 1987, "note": "1987년 Korg 경영권 지분 인수, 1993년 Korg가 대부분을 되사들임"},
+  {"to": "sequential", "rel": "child", "y": 1987, "note": "Sequential Circuits 인수(1988년설도 있음), 1989년 문을 닫음"},
+  {"to": "line6", "rel": "child", "y": 2014, "note": "Line 6 인수"},
+  {"to": "ampeg", "rel": "child", "y": 2018, "note": "Yamaha Guitar Group이 LOUD Audio로부터 Ampeg 인수"}
+ ],
+ "firsts": [
+  "일본 최초의 업라이트 피아노 (1900)",
+  "10만 대 이상 팔린 첫 신시사이저 DX7 (1983)"
+ ],
+ "sources": [
+  {"title": "Yamaha Corporation - Wikipedia", "url": "https://en.wikipedia.org/wiki/Yamaha_Corporation"},
+  {"title": "ヤマハ - Wikipedia", "url": "https://ja.wikipedia.org/wiki/ヤマハ"},
+  {"title": "Yamaha Guitars & Basses History: Chronology", "url": "https://usa.yamaha.com/products/contents/guitars_basses/history/chronology/index.html"},
+  {"title": "Yamaha Synthesizer 50th Anniversary: Chronology", "url": "https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-50th/chronology/index01.html"},
+  {"title": "Yamaha DX7 - Wikipedia", "url": "https://en.wikipedia.org/wiki/Yamaha_DX7"}
+ ]
+}
+
+ROLAND = {
+ "id": "roland",
+ "name": "Roland Corporation",
+ "ko": "롤랜드",
+ "country": "일본",
+ "city": "오사카",
+ "founded": 1972,
+ "ended": None,
+ "status": "active",
+ "founders": ["Ikutaro Kakehashi"],
+ "blurb": "Ace Tone을 세웠던 가케하시 이쿠타로가 1972년 오사카에서 창업한 전자악기 회사. TR-808·TB-303 리듬머신과 Jupiter·Juno 신시사이저, JC-120 앰프와 Space Echo를 만들었고 MIDI 규격 제정에 참여해 전자음악과 기타 사운드 양쪽에 큰 영향을 남겼다.",
+ "owners": [
+  {"from": 2014, "to": 2020, "name": "Taiyo Pacific Partners 주도 경영자 인수(MBO), 비상장 기간"}
+ ],
+ "people": [
+  {"name": "Ikutaro Kakehashi", "ko": "가케하시 이쿠타로", "role": "창업자", "note": "Ace Electronic을 떠나 1972년 Roland를 세웠고, 2013년 MIDI 공로로 Dave Smith와 함께 테크니컬 그래미를 받았다."},
+  {"name": "Tadao Kikumoto", "ko": "기쿠모토 다다오", "role": "설계자", "note": "TR-808 개발팀을 이끌었고 TB-303을 설계했다."},
+  {"name": "Ralph Dyck", "ko": "랄프 다이크", "role": "시제품 개발자", "note": "그가 만든 시퀀서 시제품이 MC-8 MicroComposer의 바탕이 됐다."},
+  {"name": "Junichi Miki", "ko": "미키 준이치", "role": "경영자", "note": "2014년 경영자 인수(MBO) 당시 최고경영자."}
+ ],
+ "timeline": [
+  {"y": 1972, "t": "가케하시 이쿠타로가 Ace Electronic을 떠나 4월 18일 오사카에서 Roland 설립. 첫 제품은 리듬머신 TR-77·TR-55·TR-33.", "kind": "corp"},
+  {"y": 1973, "t": "일본 최초의 소형 신시사이저 SH-1000과 SH-3 출시.", "kind": "product", "match": ["SH-1000", "SH-3"]},
+  {"y": 1973, "t": "이펙트 개발 자회사 MEG Electronics(뒤의 BOSS)를 세우고 처음 NAMM에 참가.", "kind": "corp"},
+  {"y": 1974, "t": "1973년 EP-10에 이어, 롤랜드가 세계 최초의 터치 감응 전자 피아노라고 밝히는 EP-30 출시.", "kind": "product", "match": ["EP-10", "EP-30"]},
+  {"y": 1974, "t": "테이프 에코 RE-201 Space Echo 출시(RE-100·RE-200은 1973년). 1980년 RE-501 Chorus Echo로 이어졌다.", "kind": "product", "match": ["RE-201", "Space Echo", "RE-501"]},
+  {"y": 1975, "t": "스테레오 코러스를 내장한 기타 앰프 JC-120 Jazz Chorus 출시. 이후 JC-40 등으로 이어졌다.", "kind": "product", "match": ["Jazz Chorus", "JC-120", "JC-40"]},
+  {"y": 1976, "t": "일본 최초의 대형 모듈러 신시사이저 System-700과 System 100 출시. 같은 해 JC-120의 코러스 회로를 독립시킨 BOSS CE-1이 나왔다.", "kind": "product", "match": ["System 700", "System-700"]},
+  {"y": 1977, "t": "FujiGen과 공동 출자로 Fuji Roland를 세우고 기타 신시사이저 GR-500 출시. 롤랜드는 세계 최초라고 밝히지만 초기 기타 신시사이저 중 하나로 보는 편이 일반적이다.", "kind": "product", "match": ["GR-500"]},
+  {"y": 1977, "t": "마이크로프로세서를 쓴 시퀀서 MC-8 MicroComposer 출시. Ralph Dyck의 시제품이 바탕이 됐다.", "kind": "first", "match": ["MC-8"]},
+  {"y": 1978, "t": "마이크로프로세서로 리듬 패턴을 다루는 리듬머신 CR-78과 4음 폴리포닉 신시사이저 Jupiter-4 출시.", "kind": "product", "match": ["CR-78", "Jupiter-4"]},
+  {"y": 1979, "t": "보코더 VP-330 Vocoder Plus와 SVC-350 출시.", "kind": "product", "match": ["VP-330", "SVC-350"]},
+  {"y": 1979, "t": "신시사이저 ProMars·SH-2와 시퀀서 CSQ-100, SIP-300 등 출시.", "kind": "product", "match": ["ProMars", "SH-2", "CSQ-100", "SIP-300"]},
+  {"y": 1980, "t": "Tadao Kikumoto가 이끈 팀이 만든 리듬머신 TR-808 출시.", "kind": "product", "match": ["TR-808"], "by": "Tadao Kikumoto"},
+  {"y": 1980, "t": "기타 신시사이저 GR-300과 전용 기타 G-303·G-808 등 출시. Pat Metheny와 Andy Summers가 썼다.", "kind": "product", "match": ["GR-300", "G-303", "G-808"]},
+  {"y": 1981, "t": "8음 폴리포닉 신시사이저 Jupiter-8과 시퀀서 MC-4 MicroComposer 출시.", "kind": "product", "match": ["Jupiter-8", "MC-4"]},
+  {"y": 1981, "t": "Tadao Kikumoto가 설계한 베이스 신시사이저 TB-303 출시.", "kind": "product", "match": ["TB-303"], "by": "Tadao Kikumoto"},
+  {"y": 1982, "t": "폴리포닉 신시사이저 Juno-6와 Juno-60 출시.", "kind": "product", "match": ["Juno-60"]},
+  {"y": 1983, "t": "Sequential Circuits의 Dave Smith 등과 MIDI 규격을 만들고 Jupiter-6·JX-3P에 처음 탑재. 같은 해 TR-909가 나왔다.", "kind": "first", "match": ["Jupiter-6", "JX-3P", "TR-909"]},
+  {"y": 1984, "t": "Juno-106과 랙형 MKS-80 Super Jupiter 출시.", "kind": "product", "match": ["Juno-106", "MKS-80"]},
+  {"y": 1985, "t": "드럼 패드 컨트롤러 Octapad PAD-8 출시.", "kind": "product", "match": ["Octapad"]},
+  {"y": 1986, "t": "SA 음원의 디지털 피아노 RD-1000과 MKS-20, 시퀀서 MC-500 출시.", "kind": "product", "match": ["RD-1000", "MKS-20", "MC-500"]},
+  {"y": 1987, "t": "롤랜드의 첫 완전 디지털 신시사이저 D-50 출시. 같은 해 Rhodes 상표를 인수했다.", "kind": "product", "match": ["D-50"]},
+  {"y": 1988, "t": "기타 신시사이저 GR-50과 GK-2 픽업 출시.", "kind": "product", "match": ["GR-50"]},
+  {"y": 1989, "t": "드럼머신 R-8 출시. 같은 해 오사카 증권거래소에 상장했다.", "kind": "product", "match": ["Roland R-8"]},
+  {"y": 1991, "t": "신시사이저 JD-800 출시.", "kind": "product", "match": ["JD-800"]},
+  {"y": 1994, "t": "음원 모듈 JV-1080 출시.", "kind": "product", "match": ["JV-1080"]},
+  {"y": 1995, "t": "세계 최초의 모델링 기타 시스템 VG-8 출시.", "kind": "first", "match": ["VG-8"]},
+  {"y": 2001, "t": "Fantom 시리즈와 키타(keytar) AX-7 출시.", "kind": "product", "match": ["Fantom", "AX-7"]},
+  {"y": 2007, "t": "V-Guitar 시스템 VG-99 출시.", "kind": "product", "match": ["VG-99"]},
+  {"y": 2009, "t": "모델링 피아노 V-Piano 출시.", "kind": "product", "match": ["V-Piano"]},
+  {"y": 2014, "t": "Taiyo Pacific Partners와 경영진의 인수(MBO)로 상장 폐지. 가케하시는 이에 반대했다. 2020년 12월 도쿄증권거래소에 재상장했다.", "kind": "corp"},
+  {"y": 2015, "t": "신시사이저 JD-Xi와 JD-XA 출시.", "kind": "product", "match": ["JD-Xi", "JD-XA"]},
+  {"y": 2017, "t": "창업자 가케하시 이쿠타로 사망(4월).", "kind": "corp"},
+  {"y": 2018, "t": "자회사 BOSS를 Roland에 흡수 합병. BOSS는 브랜드로 계속 쓰인다.", "kind": "corp"},
+  {"y": 2022, "t": "드럼 회사 Drum Workshop(DW) 인수. 창립 50주년.", "kind": "corp"}
+ ],
+ "links": [
+  {"to": "boss", "rel": "child", "y": 1973, "note": "MEG Electronics(BOSS) 설립, 2018년 흡수 합병"},
+  {"to": "rhodes", "rel": "child", "y": 1987, "note": "Rhodes 상표 인수"},
+  {"to": "dw", "rel": "child", "y": 2022, "note": "Drum Workshop 인수"}
+ ],
+ "firsts": [
+  "마이크로프로세서 기반 시퀀서의 시초 MC-8 (1977)",
+  "MIDI 규격 공동 제정 (1983)",
+  "세계 최초의 모델링 기타 시스템 VG-8 (1995)"
+ ],
+ "sources": [
+  {"title": "Roland Corporation History (official)", "url": "https://www.roland.com/global/company/history/"},
+  {"title": "Roland Corporation - Wikipedia", "url": "https://en.wikipedia.org/wiki/Roland_Corporation"},
+  {"title": "ローランド - Wikipedia", "url": "https://ja.wikipedia.org/wiki/ローランド"},
+  {"title": "The History Of Roland: Part 2 - Sound On Sound", "url": "https://www.soundonsound.com/people/history-roland-part-2"},
+  {"title": "Roland TR-808 - Wikipedia", "url": "https://en.wikipedia.org/wiki/Roland_TR-808"}
+ ]
+}

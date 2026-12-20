@@ -1,0 +1,126 @@
+{
+ "part": "guitar",
+ "country": "intl",
+ "artists": [
+  {
+   "name": "T-Bone Walker",
+   "rank": "RS250 #65"
+  },
+  {
+   "name": "Ry Cooder",
+   "rank": "RS250 #66"
+  },
+  {
+   "name": "Les Paul",
+   "rank": "RS250 #68"
+  },
+  {
+   "name": "Robbie Robertson",
+   "rank": "RS250 #69"
+  },
+  {
+   "name": "Django Reinhardt",
+   "rank": "RS250 #70"
+  },
+  {
+   "name": "Franco Luambo",
+   "rank": "RS250 #71"
+  },
+  {
+   "name": "Hubert Sumlin",
+   "rank": "RS250 #73"
+  },
+  {
+   "name": "Joan Jett",
+   "rank": "RS250 #76"
+  },
+  {
+   "name": "Willie Nelson",
+   "rank": "RS250 #77"
+  },
+  {
+   "name": "Charlie Christian",
+   "rank": "RS250 #78"
+  },
+  {
+   "name": "Ernie Isley",
+   "rank": "RS250 #79"
+  },
+  {
+   "name": "Bert Jansch",
+   "rank": "RS250 #81"
+  },
+  {
+   "name": "Adrian Smith",
+   "rank": "RS250 #83"
+  },
+  {
+   "name": "Dave Murray",
+   "rank": "RS250 #83"
+  },
+  {
+   "name": "Muddy Waters",
+   "rank": "RS250 #84"
+  },
+  {
+   "name": "Sonny Sharrock",
+   "rank": "RS250 #86"
+  },
+  {
+   "name": "Poison Ivy",
+   "rank": "RS250 #87"
+  },
+  {
+   "name": "Lou Reed",
+   "rank": "RS250 #89"
+  },
+  {
+   "name": "Cat Coore",
+   "rank": "RS250 #91"
+  },
+  {
+   "name": "Leo Nocentelli",
+   "rank": "RS250 #93"
+  },
+  {
+   "name": "Mary Timony",
+   "rank": "RS250 #95"
+  },
+  {
+   "name": "Stephen Malkmus",
+   "rank": "RS250 #97"
+  },
+  {
+   "name": "Link Wray",
+   "rank": "RS250 #98"
+  },
+  {
+   "name": "Kerry King",
+   "rank": "RS250 #100"
+  },
+  {
+   "name": "John Fogerty",
+   "rank": "RS250 #101"
+  },
+  {
+   "name": "Ali Farka Touré",
+   "rank": "RS250 #104"
+  },
+  {
+   "name": "Peter Buck",
+   "rank": "RS250 #106"
+  },
+  {
+   "name": "Clarence White",
+   "rank": "RS250 #107"
+  },
+  {
+   "name": "Merle Travis",
+   "rank": "RS250 #108"
+  },
+  {
+   "name": "Lindsey Buckingham",
+   "rank": "RS250 #110"
+  }
+ ]
+}

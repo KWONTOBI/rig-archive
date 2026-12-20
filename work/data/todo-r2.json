@@ -1,0 +1,93 @@
+{
+ "part": "guitar",
+ "country": "intl",
+ "artists": [
+  {
+   "name": "Gary Moore"
+  },
+  {
+   "name": "Michael Schenker"
+  },
+  {
+   "name": "Uli Jon Roth"
+  },
+  {
+   "name": "George Lynch"
+  },
+  {
+   "name": "Vivian Campbell"
+  },
+  {
+   "name": "Steve Stevens"
+  },
+  {
+   "name": "Richie Sambora"
+  },
+  {
+   "name": "Reb Beach"
+  },
+  {
+   "name": "Jake E. Lee"
+  },
+  {
+   "name": "Vinnie Moore"
+  },
+  {
+   "name": "Andy Timmons"
+  },
+  {
+   "name": "Tony MacAlpine"
+  },
+  {
+   "name": "Greg Howe"
+  },
+  {
+   "name": "Richie Kotzen"
+  },
+  {
+   "name": "Phil Collen"
+  },
+  {
+   "name": "Mick Mars"
+  },
+  {
+   "name": "Ace Frehley"
+  },
+  {
+   "name": "Brian Setzer"
+  },
+  {
+   "name": "Steve Morse"
+  },
+  {
+   "name": "Dave Navarro"
+  },
+  {
+   "name": "Mike Einziger"
+  },
+  {
+   "name": "Phil X"
+  },
+  {
+   "name": "Brad Whitford"
+  },
+  {
+   "name": "Neal Schon"
+  },
+  {
+   "name": "Ted Nugent"
+  },
+  {
+   "name": "Rick Nielsen"
+  },
+  {
+   "name": "Tom Scholz"
+  },
+  {
+   "name": "Alvin Lee"
+  },
+  {
+   "name": "Paul Kossoff"
+  }
+ ]
+}

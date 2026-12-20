@@ -1,0 +1,2858 @@
+{
+ "artists": [
+  {
+   "id": "eddie-van-halen",
+   "name": "Eddie Van Halen",
+   "ko": "에디 밴 헤일런",
+   "alias": [
+    "evh",
+    "van halen",
+    "밴 헤일런",
+    "에디 반 헤일런",
+    "반 헤일런"
+   ],
+   "role": "기타 · 밴 헤일런",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "직접 조립한 '프랑켄스트랫'과 태핑 주법으로 1978년 데뷔작부터 하드록 기타 사운드를 바꿔 놓은 밴 헤일런의 기타리스트다.",
+   "eras": [
+    {
+     "title": "Van Halen",
+     "kind": "studio",
+     "from": 1977,
+     "to": 1978,
+     "where": "미국 할리우드 Sunset Sound",
+     "note": "스트랫 바디에 험버커를 단 자작 기타를 60년대 Marshall Super Lead 100W 헤드에 연결했다. 베리악으로 앰프 전압을 낮췄다는 이야기가 유명하지만, 실제 사용 방식에 대해서는 증언이 엇갈린다.",
+     "chain": [
+      "evh-frankenstrat",
+      "mxr-phase-90",
+      "echoplex",
+      "marshall",
+      "m412"
+     ],
+     "other": [
+      "ohmite-variac"
+     ]
+    },
+    {
+     "title": "World Vacation Tour",
+     "kind": "live",
+     "from": 1979,
+     "to": 1979,
+     "where": "북미·유럽·일본 투어",
+     "note": "검정 바탕에 노란 줄무늬를 칠한 샤벨 제작 'Bumblebee'를 Van Halen II 투어 내내 사용했다. 앰프는 여러 대의 Marshall Plexi/Super Lead였다.",
+     "chain": [
+      "evh-bumblebee",
+      "mxr-phase-90",
+      "mxr-flanger",
+      "marshall",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "For Unlawful Carnal Knowledge",
+     "kind": "studio",
+     "from": 1990,
+     "to": 1991,
+     "where": "미국 캘리포니아 5150 Studios",
+     "note": "오랫동안 써 온 Marshall 대신 Soldano SLO-100을 주로 사용했다. 이후 나온 시그니처 Peavey 5150의 초기 프로토타입도 일부 쓰였다는 자료가 있다.",
+     "chain": [
+      "soldano-slo-100",
+      "m412"
+     ],
+     "other": [
+      "marshall"
+     ]
+    },
+    {
+     "title": "A Different Kind of Truth Tour",
+     "kind": "live",
+     "from": 2012,
+     "to": 2013,
+     "where": "북미·일본 투어",
+     "note": "말년의 라이브 rig은 자신의 EVH 브랜드 장비 중심이었다. Wolfgang 기타와 EVH 5150III 헤드에 시그니처 와우·페이저·플랜저를 썼으며, 페달 세부 구성은 공연마다 달랐다.",
+     "chain": [
+      "evh-wolfgang",
+      "dunlop-evh95-wah",
+      "mxr-phase-90",
+      "mxr-flanger",
+      "evh-5150iii",
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar World – Eddie Van Halen's guitar gear",
+     "url": "https://www.guitarworld.com/features/eddie-van-halens-guitar-gear-get-the-tone-of-the-hard-rock-icon"
+    },
+    {
+     "title": "Marshall – Guitar Heroes: Eddie Van Halen",
+     "url": "https://www.marshall.com/ua/en/backstage/guitar-heroes/eddie-van-halen"
+    },
+    {
+     "title": "Guitar.com – Eddie Van Halen's endless pursuit of perfection",
+     "url": "https://guitar.com/features/artist-rigs/eddie-van-halen-endless-pursuit-of-perfection-changed-the-guitar-industry-forever/"
+    },
+    {
+     "title": "Guitar World – In praise of the Soldano SLO-100",
+     "url": "https://guitarworld.com/features/in-praise-of-soldano-sl100"
+    },
+    {
+     "title": "Universal Audio – The History of the Peavey 5150",
+     "url": "https://www.uaudio.com/blogs/ua/the-history-of-the-peavey-5150"
+    }
+   ]
+  },
+  {
+   "id": "slash",
+   "name": "Slash",
+   "ko": "슬래시",
+   "alias": [
+    "guns n' roses",
+    "guns n roses",
+    "gnr",
+    "건즈 앤 로지스",
+    "건즈앤로지스",
+    "velvet revolver",
+    "벨벳 리볼버"
+   ],
+   "role": "기타 · 건즈 앤 로지스, 벨벳 리볼버",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "레스폴과 마샬 조합으로 건즈 앤 로지스의 데뷔작 'Appetite for Destruction' 사운드를 만든 기타리스트다.",
+   "eras": [
+    {
+     "title": "Appetite for Destruction",
+     "kind": "studio",
+     "from": 1986,
+     "to": 1987,
+     "where": "미국 로스앤젤레스",
+     "note": "녹음 막바지에 매니저가 가져온 크리스 데릭 제작 1959 레스폴 복제품으로 거의 모든 파트를 녹음했다. 앰프는 대여한 개조 Marshall 100W 헤드였는데, 정확한 모델은 자료마다 다르다.",
+     "chain": [
+      "derrig-les-paul",
+      "marshall-100w-rented",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Use Your Illusion Tour",
+     "kind": "live",
+     "from": 1991,
+     "to": 1993,
+     "where": "월드 투어",
+     "note": "1987년 출시된 Marshall 2555 Silver Jubilee 헤드를 주력으로 썼다. 공연 중 무대 rig의 세부 구성은 팬 자료가 출처인 경우가 많다.",
+     "chain": [
+      "gibson-les-paul-standard",
+      "crybaby",
+      "marshall-2555-silver-jubilee",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Not in This Lifetime... Tour",
+     "kind": "live",
+     "from": 2016,
+     "to": 2019,
+     "where": "건즈 앤 로지스 재결합 월드 투어",
+     "note": "재결합 투어에서 1987년산 Silver Jubilee 두 대와 한정판 시그니처 JCM2555 헤드를 다시 꺼내 썼다.",
+     "chain": [
+      "gibson-les-paul-standard",
+      "crybaby",
+      [
+       "marshall-2555-silver-jubilee",
+       "marshall-2555sl"
+      ],
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar World – Slash's guitar gear",
+     "url": "https://www.guitarworld.com/features/slashs-guitar-gear-everything-you-need-to-nail-the-guns-n-roses-legends-sound"
+    },
+    {
+     "title": "Guitar World – Slash: Appetite For Reconstruction",
+     "url": "https://guitarworld.com/features/slash-appetite-reconstruction"
+    },
+    {
+     "title": "Marshall – Guitar Heroes: Slash",
+     "url": "https://www.marshall.com/backstage/guitar-heroes/slash"
+    },
+    {
+     "title": "Wikipedia – Kris Derrig",
+     "url": "https://en.wikipedia.org/wiki/Kris_Derrig"
+    },
+    {
+     "title": "Equipboard – Slash",
+     "url": "https://equipboard.com/slash"
+    }
+   ]
+  },
+  {
+   "id": "randy-rhoads",
+   "name": "Randy Rhoads",
+   "ko": "랜디 로즈",
+   "alias": [
+    "ozzy osbourne",
+    "오지 오스본",
+    "quiet riot",
+    "콰이엇 라이엇",
+    "랜디 로즈"
+   ],
+   "role": "기타 · 오지 오스본 밴드, 콰이엇 라이엇",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "오지 오스본의 솔로 1·2집에서 클래식 음악 요소를 접목한 연주를 남기고 1982년 25세로 세상을 떠난 기타리스트다.",
+   "eras": [
+    {
+     "title": "Blizzard of Ozz",
+     "kind": "studio",
+     "from": 1980,
+     "to": 1980,
+     "where": "영국 Ridge Farm Studio",
+     "note": "1974년형 화이트 레스폴 커스텀을 MXR Distortion+와 10밴드 EQ를 거쳐, 녹음용으로 빌린 순정 Marshall Super Lead 100W 헤드에 연결했다. 잘 알려진 흰색 개조 마샬은 이때 아직 도착하지 않았다.",
+     "chain": [
+      "gibson-les-paul-custom",
+      "mxr-distortion-plus",
+      "mxr-10-band-eq",
+      "marshall",
+      "m412"
+     ],
+     "other": [
+      "sandoval-polka-dot-v"
+     ]
+    },
+    {
+     "title": "Blizzard of Ozz Tour",
+     "kind": "live",
+     "from": 1980,
+     "to": 1981,
+     "where": "영국·미국 투어",
+     "note": "칼 샌도벌이 만든 폴카 도트 V가 무대의 상징이었다. 브리지 픽업은 DiMarzio Super Distortion이며, Distortion+는 거의 항상 켜 두었다.",
+     "chain": [
+      "sandoval-polka-dot-v",
+      "mxr-distortion-plus",
+      "mxr-10-band-eq",
+      "marshall",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Diary of a Madman Tour",
+     "kind": "live",
+     "from": 1981,
+     "to": 1982,
+     "where": "북미 투어",
+     "note": "잭슨이 그를 위해 만든 흰색 비대칭 V 'Concorde'를 사용했다. 앰프·페달 구성은 이전 투어와 같은 계열로 알려져 있으나 세부는 확인이 어렵다.",
+     "chain": [
+      "jackson-rhoads-concorde",
+      "mxr-distortion-plus",
+      "marshall",
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar World – The secrets behind Randy Rhoads' tone on Crazy Train",
+     "url": "https://www.guitarworld.com/features/randy-rhoads-crazy-train-tone-secrets"
+    },
+    {
+     "title": "Guitar.com – The gear used by Randy Rhoads on Blizzard of Ozz",
+     "url": "https://guitar.com/features/artist-rigs/gear-used-by-randy-rhoads-blizzard-of-ozz-ozzy-osbourne"
+    },
+    {
+     "title": "Equipboard – Randy Rhoads",
+     "url": "https://equipboard.com/randy-rhoads"
+    },
+    {
+     "title": "Guitar World – MXR Randy Rhoads Distortion+",
+     "url": "https://www.guitarworld.com/news/mxr-randy-rhoads-distortion-plus-is-finally-here"
+    }
+   ]
+  },
+  {
+   "id": "zakk-wylde",
+   "name": "Zakk Wylde",
+   "ko": "잭 와일드",
+   "alias": [
+    "black label society",
+    "블랙 레이블 소사이어티",
+    "ozzy osbourne",
+    "오지 오스본",
+    "bls"
+   ],
+   "role": "기타 · 오지 오스본 밴드, 블랙 레이블 소사이어티",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1987년 오지 오스본 밴드에 합류한 뒤 블랙 레이블 소사이어티를 이끌어 온 기타리스트로, '불스아이' 레스폴로 유명하다.",
+   "eras": [
+    {
+     "title": "No Rest for the Wicked",
+     "kind": "studio",
+     "from": 1988,
+     "to": 1988,
+     "where": "영국·미국",
+     "note": "오지 밴드 데뷔작. 과녁 무늬를 칠한 레스폴 커스텀 'The Grail'과 100W Marshall JCM800 2203 헤드가 기본 조합으로 알려져 있으며, 녹음 세부는 자료가 적다.",
+     "chain": [
+      "zakk-grail",
+      "crybaby",
+      "marshall-jcm800-2203",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Generation Axe Tour",
+     "kind": "live",
+     "from": 2016,
+     "to": 2016,
+     "where": "미국 내슈빌 공연 등",
+     "note": "자신의 브랜드 Wylde Audio 장비로 rig을 꾸몄다. JCM800 회로를 바탕으로 한 Master 100 헤드를 스테레오로 쓰고, 예비로 옛 JCM800을 둔다.",
+     "chain": [
+      "wylde-audio-odin",
+      "crybaby",
+      "wylde-audio-master-100",
+      "m412"
+     ],
+     "other": [
+      "marshall-jcm800-2203"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Rig Rundown: Zakk Wylde",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-zakk-wylde"
+    },
+    {
+     "title": "Blabbermouth – Zakk Wylde Rig Rundown with Premier Guitar",
+     "url": "https://blabbermouth.net/news/zakk-wylde-rig-rundown-with-premier-guitar-video"
+    },
+    {
+     "title": "Mixdown – Gear Rundown: Zakk Wylde",
+     "url": "https://mixdownmag.com.au/features/gear-rundown-zakk-wylde"
+    },
+    {
+     "title": "Equipboard – Zakk Wylde",
+     "url": "https://equipboard.com/zakk-wylde"
+    }
+   ]
+  },
+  {
+   "id": "kirk-hammett",
+   "name": "Kirk Hammett",
+   "ko": "커크 해밋",
+   "alias": [
+    "metallica",
+    "메탈리카",
+    "커크 해미트",
+    "exodus"
+   ],
+   "role": "기타 · 메탈리카",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1983년부터 메탈리카의 리드 기타를 맡아 온 연주자로, 와우 페달을 많이 쓰는 솔로로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Kill 'Em All",
+     "kind": "studio",
+     "from": 1983,
+     "to": 1983,
+     "where": "미국 뉴욕주 로체스터 Music America Studios",
+     "note": "초창기에는 제임스 헷필드의 개조 Marshall 헤드를 함께 썼다. 기타는 1974년형 검정 Flying V가 대표적이다.",
+     "chain": [
+      "gibson-flying-v",
+      "marshall-modded-head",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Master of Puppets",
+     "kind": "studio",
+     "from": 1985,
+     "to": 1986,
+     "where": "덴마크 코펜하겐 Sweet Silence Studios",
+     "note": "Mesa/Boogie Mark IIC+로 옮겨 갔다. Mesa를 프리앰프로 쓰고 Marshall 파워앰프로 증폭했다는 자료도 있다. 기타 모델은 자료마다 달라 생략했다.",
+     "chain": [
+      "crybaby",
+      "mesa-mark-iic-plus",
+      "m412"
+     ],
+     "other": [
+      "marshall-jcm800-2203"
+     ]
+    },
+    {
+     "title": "WorldWired Tour",
+     "kind": "live",
+     "from": 2016,
+     "to": 2019,
+     "where": "월드 투어",
+     "note": "피터 그린과 게리 무어가 쓰던 1959 레스폴 'Greeny'를 무대에서 썼다. Mesa Dual Rectifier와 Fortin Meathead를 섞은 사운드에 시그니처 와우를 더했다.",
+     "chain": [
+      "hammett-greeny",
+      "crybaby",
+      [
+       "mesa-dual-rectifier",
+       "fortin-meathead"
+      ],
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Louder – How to sound like Metallica's Kirk Hammett",
+     "url": "https://www.loudersound.com/features/how-to-sound-like-metallicas-kirk-hammett"
+    },
+    {
+     "title": "Guitar World – In praise of the Mesa/Boogie Mark IIC+",
+     "url": "https://guitarworld.com/features/mesa-boogie-mark-iic-1984-1985"
+    },
+    {
+     "title": "Equipboard – Metallica, Master of Puppets",
+     "url": "https://equipboard.com/albums/metallica-master-of-puppets-remastered"
+    }
+   ]
+  },
+  {
+   "id": "james-hetfield",
+   "name": "James Hetfield",
+   "ko": "제임스 헷필드",
+   "alias": [
+    "metallica",
+    "메탈리카",
+    "제임스 헤트필드"
+   ],
+   "role": "보컬·리듬 기타 · 메탈리카",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "메탈리카의 보컬이자 리듬 기타리스트로, 다운 피킹 위주의 리프로 스래시 메탈 리듬 기타의 기준을 세웠다.",
+   "eras": [
+    {
+     "title": "Master of Puppets",
+     "kind": "studio",
+     "from": 1985,
+     "to": 1986,
+     "where": "덴마크 코펜하겐 Sweet Silence Studios",
+     "note": "이 무렵 Mesa/Boogie Mark IIC+ 헤드와 Mesa 캐비닛을 썼다. Mesa 프리앰프를 Marshall 파워앰프에 연결했다는 자료도 있어 정확한 구성은 증언이 엇갈린다.",
+     "chain": [
+      "mesa-mark-iic-plus",
+      "mesa-412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Metallica",
+     "kind": "studio",
+     "from": 1990,
+     "to": 1991,
+     "where": "미국 로스앤젤레스 One on One Studios",
+     "note": "'블랙 앨범'. Mark IIC++를 중심으로 개조 JCM800과 Mark IV를 섞었고, 이펙트 루프에 Aphex EQ와 컴프레서를 넣었다.",
+     "chain": [
+      "esp-mx-220",
+      [
+       "mesa-mark-iic-plus",
+       "marshall-jcm800",
+       "mesa-mark-iv"
+      ],
+      "m412"
+     ],
+     "other": [
+      "aphex-eqf-2",
+      "aphex-cx-1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar World – The secrets behind James Hetfield's guitar sound on Sad But True",
+     "url": "https://guitarworld.com/gear/secrets-behind-metallica-sad-but-true"
+    },
+    {
+     "title": "Louder – How to sound like Metallica's James Hetfield",
+     "url": "https://www.loudersound.com/features/how-to-sound-like-metallicas-james-hetfield"
+    },
+    {
+     "title": "Guitar Player – James Hetfield and Kirk Hammett on their guitar rigs",
+     "url": "https://guitarplayer.com/players/james-hetfield-and-kirk-hammett-the-most-surprising-thing-about-our-guitar-rigs"
+    },
+    {
+     "title": "Equipboard – James Hetfield",
+     "url": "https://equipboard.com/james-hetfield"
+    }
+   ]
+  },
+  {
+   "id": "dimebag-darrell",
+   "name": "Dimebag Darrell",
+   "ko": "다임백 대럴",
+   "alias": [
+    "pantera",
+    "판테라",
+    "damageplan",
+    "데미지플랜",
+    "dimebag",
+    "다임백"
+   ],
+   "role": "기타 · 판테라, 데미지플랜",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "판테라의 기타리스트로, 솔리드스테이트 앰프와 강한 EQ 조절로 만든 그루브 메탈 톤으로 알려져 있으며 2004년 공연 중 총격으로 사망했다.",
+   "eras": [
+    {
+     "title": "Cowboys from Hell",
+     "kind": "studio",
+     "from": 1990,
+     "to": 1990,
+     "where": "미국 텍사스 Pantego Sound Studio",
+     "note": "1981년 기타 경연에서 받은 파란 Dean ML 'Dean From Hell'과 솔리드스테이트 Randall RG100ES 헤드를 썼다. EQ를 거대한 게인 단계처럼 썼다는 테크니션의 증언이 있다.",
+     "chain": [
+      "dean-from-hell",
+      "mxr-6-band-eq",
+      "randall-rg100es",
+      "randall-412"
+     ],
+     "other": [
+      "mxr-flanger-doubler"
+     ]
+    },
+    {
+     "title": "Far Beyond Driven",
+     "kind": "studio",
+     "from": 1993,
+     "to": 1994,
+     "where": "미국 텍사스 Pantego Sound Studio",
+     "note": "Vulgar Display of Power와 이 앨범에서는 Randall Century 200을 썼다. 'Becoming'의 메인 리프는 DigiTech Whammy로 두 옥타브를 올렸다. 기타는 시기에 따라 Dean과 Washburn을 오갔다.",
+     "chain": [
+      "digitech-whammy",
+      "randall-century-200",
+      "randall-412"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Great Southern Trendkill",
+     "kind": "studio",
+     "from": 1995,
+     "to": 1996,
+     "where": "미국 텍사스",
+     "note": "다시 Randall RG100ES로 돌아갔다. 본인은 'RG-100이 내 음악에 가장 맞는 앰프'라고 말했다.",
+     "chain": [
+      "randall-rg100es",
+      "randall-412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar World – Dimebag Darrell's guitar gear",
+     "url": "https://guitarworld.com/features/dimebag-darrells-guitar-gear-everything-you-need-to-nail-the-game-changing-pantera-guitarists-sound"
+    },
+    {
+     "title": "Mixdown – Gear Rundown: Dimebag Darrell",
+     "url": "https://mixdownmag.com.au/features/columns/gear-rundown-dimebag-darrell/"
+    },
+    {
+     "title": "Equipboard – Pantera, Cowboys from Hell",
+     "url": "https://equipboard.com/albums/pantera-cowboys-from-hell"
+    }
+   ]
+  },
+  {
+   "id": "steve-vai",
+   "name": "Steve Vai",
+   "ko": "스티브 바이",
+   "alias": [
+    "vai",
+    "스티브 바이",
+    "whitesnake",
+    "화이트스네이크",
+    "david lee roth",
+    "데이비드 리 로스"
+   ],
+   "role": "기타 · 솔로, 프랭크 자파 밴드, 데이비드 리 로스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "프랭크 자파 밴드 출신으로, 아이바니즈 JEM과 7현 기타 Universe를 함께 개발한 기타리스트다.",
+   "eras": [
+    {
+     "title": "Passion and Warfare",
+     "kind": "studio",
+     "from": 1989,
+     "to": 1990,
+     "where": "미국 캘리포니아 자택 스튜디오 'The Mothership'",
+     "note": "JEM과 7현 Universe가 쓰인 앨범으로 알려져 있다. 녹음에 쓴 앰프는 확인 가능한 자료가 부족해 생략했다.",
+     "chain": [
+      "ibanez-jem"
+     ],
+     "other": [
+      "ibanez-universe"
+     ]
+    },
+    {
+     "title": "The Story of Light World Tour",
+     "kind": "live",
+     "from": 2012,
+     "to": 2013,
+     "where": "월드 투어",
+     "note": "라이브·스튜디오의 60~70%를 1992년산 JEM 'EVO'로 연주한다. 시그니처 Carvin Legacy 3 헤드를 쓰고, 이펙트 대부분은 Axe-Fx II가 맡는다.",
+     "chain": [
+      "vai-evo",
+      "morley-bad-horsie",
+      "carvin-legacy-3"
+     ],
+     "other": [
+      "fractal-axe-fx-ii",
+      "digitech-whammy",
+      "mxr-phase-90"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Rig Rundown: Steve Vai",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-steve-vai"
+    },
+    {
+     "title": "Guitar World – Steve Vai's guitar gear",
+     "url": "https://www.guitarworld.com/features/steve-vais-guitar-gear-everything-you-need-to-nail-the-pre-eminent-shred-heros-sound"
+    },
+    {
+     "title": "MusicRadar – Ibanez Passion and Warfare 25th anniversary Universes",
+     "url": "https://www.musicradar.com/news/guitars/ibanez-launches-trio-of-steve-vai-swirled-seven-string-guitars-to-mark-25th-anniversary-of-passion-and-warfare-641239"
+    },
+    {
+     "title": "Equipboard – Steve Vai",
+     "url": "https://equipboard.com/steve-vai"
+    }
+   ]
+  },
+  {
+   "id": "joe-satriani",
+   "name": "Joe Satriani",
+   "ko": "조 새트리아니",
+   "alias": [
+    "satch",
+    "새치",
+    "조 사트리아니",
+    "chickenfoot",
+    "치킨풋"
+   ],
+   "role": "기타 · 솔로, 치킨풋",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "스티브 바이와 커크 해밋을 가르친 기타 교사 출신으로, 1987년 연주 앨범 'Surfing with the Alien'으로 크게 성공했다.",
+   "eras": [
+    {
+     "title": "Surfing with the Alien",
+     "kind": "studio",
+     "from": 1986,
+     "to": 1987,
+     "where": "미국 샌프란시스코",
+     "note": "Roland JC-120과 마스터 볼륨 개조를 한 1968년 Marshall 하프 스택에 Chandler Tube Driver, Boss DS-1, SD-1 등을 썼다고 본인이 밝혔다. 타이틀곡은 Kramer 기타를 Tube Driver와 Vox 와우를 거쳐 Marshall로 녹음했다.",
+     "chain": [
+      "kramer-pacer",
+      "chandler-tube-driver",
+      "voxwah",
+      "marshall-1968-mv",
+      "m412"
+     ],
+     "other": [
+      "ds1",
+      "boss-sd-1",
+      "roland-jc-120",
+      "eventide-h949"
+     ]
+    },
+    {
+     "title": "Super Colossal Tour",
+     "kind": "live",
+     "from": 2006,
+     "to": 2006,
+     "where": "월드 투어",
+     "note": "이 무렵에는 아이바니즈 JS 시그니처 기타와 시그니처 Peavey JSX 헤드를 썼다. 이후 2010년대에는 시그니처 Marshall JVM410HJS로 옮겼다.",
+     "chain": [
+      "ibanez-js",
+      "peavey-jsx",
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar Player – Joe Satriani reflects on 20 years of Surfing With the Alien",
+     "url": "https://www.guitarplayer.com/players/joe-satriani-reflects-on-20-years-of-surfing-with-the-alien"
+    },
+    {
+     "title": "Guitar World – The secrets behind Joe Satriani's tone on Surfing With The Alien",
+     "url": "https://guitarworld.com/artists/the-secrets-behind-joe-satrianis-tone-on-surfing-with-the-alien"
+    },
+    {
+     "title": "MusicRadar – Joe Satriani's career in gear",
+     "url": "https://www.musicradar.com/news/joe-satrianis-career-in-gear-dont-worry-about-peavey-vs-marshall-worry-about-what-sets-you-free"
+    },
+    {
+     "title": "Equipboard – Joe Satriani",
+     "url": "https://equipboard.com/joe-satriani"
+    }
+   ]
+  },
+  {
+   "id": "yngwie-malmsteen",
+   "name": "Yngwie Malmsteen",
+   "ko": "잉베이 맘스틴",
+   "alias": [
+    "yngwie",
+    "잉베이",
+    "rising force",
+    "라이징 포스",
+    "잉위 맘스틴"
+   ],
+   "role": "기타 · 솔로(라이징 포스)",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "스웨덴 출신으로, 스캘럽 지판 스트랫과 마샬로 바로크풍 속주를 펼쳐 네오클래시컬 메탈을 대중화한 기타리스트다.",
+   "eras": [
+    {
+     "title": "Rising Force",
+     "kind": "studio",
+     "from": 1984,
+     "to": 1984,
+     "where": "미국 로스앤젤레스",
+     "note": "70년대 초 스트랫과 1971~72년형 50W Marshall JMP가 기본이다. 1978년 스웨덴에서 산 DOD 250을 앰프 앞에 썼지만, 녹음 때는 오버드라이브를 쓰지 않았다는 증언도 있다.",
+     "chain": [
+      "fender-stratocaster",
+      "dod-250",
+      "marshall-jmp-50",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Relentless Tour",
+     "kind": "live",
+     "from": 2011,
+     "to": 2011,
+     "where": "북미 투어",
+     "note": "스캘럽 지판의 시그니처 스트랫과 Marshall YJM100 헤드를 썼고, 무대 뒤로 헤드 36대와 캐비닛 22대를 쌓았다. 코러스와 노이즈 서프레서는 클린에만 쓴다.",
+     "chain": [
+      "fender-yjm-strat",
+      "crybaby",
+      "dod-yjm308",
+      "marshall-yjm100",
+      "m412"
+     ],
+     "other": [
+      "boss-ns-2",
+      "boss-ce-5"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Rig Rundown: Yngwie Malmsteen",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-yngwie-malmsteen"
+    },
+    {
+     "title": "Guitar World – Yngwie Malmsteen looks back on Rising Force",
+     "url": "https://guitarworld.com/features/yngwie-malmsteen-looks-back-on-rising-force"
+    },
+    {
+     "title": "Guitar World – Yngwie Malmsteen: life in gear",
+     "url": "https://guitarworld.com/artists/guitarists/yngwie-malmsteen-life-in-gear"
+    },
+    {
+     "title": "Equipboard – Yngwie Malmsteen",
+     "url": "https://equipboard.com/yngwie-malmsteen"
+    }
+   ]
+  },
+  {
+   "id": "the-edge",
+   "name": "The Edge",
+   "ko": "디 엣지",
+   "alias": [
+    "u2",
+    "유투",
+    "edge",
+    "엣지",
+    "david evans",
+    "데이비드 에번스"
+   ],
+   "role": "기타 · U2",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "U2의 기타리스트로, 딜레이를 리듬 일부로 쓰는 반복 음형으로 밴드의 공간감 있는 사운드를 만들었다.",
+   "eras": [
+    {
+     "title": "Boy",
+     "kind": "studio",
+     "from": 1980,
+     "to": 1980,
+     "where": "아일랜드 더블린 Windmill Lane Studios",
+     "note": "1978년 미국 여행에서 산 1976년형 Gibson Explorer와 Vox AC30이 초기 사운드의 중심이다. 딜레이는 Electro-Harmonix Memory Man 계열을 썼다.",
+     "chain": [
+      "gibson-explorer-1976",
+      "ehx-memory-man",
+      "vox-ac30"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Joshua Tree Tour",
+     "kind": "live",
+     "from": 1987,
+     "to": 1987,
+     "where": "북미·유럽 투어",
+     "note": "Deluxe Memory Man은 'With or Without You' 녹음과 이 투어에 쓰였다. 투어에서는 여러 기타를 곡마다 바꿔 들었다.",
+     "chain": [
+      "gibson-explorer-1976",
+      "ehx-memory-man",
+      "vox-ac30"
+     ],
+     "other": []
+    },
+    {
+     "title": "eXPERIENCE + iNNOCENCE Tour",
+     "kind": "live",
+     "from": 2018,
+     "to": 2018,
+     "where": "미국 필라델피아 Wells Fargo Center 등",
+     "note": "1976 Explorer 세 대를 포함해 많은 기타를 들고 다녔다. Dave Clarke가 손본 AC30 네 대를 쓰고, 이펙트는 Axe-Fx II XL 세 대와 페달을 섞었다.",
+     "chain": [
+      "gibson-explorer-1976",
+      "digitech-whammy",
+      "korg-sdd-3000",
+      "vox-ac30"
+     ],
+     "other": [
+      "fractal-axe-fx-ii",
+      "ibanez-ts9"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Rig Rundown: U2's The Edge",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-u2s-the-edge"
+    },
+    {
+     "title": "Equipboard – U2, The Joshua Tree",
+     "url": "https://equipboard.com/albums/u2-the-joshua-tree"
+    },
+    {
+     "title": "Reverb – The Edge on his go-to gear",
+     "url": "https://reverb.com/news/interview-the-edge-talks-go-to-gear-and-crafting-u2-s-cinematic-sound-bacons-archive"
+    },
+    {
+     "title": "Equipboard – The Edge",
+     "url": "https://equipboard.com/pros/the-edge"
+    }
+   ]
+  },
+  {
+   "id": "jonny-greenwood",
+   "name": "Jonny Greenwood",
+   "ko": "조니 그린우드",
+   "alias": [
+    "radiohead",
+    "라디오헤드",
+    "the smile",
+    "더 스마일",
+    "조니 그린우드"
+   ],
+   "role": "기타·키보드 · 라디오헤드, 더 스마일",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "라디오헤드의 리드 기타리스트이자 멀티 연주자로, 영화음악 작곡가로도 활동한다.",
+   "eras": [
+    {
+     "title": "Pablo Honey",
+     "kind": "studio",
+     "from": 1992,
+     "to": 1993,
+     "where": "영국 옥스퍼드셔 Chipping Norton Recording Studios",
+     "note": "Telecaster Plus를 Marshall ShredMaster를 거쳐 Fender Eighty-Five에 연결한 단순한 구성이다. ShredMaster는 한 곡을 빼고 전곡에 쓰였다. Telecaster Plus를 산 시기는 자료마다 다르다.",
+     "chain": [
+      "fender-telecaster-plus",
+      "marshall-shredmaster",
+      "fender-eighty-five"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Bends",
+     "kind": "studio",
+     "from": 1994,
+     "to": 1995,
+     "where": "영국 런던 RAK Studios 등",
+     "note": "디스토션은 Fender Eighty-Five, 클린은 1993년에 들인 Twin Reverb 리이슈가 맡았다. 'My Iron Lung'에서는 DigiTech Whammy와 ShredMaster를 함께 썼다.",
+     "chain": [
+      "fender-telecaster-plus",
+      "digitech-whammy",
+      "marshall-shredmaster",
+      [
+       "fender-eighty-five",
+       "twin"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "OK Computer",
+     "kind": "studio",
+     "from": 1996,
+     "to": 1997,
+     "where": "영국 바스 St Catherine's Court",
+     "note": "1997년 무렵에는 Vox AC30이 클린 앰프를 대신했다. Roland RE-201 Space Echo는 이 앨범부터 모든 작품에 쓰였고, 부드러운 곡에는 Fender Starcaster를 썼다.",
+     "chain": [
+      "fender-telecaster-plus",
+      "marshall-shredmaster",
+      "roland-re-201",
+      "vox-ac30"
+     ],
+     "other": [
+      "fender-starcaster",
+      "digitech-whammy"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mixdown – Gear Rundown: Jonny Greenwood",
+     "url": "https://mixdownmag.com.au/features/gear-rundown-jonny-greenwood/"
+    },
+    {
+     "title": "Reverb – The Gear of Radiohead's OK Computer",
+     "url": "https://reverb.com/news/the-gear-of-radioheads-ok-computer"
+    },
+    {
+     "title": "Guitar World – Jonny Greenwood's tone on My Iron Lung",
+     "url": "https://guitarworld.com/gear/the-secrets-behind-jonny-greenwoods-guitar-tone-on-radioheads-my-iron-lung"
+    },
+    {
+     "title": "Equipboard – Jonny Greenwood",
+     "url": "https://equipboard.com/jonny-greenwood"
+    }
+   ]
+  },
+  {
+   "id": "tom-morello",
+   "name": "Tom Morello",
+   "ko": "톰 모렐로",
+   "alias": [
+    "rage against the machine",
+    "ratm",
+    "레이지 어게인스트 더 머신",
+    "audioslave",
+    "오디오슬레이브",
+    "nightwatchman"
+   ],
+   "role": "기타 · 레이지 어게인스트 더 머신, 오디오슬레이브",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "킬 스위치와 와미 페달로 기타를 턴테이블처럼 다루는 연주로 알려진 레이지 어게인스트 더 머신의 기타리스트다.",
+   "eras": [
+    {
+     "title": "Rage Against the Machine",
+     "kind": "studio",
+     "from": 1992,
+     "to": 1992,
+     "where": "미국 캘리포니아 밴나이스 Sound City Studios 등",
+     "note": "80년대에 장비를 도난당한 뒤 동네 가게에서 산 50W JCM800 2205와 1987년 Peavey 4x12가 수십 년째 기본 조합이다. 페달은 모두 앰프의 이펙트 루프에 연결한다.",
+     "chain": [
+      "arm-the-homeless",
+      "marshall-jcm800-2205",
+      "crybaby",
+      "digitech-whammy",
+      "peavey-412"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Atlas Underground Tour",
+     "kind": "live",
+     "from": 2018,
+     "to": 2019,
+     "where": "솔로 투어",
+     "note": "앰프 설정을 패널에 새겨 두고 바꾸지 않는다. 짧은 겨울 투어에서는 Peavey 대신 Marshall 1960B 캐비닛을 썼다.",
+     "chain": [
+      "arm-the-homeless",
+      "marshall-jcm800-2205",
+      "crybaby",
+      "digitech-whammy",
+      "mxr-phase-90",
+      "boss-dd-3",
+      "peavey-412"
+     ],
+     "other": [
+      "morello-sendero-luminoso",
+      "m412"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Rig Rundown: Tom Morello",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-tom-morello"
+    },
+    {
+     "title": "Neural DSP – Tom Morello's pedalboard and amp settings",
+     "url": "https://neuraldsp.com/articles/tom-morello-pedalboard-and-amp-settings"
+    },
+    {
+     "title": "Andertons – Tom Morello's Guitar Rig",
+     "url": "https://www.andertons.co.uk/tom-morello-rig"
+    }
+   ]
+  },
+  {
+   "id": "kevin-shields",
+   "name": "Kevin Shields",
+   "ko": "케빈 실즈",
+   "alias": [
+    "my bloody valentine",
+    "mbv",
+    "마이 블러디 밸런타인",
+    "마블발",
+    "shoegaze",
+    "슈게이즈"
+   ],
+   "role": "기타·보컬 · 마이 블러디 밸런타인",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "재즈마스터의 트레몰로 암과 리버스 리버브를 결합한 '글라이드' 주법으로 슈게이즈 사운드를 정립한 마이 블러디 밸런타인의 리더다.",
+   "eras": [
+    {
+     "title": "Loveless",
+     "kind": "studio",
+     "from": 1989,
+     "to": 1991,
+     "where": "영국 런던 등 여러 스튜디오",
+     "note": "재즈마스터·재규어를 Yamaha SPX90의 리버스 리버브에 연결하는 것이 핵심이다. 'To Here Knows When'은 SPX90을 거쳐 Vox AC30으로 간 것으로 추정되며, 스튜디오마다 앰프가 달랐다.",
+     "chain": [
+      "fender-jazzmaster",
+      "yamaha-spx90",
+      "vox-ac30"
+     ],
+     "other": [
+      "alesis-midiverb-ii",
+      "ada-mp-1",
+      "marshall-jcm800",
+      "hiwatt"
+     ]
+    },
+    {
+     "title": "Loveless Tour",
+     "kind": "live",
+     "from": 1991,
+     "to": 1992,
+     "where": "영국·북미 투어",
+     "note": "1991년 무렵 라이브 구성으로 알려진 것은 ShredMaster, Whammy, SPX90과 Marshall JCM800 스택 두 대다.",
+     "chain": [
+      "fender-jazzmaster",
+      "marshall-shredmaster",
+      "digitech-whammy",
+      "yamaha-spx90",
+      [
+       "marshall-jcm800",
+       "marshall-jcm800"
+      ]
+     ],
+     "other": [
+      "ada-mp-1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gearnews – My Bloody Valentine Loveless 30 years on",
+     "url": "https://www.gearnews.com/my-bloody-valentine-loveless-30-years-on-the-gear-and-how-to-glide/"
+    },
+    {
+     "title": "Fender – Kevin Shields on the Jazzmaster",
+     "url": "https://www.fender.com/articles/fender-performances/my-bloody-valentines-kevin-shields-on-the-jazzmaster-and-his-iconic-albums"
+    },
+    {
+     "title": "Tape Op – My Bloody Valentine interview",
+     "url": "https://new.tapeop.com/interviews/26/my-bloody-valentine-2"
+    },
+    {
+     "title": "Equipboard – Kevin Shields",
+     "url": "https://equipboard.com/kevin-shields"
+    }
+   ]
+  },
+  {
+   "id": "j-mascis",
+   "name": "J Mascis",
+   "ko": "제이 마시스",
+   "alias": [
+    "dinosaur jr",
+    "dinosaur jr.",
+    "다이너소어 주니어",
+    "제이 매시스"
+   ],
+   "role": "기타·보컬 · 다이너소어 주니어",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "재즈마스터와 빅 머프, 여러 대의 앰프를 동시에 울리는 큰 음량으로 알려진 다이너소어 주니어의 리더다.",
+   "eras": [
+    {
+     "title": "You're Living All Over Me",
+     "kind": "studio",
+     "from": 1987,
+     "to": 1987,
+     "where": "미국 매사추세츠",
+     "note": "1988년 SST 보도자료는 50W Marshall 헤드 두 대와 100W Marshall 헤드, 4x12 두 대를 쓴다고 소개했다. 본인은 이 앨범과 'Bug'에 50W Marshall을 썼다고 말했다.",
+     "chain": [
+      "fender-jazzmaster",
+      "bigmuff",
+      "marshall-jmp-50",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "I Bet on Sky Tour",
+     "kind": "live",
+     "from": 2012,
+     "to": 2013,
+     "where": "미국 위스콘신주 매디슨 The Majestic 등",
+     "note": "60년대 말 Marshall Super Bass 풀 스택 두 대, Hiwatt DR103, 트위드 트윈 복제 앰프를 동시에 울린다. 처음 산 '램스 헤드' 빅 머프를 아직 쓴다.",
+     "chain": [
+      "fender-jazzmaster",
+      "bigmuff",
+      [
+       "marshall-super-bass",
+       "hiwatt",
+       "victoria-80212"
+      ],
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Rig Rundown: Dinosaur Jr.'s J Mascis",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-dinosaur-jr-s-j-mascis"
+    },
+    {
+     "title": "Equipboard – Dinosaur Jr, You're Living All Over Me",
+     "url": "https://equipboard.com/albums/dinosaur-jr-you-re-living-all-over-me"
+    },
+    {
+     "title": "MusicRadar – J Mascis on Fender Jazzmasters, fuzz pedals and I Bet On Sky",
+     "url": "https://musicradar.com/news/guitars/interview-j-mascis-on-fender-jazzmasters-fuzz-pedals-and-i-bet-on-sky-567500"
+    },
+    {
+     "title": "Reverb – The Gear of Indie Rock Gods",
+     "url": "https://reverb.com/news/the-gear-of-indie-rock-gods-j-mascis-kevin-shields-and-doug-martsch"
+    }
+   ]
+  },
+  {
+   "id": "billy-corgan",
+   "name": "Billy Corgan",
+   "ko": "빌리 코건",
+   "alias": [
+    "smashing pumpkins",
+    "스매싱 펌킨스",
+    "the smashing pumpkins",
+    "zwan"
+   ],
+   "role": "보컬·기타 · 스매싱 펌킨스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "스매싱 펌킨스의 리더로, 여러 겹 쌓은 퍼즈 기타로 90년대 얼터너티브 록 사운드를 대표한다.",
+   "eras": [
+    {
+     "title": "Siamese Dream",
+     "kind": "studio",
+     "from": 1992,
+     "to": 1993,
+     "where": "미국 조지아주 Triclops Sound Studios",
+     "note": "EL34 대신 KT88을 꽂은 1984년 JCM800 'Soul' 헤드가 중심이다. 리드는 MXR Distortion+를 빅 머프에 물려 연주했다고 본인이 밝혔다. 서브 기타는 자료마다 다르다.",
+     "chain": [
+      "fender-stratocaster",
+      "mxr-distortion-plus",
+      "bigmuff",
+      "marshall-jcm800-2203",
+      "m412"
+     ],
+     "other": [
+      "mxr-phase-100"
+     ]
+    },
+    {
+     "title": "Mellon Collie and the Infinite Sadness",
+     "kind": "studio",
+     "from": 1995,
+     "to": 1995,
+     "where": "미국 시카고",
+     "note": "'Soul' JCM800과 개조 스트랫이 이 앨범까지 이어졌다. 본인은 1993년 이후 빅 머프를 쓰지 않았다고 말했다.",
+     "chain": [
+      "fender-stratocaster",
+      "marshall-jcm800-2203",
+      "m412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Louder – Billy Corgan's guide to the classic Pumpkins guitar sound",
+     "url": "https://www.loudersound.com/features/billy-corgans-guide-to-getting-the-classic-pumpkins-guitar-sound"
+    },
+    {
+     "title": "Reverb – The Gear of The Smashing Pumpkins",
+     "url": "https://reverb.com/news/the-gear-of-the-smashing-pumpkins"
+    },
+    {
+     "title": "Mixdown – Gear Rundown: The Smashing Pumpkins",
+     "url": "https://mixdownmag.com.au/features/rig-rundown-the-smashing-pumpkins/"
+    },
+    {
+     "title": "Equipboard – Billy Corgan",
+     "url": "https://equipboard.com/billy-corgan"
+    }
+   ]
+  },
+  {
+   "id": "jack-white",
+   "name": "Jack White",
+   "ko": "잭 화이트",
+   "alias": [
+    "the white stripes",
+    "white stripes",
+    "화이트 스트라입스",
+    "the raconteurs",
+    "라콘터스",
+    "the dead weather"
+   ],
+   "role": "기타·보컬 · 화이트 스트라입스, 라콘터스, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "값싼 빈티지 기타와 몇 개의 페달로 블루스 기반 개러지 록을 연주한 화이트 스트라입스 출신 음악가다.",
+   "eras": [
+    {
+     "title": "Elephant",
+     "kind": "studio",
+     "from": 2002,
+     "to": 2003,
+     "where": "영국 런던 Toe Rag Studios",
+     "note": "1964년형 Airline 'JB Hutto'가 주력이었다. 본인은 DigiTech Whammy와 빅 머프 두 개만 썼다고 말했다. 앰프는 초기 사운드의 기반인 Silvertone 1485로 알려져 있으나, 이 앨범의 앰프는 자료가 엇갈린다.",
+     "chain": [
+      "airline-jb-hutto",
+      "digitech-whammy",
+      "bigmuff",
+      "silvertone-1485"
+     ],
+     "other": [
+      "twin"
+     ]
+    },
+    {
+     "title": "Broken Boy Soldiers",
+     "kind": "studio",
+     "from": 2005,
+     "to": 2006,
+     "where": "미국 디트로이트",
+     "note": "라콘터스 시기에 랜디 파슨스와 만든 'Copper Triple Jet'를 썼다. 가운데 픽업에 MXR Micro Amp를 내장했다. 앰프 정보는 확인하지 못했다.",
+     "chain": [
+      "gretsch-copper-triple-jet"
+     ],
+     "other": []
+    },
+    {
+     "title": "Icky Thump",
+     "kind": "studio",
+     "from": 2007,
+     "to": 2007,
+     "where": "미국 내슈빌 Blackbird Studio",
+     "note": "빅스비를 단 1969년 텔레캐스터와 1954년 텔레캐스터가 녹음에 중요한 역할을 했다. 투어에서는 그레치 Rancher Falcon을 많이 썼다.",
+     "chain": [
+      "fender-telecaster-1969-bigsby",
+      "digitech-whammy"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar World – Jack White's guitar gear",
+     "url": "https://guitarworld.com/features/jack-white-guitar-gear"
+    },
+    {
+     "title": "Guitar.com – The gear used by Jack White on Elephant",
+     "url": "https://guitar.com/features/artist-rigs/the-gear-used-by-jack-white-on-the-white-stripes-elephant"
+    },
+    {
+     "title": "Wikipedia – Elephant (album)",
+     "url": "https://en.wikipedia.org/wiki/Elephant_(album)"
+    },
+    {
+     "title": "Equipboard – Jack White",
+     "url": "https://equipboard.com/jack-white"
+    }
+   ]
+  },
+  {
+   "id": "johnny-marr",
+   "name": "Johnny Marr",
+   "ko": "조니 마",
+   "alias": [
+    "the smiths",
+    "smiths",
+    "더 스미스",
+    "스미스",
+    "modest mouse",
+    "electronic"
+   ],
+   "role": "기타 · 더 스미스, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "더 스미스의 기타리스트로, 리켄배커의 아르페지오와 여러 겹의 기타 편곡으로 80년대 영국 인디 록 사운드를 만들었다.",
+   "eras": [
+    {
+     "title": "The Smiths",
+     "kind": "studio",
+     "from": 1983,
+     "to": 1984,
+     "where": "영국 런던·맨체스터",
+     "note": "1983년형 Rickenbacker 330을 Roland JC-120(코러스)과 Fender Twin Reverb를 섞어 녹음하는 것이 기본이었다. 프로듀서 존 포터의 1954 텔레캐스터와 Deluxe Reverb도 많이 쓰였다.",
+     "chain": [
+      "rickenbacker-330",
+      [
+       "roland-jc-120",
+       "twin"
+      ]
+     ],
+     "other": [
+      "porter-telecaster-1954",
+      "fender-deluxe-reverb"
+     ]
+    },
+    {
+     "title": "How Soon Is Now? (single)",
+     "kind": "studio",
+     "from": 1984,
+     "to": 1984,
+     "where": "영국",
+     "note": "트레몰로를 서로 다른 속도로 건 Twin Reverb 두 쌍으로 물결치는 소리를 만들었다. 리듬 기타 모델은 Epiphone Casino, Coronet 등 증언이 엇갈린다. 슬라이드 파트는 포터의 텔레캐스터로 녹음했다.",
+     "chain": [
+      [
+       "twin",
+       "twin"
+      ]
+     ],
+     "other": [
+      "porter-telecaster-1954"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mixdown – Gear Rundown: Johnny Marr",
+     "url": "https://mixdownmag.com.au/features/gear-rundown-johnny-marr/"
+    },
+    {
+     "title": "Mixdown – Gear Rundown: The Smiths",
+     "url": "https://mixdownmag.com.au/features/rig-rundown-the-smiths-morrisey-johnny-marr/"
+    },
+    {
+     "title": "Reverb – Johnny Marr on the most important guitars of his career",
+     "url": "https://api.reverb.com/news/johnny-marr-on-the-most-important-guitars-of-his-career"
+    },
+    {
+     "title": "Equipboard – Johnny Marr",
+     "url": "https://equipboard.com/johnny-marr"
+    }
+   ]
+  },
+  {
+   "id": "thurston-moore",
+   "name": "Thurston Moore",
+   "ko": "서스턴 무어",
+   "alias": [
+    "sonic youth",
+    "소닉 유스",
+    "써스턴 무어"
+   ],
+   "role": "기타·보컬 · 소닉 유스, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "변칙 조율과 노이즈를 록에 끌어들인 소닉 유스의 공동 창립자다.",
+   "eras": [
+    {
+     "title": "Daydream Nation",
+     "kind": "studio",
+     "from": 1988,
+     "to": 1988,
+     "where": "미국 뉴욕 Greene St. Recording",
+     "note": "밴드는 80년대 후반 재즈마스터를 쓰기 시작했고, 그전에는 Harmony·Kent·Hagstrom 같은 싼 기타를 변칙 조율로 썼다. 이 앨범의 앰프·페달은 당대 자료로 확인하지 못했다.",
+     "chain": [
+      "fender-jazzmaster"
+     ],
+     "other": []
+    },
+    {
+     "title": "Flow Critical Lucidity",
+     "kind": "studio",
+     "from": 2023,
+     "to": 2024,
+     "where": "영국 런던",
+     "note": "C-G-D-G-C-D로 조율한 1962년경 재즈마스터를 Fender Hot Rod DeVille에 연결했다고 본인이 밝혔다.",
+     "chain": [
+      "fender-jazzmaster",
+      "fender-hot-rod-deville"
+     ],
+     "other": [
+      "proco-turbo-rat"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Thurston Moore stays radical",
+     "url": "https://www.premierguitar.com/features/artist-features/thurston-moore-stays-radical"
+    },
+    {
+     "title": "Fender – How Sonic Youth invented the Jazzblaster",
+     "url": "https://www.fender.com/articles/behind-the-scenes/iconic-mods-how-sonic-youth-invented-the-jazzblaster"
+    },
+    {
+     "title": "Equipboard – Thurston Moore",
+     "url": "https://equipboard.com/thurston-moore"
+    }
+   ]
+  },
+  {
+   "id": "jerry-cantrell",
+   "name": "Jerry Cantrell",
+   "ko": "제리 캔트렐",
+   "alias": [
+    "alice in chains",
+    "앨리스 인 체인스",
+    "aic"
+   ],
+   "role": "기타·보컬 · 앨리스 인 체인스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "앨리스 인 체인스의 기타리스트이자 주요 작곡가로, 묵직한 리프와 와우 페달로 시애틀 그런지·메탈 사운드를 만들었다.",
+   "eras": [
+    {
+     "title": "Facelift",
+     "kind": "studio",
+     "from": 1990,
+     "to": 1990,
+     "where": "미국 시애틀 London Bridge Studio",
+     "note": "1984년에 산 G&L Rampage 'Blue Dress'가 주력이었다. 'Man in the Box'에 쓴 원래의 Cry Baby를 지금도 쓴다.",
+     "chain": [
+      "gl-rampage-blue-dress",
+      "crybaby",
+      "marshall-jcm800"
+     ],
+     "other": []
+    },
+    {
+     "title": "Dirt",
+     "kind": "studio",
+     "from": 1992,
+     "to": 1992,
+     "where": "미국",
+     "note": "Facelift와 Dirt의 주 앰프가 Reinhold Bogner가 개조한 JCM800이었다는 자료와, Bogner Fish·Ecstasy·Rockman을 섞었다는 자료가 엇갈린다.",
+     "chain": [
+      "gl-rampage-blue-dress",
+      "crybaby",
+      "marshall-jcm800"
+     ],
+     "other": [
+      "bogner-fish"
+     ]
+    },
+    {
+     "title": "Black Gives Way to Blue Tour",
+     "kind": "live",
+     "from": 2009,
+     "to": 2010,
+     "where": "북미 투어",
+     "note": "Bogner 헤드와 Friedman Marsha 헤드, G&L Rampage와 레스폴을 썼다.",
+     "chain": [
+      "gl-rampage-blue-dress",
+      "crybaby",
+      [
+       "bogner-head",
+       "friedman-marsha"
+      ],
+      "m412"
+     ],
+     "other": [
+      "gibson-les-paul-standard"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Rig Rundown: Alice in Chains' Jerry Cantrell",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-alice-in-chains-jerry-cantrell"
+    },
+    {
+     "title": "Killer Guitar Rigs – Alice in Chains Dirt",
+     "url": "https://killerguitarrigs.com/jerry-cantrell-guitar-tone-dirt/"
+    },
+    {
+     "title": "Guitar World – Jerry Cantrell: Facelift",
+     "url": "https://www.guitarworld.com/features/jerry-cantrell-facelift"
+    },
+    {
+     "title": "Equipboard – Jerry Cantrell",
+     "url": "https://equipboard.com/jerry-cantrell"
+    }
+   ]
+  },
+  {
+   "id": "matt-bellamy",
+   "name": "Matt Bellamy",
+   "ko": "매슈 벨라미",
+   "alias": [
+    "muse",
+    "뮤즈",
+    "matthew bellamy",
+    "매튜 벨라미",
+    "맷 벨라미"
+   ],
+   "role": "보컬·기타·피아노 · 뮤즈",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "퍼즈와 MIDI 컨트롤러를 내장한 맨슨 커스텀 기타로 알려진 뮤즈의 프론트맨이다.",
+   "eras": [
+    {
+     "title": "Origin of Symmetry Tour",
+     "kind": "live",
+     "from": 2001,
+     "to": 2002,
+     "where": "유럽 투어 등",
+     "note": "Marshall JCM2000 DSL100 헤드 두 대를 썼다. 퍼즈를 내장한 맨슨 기타를 쓰기 시작하면서 페달보드가 단순해졌다.",
+     "chain": [
+      "manson-bellamy",
+      "digitech-whammy",
+      "line6-dl4",
+      "marshall-jcm2000-dsl100",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Absolution Tour",
+     "kind": "live",
+     "from": 2003,
+     "to": 2005,
+     "where": "월드 투어",
+     "note": "Diezel VH4 두 대로 바꾸고 처음으로 랙 장비를 들였으며, 이펙트는 주로 Line 6 랙이었다.",
+     "chain": [
+      "manson-bellamy",
+      "digitech-whammy",
+      "diezel-vh4",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Black Holes and Revelations Tour",
+     "kind": "live",
+     "from": 2006,
+     "to": 2008,
+     "where": "월드 투어",
+     "note": "기타에 붙인 X-Y 패드가 랙의 Korg Kaoss Pad를 MIDI로 제어한다. 기타 안에 Kaoss Pad가 들어 있다는 것은 오해다. Diezel에 AC30을 섞어 서스테인을 보탰다.",
+     "chain": [
+      "manson-bellamy",
+      "zvex-fuzz-factory",
+      "digitech-whammy",
+      "korg-kaoss-pad-kp2",
+      [
+       "diezel-vh4",
+       "vox-ac30",
+       "marshall-1959hw"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "MuseWiki – Guitar effects & Amplifiers",
+     "url": "https://musewiki.org/Guitar_effects"
+    },
+    {
+     "title": "Mixdown – Gear Rundown: Matt Bellamy",
+     "url": "https://mixdownmag.com.au/features/columns/gear-rundown-matt-bellamy/"
+    },
+    {
+     "title": "MusicRadar – Matt Bellamy's custom Manson guitars",
+     "url": "https://www.musicradar.com/news/guitars/matt-bellamys-custom-manson-guitars-in-pictures-623731"
+    },
+    {
+     "title": "Equipboard – Matthew Bellamy",
+     "url": "https://equipboard.com/matthew-bellamy"
+    }
+   ]
+  },
+  {
+   "id": "josh-homme",
+   "name": "Josh Homme",
+   "ko": "조시 옴",
+   "alias": [
+    "queens of the stone age",
+    "qotsa",
+    "퀸즈 오브 더 스톤 에이지",
+    "kyuss",
+    "카이어스",
+    "them crooked vultures",
+    "eagles of death metal"
+   ],
+   "role": "기타·보컬 · 퀸즈 오브 더 스톤 에이지, 카이어스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "카이어스에서 데저트 록을 연주한 뒤 퀸즈 오브 더 스톤 에이지를 이끄는 기타리스트로, 독특한 빈티지·솔리드스테이트 앰프 조합으로 알려져 있다.",
+   "eras": [
+    {
+     "title": "Songs for the Deaf",
+     "kind": "studio",
+     "from": 2001,
+     "to": 2002,
+     "where": "미국 로스앤젤레스",
+     "note": "11살 때 산 Ampeg VT-40에 여러 솔리드스테이트 앰프를 섞었다. 프로듀서 에릭 밸런타인은 빈티지 Ampeg V-4B를 썼다고 말했고, Peavey Standard 260 헤드가 이 앨범의 소리라는 자료도 있어 증언이 엇갈린다.",
+     "chain": [
+      "ampeg-v4b"
+     ],
+     "other": [
+      "ampeg-vt-40",
+      "peavey-standard-260"
+     ]
+    },
+    {
+     "title": "Songs for the Deaf Tour",
+     "kind": "live",
+     "from": 2002,
+     "to": 2004,
+     "where": "월드 투어",
+     "note": "체리색 Maton 시그니처 기타와 Ampeg VT-22 콤보를 무대에서 썼다.",
+     "chain": [
+      "maton-bb1200jh",
+      "ampeg-vt-22"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mixdown – A history of Josh Homme's unique arsenal of gear",
+     "url": "https://mixdownmag.com.au/features/a-history-of-josh-hommes-unique-arsenal-of-gear/"
+    },
+    {
+     "title": "Guitar World – Josh Homme's first amp",
+     "url": "https://www.guitarworld.com/gear/amps/josh-hommes-first-amp"
+    },
+    {
+     "title": "Guitar World – Josh Homme, QOTSA tone and the Peavey Decade Too",
+     "url": "https://www.guitarworld.com/artists/guitarists/josh-homme-qotsa-tone-peavey-decade-too"
+    },
+    {
+     "title": "Equipboard – Josh Homme",
+     "url": "https://equipboard.com/josh-homme"
+    }
+   ]
+  },
+  {
+   "id": "john-petrucci",
+   "name": "John Petrucci",
+   "ko": "존 페트루치",
+   "alias": [
+    "dream theater",
+    "드림 시어터",
+    "liquid tension experiment",
+    "페트루치"
+   ],
+   "role": "기타 · 드림 시어터",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "드림 시어터의 창립 멤버이자 기타리스트로, 정교한 속주와 Mesa/Boogie 사운드로 프로그레시브 메탈을 대표한다.",
+   "eras": [
+    {
+     "title": "Images and Words",
+     "kind": "studio",
+     "from": 1991,
+     "to": 1992,
+     "where": "미국 뉴욕주 BearTracks Studios",
+     "note": "스튜디오에서는 Mesa Quad Preamp와 Simul-Class 2:Ninety 파워앰프를 썼다는 자료가 있다. 팬 위키는 Triaxis·JMP-1을 들어 증언이 엇갈린다. 기타는 첫 Ibanez JPM이다.",
+     "chain": [
+      "ibanez-jpm",
+      "mesa-quad-preamp",
+      "mesa-290",
+      "mesa-412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Images and Words Tour",
+     "kind": "live",
+     "from": 1992,
+     "to": 1993,
+     "where": "월드 투어",
+     "note": "라이브에서는 Mesa Triaxis 두 대와 2:Ninety 파워앰프를 썼다.",
+     "chain": [
+      "ibanez-jpm",
+      "mesa-triaxis",
+      "mesa-290",
+      "mesa-412"
+     ],
+     "other": []
+    },
+    {
+     "title": "A Dramatic Tour of Events",
+     "kind": "live",
+     "from": 2011,
+     "to": 2012,
+     "where": "월드 투어",
+     "note": "Music Man JP11 프로토타입과 Mesa Mark V(채널 1·3 위주)를 쓰고, 앰프 이펙트 루프에 Axe-Fx II를 넣었다.",
+     "chain": [
+      "musicman-jp11",
+      "ibanez-ts9",
+      "crybaby",
+      "mesa-mark-v",
+      "fractal-axe-fx-ii",
+      "mesa-412"
+     ],
+     "other": [
+      "mxr-flanger"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premier Guitar – Rig Rundown: Dream Theater's John Petrucci",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-dream-theaters-john-petrucci"
+    },
+    {
+     "title": "Thomann – The Sound of Dream Theater",
+     "url": "https://www.thomannmusic.com/blog/?p=10096799"
+    },
+    {
+     "title": "Line 6 – John Petrucci Images and Words Tour Rig",
+     "url": "https://line6.com/tone-templates-diagrams/john-petrucci--images-and-words-tour-rig.html"
+    },
+    {
+     "title": "Equipboard – John Petrucci",
+     "url": "https://equipboard.com/john-petrucci"
+    }
+   ]
+  },
+  {
+   "id": "noel-gallagher",
+   "name": "Noel Gallagher",
+   "ko": "노엘 갤러거",
+   "alias": [
+    "oasis",
+    "오아시스",
+    "noel gallagher's high flying birds",
+    "하이 플라잉 버즈",
+    "노엘"
+   ],
+   "role": "기타·보컬 · 오아시스, 노엘 갤러거스 하이 플라잉 버즈",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "오아시스의 주요 작곡가이자 리드 기타리스트로, 레스폴과 저렴한 앰프로 시작해 브릿팝 시대의 대표 기타 톤을 만들었다.",
+   "eras": [
+    {
+     "title": "Definitely Maybe",
+     "kind": "studio",
+     "from": 1993,
+     "to": 1994,
+     "where": "영국 웨일스 Monnow Valley Studio 등",
+     "note": "1992년형 Epiphone 레스폴과 저렴한 Marshall Valvestate 8080, WEM Dominator를 썼다. 이 앨범의 유일한 이펙트는 Space Echo였다는 자료가 있다. 조니 마의 레스폴을 빌려 썼다는 증언도 있다.",
+     "chain": [
+      "epiphone-les-paul-standard",
+      "roland-re-201",
+      [
+       "marshall-valvestate-8080",
+       "wem-dominator"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "(What's the Story) Morning Glory?",
+     "kind": "studio",
+     "from": 1995,
+     "to": 1995,
+     "where": "영국 웨일스 Rockfield Studios",
+     "note": "본인에 따르면 Vox AC30과 Marshall Bluesbreaker 콤보를 일부 썼다. 기타는 조니 마에게 받은 레스폴들이었다.",
+     "chain": [
+      "gibson-les-paul-standard",
+      [
+       "vox-ac30",
+       "marshall-bluesbreaker"
+      ]
+     ],
+     "other": [
+      "roland-re-201"
+     ]
+    },
+    {
+     "title": "(What's the Story) Morning Glory? Tour",
+     "kind": "live",
+     "from": 1995,
+     "to": 1996,
+     "where": "월드 투어 (맨체스터 메인 로드, 넵워스 등)",
+     "note": "유니언 잭 무늬 Epiphone Sheraton이 이 시기 무대의 상징이다. JCM900 두 대에 Orange OR120을 함께 쓰기도 했으나, 공연별 구성은 자료로 구분되지 않는다.",
+     "chain": [
+      "epiphone-sheraton-union-jack",
+      "sib-echodrive",
+      [
+       "marshall-jcm900",
+       "orange-or120"
+      ],
+      "m412"
+     ],
+     "other": [
+      "voxwah",
+      "ibanez-ts9",
+      "boss-dd-3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mixdown – Gear Rundown: Noel Gallagher, the Oasis years",
+     "url": "https://mixdownmag.com.au/features/gear-rundown-noel-gallagher-the-oasis-years/"
+    },
+    {
+     "title": "Ground Guitar – Noel Gallagher's gear on Definitely Maybe",
+     "url": "https://www.groundguitar.com/tone-breakdown/noel-gallaghers-gear-on-definitely-maybe/"
+    },
+    {
+     "title": "Guitar World – Noel Gallagher's tone on Supersonic",
+     "url": "https://www.guitarworld.com/features/noel-gallagher-oasis-supersonic"
+    },
+    {
+     "title": "Equipboard – Noel Gallagher",
+     "url": "https://equipboard.com/noel-gallagher"
+    }
+   ]
+  },
+  {
+   "id": "adam-jones",
+   "name": "Adam Jones",
+   "ko": "애덤 존스",
+   "alias": [
+    "tool",
+    "툴",
+    "아담 존스"
+   ],
+   "role": "기타 · 툴",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "툴의 기타리스트로, 실버버스트 레스폴 커스텀과 여러 앰프를 섞는 방식으로 알려져 있으며 밴드의 비주얼 아트도 맡는다.",
+   "eras": [
+    {
+     "title": "Ænima",
+     "kind": "studio",
+     "from": 1995,
+     "to": 1996,
+     "where": "미국 할리우드 Ocean Way Recording",
+     "note": "두 번째 앨범부터 1976년 Marshall Super Bass에 Mesa/Boogie Dual Rectifier를 더한 멀티 앰프 구성을 시작했다는 자료가 있다.",
+     "chain": [
+      "gibson-les-paul-custom-silverburst",
+      [
+       "marshall-super-bass",
+       "mesa-dual-rectifier"
+      ],
+      "mesa-412"
+     ],
+     "other": []
+    },
+    {
+     "title": "10,000 Days",
+     "kind": "studio",
+     "from": 2005,
+     "to": 2006,
+     "where": "미국 로스앤젤레스",
+     "note": "프로듀서 조 바레시는 Diezel VH4와 Marshall Super Bass를 중심으로, 이 앨범에서도 Bogner Überschall과 Rivera Knucklehead를 썼다고 말했다.",
+     "chain": [
+      "gibson-les-paul-custom-silverburst",
+      [
+       "diezel-vh4",
+       "marshall-super-bass"
+      ],
+      "mesa-412"
+     ],
+     "other": [
+      "bogner-uberschall",
+      "rivera-knucklehead"
+     ]
+    },
+    {
+     "title": "Fear Inoculum",
+     "kind": "studio",
+     "from": 2018,
+     "to": 2019,
+     "where": "미국",
+     "note": "레스폴 커스텀을 프리앰프를 개조한 Diezel VH4 3채널과 Marshall Super Bass에 보내고, Überschall과 Knucklehead를 더했다. 메인 딜레이는 Boss DD-3였다.",
+     "chain": [
+      "gibson-les-paul-custom-silverburst",
+      "mxr-micro-amp",
+      "boss-dd-3",
+      [
+       "diezel-vh4",
+       "marshall-super-bass",
+       "bogner-uberschall",
+       "rivera-knucklehead"
+      ],
+      "mesa-412"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guitar World – The secrets behind Adam Jones' tone on Fear Inoculum",
+     "url": "https://www.guitarworld.com/gear/the-secrets-behind-adam-jones-tone-on-tools-fear-innoculum-producer-joe-barresi-reveals-all"
+    },
+    {
+     "title": "Mixdown – Gear Rundown: Adam Jones of Tool",
+     "url": "https://mixdownmag.com.au/features/rig-rundown-adam-jones-of-tool/"
+    },
+    {
+     "title": "Reverb – The Gear of Tool",
+     "url": "https://reverb.com/news/the-gear-of-tool-adam-jones-justin-chancellor-danny-carey"
+    },
+    {
+     "title": "Equipboard – Adam Jones",
+     "url": "https://equipboard.com/adam-jones"
+    }
+   ]
+  }
+ ],
+ "gear": {
+  "evh-frankenstrat": {
+   "name": "EVH \"Frankenstrat\"",
+   "cat": "guitar",
+   "color": "#c8102e",
+   "maker": "에디 밴 헤일런 자작 · 1977년",
+   "desc": "웨인 샤벨에게서 산 스트랫형 애시 바디에 Boogie Bodies 넥과 깁슨 PAF 험버커 하나를 단 자작 기타다. 처음엔 흑백 줄무늬였고 1979년 빨간색이 더해졌다."
+  },
+  "evh-bumblebee": {
+   "name": "Charvel \"Bumblebee\"",
+   "cat": "guitar",
+   "color": "#f2c200",
+   "maker": "Charvel · 1979",
+   "desc": "검정 바탕에 노란 줄무늬를 칠한 기타로, 브리지에 DiMarzio 험버커를 달았다. Van Halen II 투어에서 주로 쓰였다."
+  },
+  "mxr-phase-90": {
+   "name": "MXR Phase 90",
+   "cat": "pedal",
+   "color": "#f37021",
+   "maker": "MXR · 1974~",
+   "desc": "노브 하나로 속도만 조절하는 4단 페이저다. 'Eruption'의 페이저 소리로 유명하다."
+  },
+  "mxr-flanger": {
+   "name": "MXR M117 Flanger",
+   "cat": "pedal",
+   "color": "#3a3a3a",
+   "maker": "MXR · 1976~",
+   "desc": "아날로그 BBD 방식 플랜저로, 제트기 같은 스윕 사운드를 낸다."
+  },
+  "ohmite-variac": {
+   "name": "Ohmite Variac",
+   "cat": "other",
+   "color": "#6b6b6b",
+   "maker": "Ohmite",
+   "desc": "가변 변압기로, 앰프에 들어가는 전압을 조절하는 데 쓰였다."
+  },
+  "soldano-slo-100": {
+   "name": "Soldano SLO-100",
+   "cat": "amp",
+   "color": "#1c1c1c",
+   "maker": "Soldano · 1987~",
+   "desc": "마이크 솔다노가 만든 100W 하이게인 진공관 헤드로, 크롬 전면 패널이 특징이다."
+  },
+  "evh-wolfgang": {
+   "name": "EVH Wolfgang",
+   "cat": "guitar",
+   "color": "#c9a46b",
+   "maker": "EVH · 2009~",
+   "desc": "아들의 이름을 딴 밴 헤일런 시그니처 기타로, 험버커 두 개와 플로이드 로즈 계열 브리지를 갖췄다."
+  },
+  "evh-5150iii": {
+   "name": "EVH 5150III",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "EVH · 2007~",
+   "desc": "3채널 하이게인 진공관 헤드로, 밴 헤일런 말년 무대의 주력 앰프였다."
+  },
+  "dunlop-evh95-wah": {
+   "name": "Dunlop EVH95 Wah",
+   "cat": "pedal",
+   "color": "#2b2b2b",
+   "maker": "Dunlop",
+   "desc": "밴 헤일런 시그니처 와우 페달이다."
+  },
+  "derrig-les-paul": {
+   "name": "Kris Derrig Les Paul replica",
+   "cat": "guitar",
+   "color": "#b5651d",
+   "maker": "크리스 데릭 제작 · 1980년대",
+   "desc": "LA의 루시어 크리스 데릭이 만든 1959 레스폴 스탠더드 복제품이다. 슬래시가 Appetite for Destruction 녹음에 사용했다."
+  },
+  "marshall-100w-rented": {
+   "name": "Marshall 100W head (rented, modded)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 모델 미상",
+   "desc": "Appetite 녹음 때 대여한 개조 Marshall 100W 헤드다. 정확한 모델과 현재 행방은 알려지지 않았다."
+  },
+  "gibson-les-paul-standard": {
+   "name": "Gibson Les Paul Standard",
+   "cat": "guitar",
+   "color": "#c46a2b",
+   "maker": "Gibson",
+   "desc": "마호가니 바디에 메이플 탑, 험버커 두 개를 단 깁슨의 대표 솔리드 바디 기타다."
+  },
+  "marshall-2555-silver-jubilee": {
+   "name": "Marshall 2555 Silver Jubilee",
+   "cat": "amp",
+   "color": "#c0c0c0",
+   "maker": "Marshall · 1987",
+   "desc": "마샬 창립 25주년 기념으로 나온 은색 100W 헤드다."
+  },
+  "marshall-2555sl": {
+   "name": "Marshall 2555SL Slash Signature",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1990년대 중반 한정판",
+   "desc": "슬래시의 1987년 Silver Jubilee를 바탕으로 한 한정 생산 시그니처 헤드다."
+  },
+  "gibson-les-paul-custom": {
+   "name": "Gibson Les Paul Custom",
+   "cat": "guitar",
+   "color": "#f2efe6",
+   "maker": "Gibson",
+   "desc": "에보니 지판과 금색 하드웨어를 갖춘 레스폴 상위 모델이다. 랜디 로즈는 1974년형 화이트를 썼다."
+  },
+  "mxr-distortion-plus": {
+   "name": "MXR Distortion+",
+   "cat": "pedal",
+   "color": "#f5d300",
+   "maker": "MXR · 1970년대~",
+   "desc": "노브 두 개짜리 노란색 디스토션 페달이다."
+  },
+  "mxr-10-band-eq": {
+   "name": "MXR Ten Band Graphic EQ",
+   "cat": "pedal",
+   "color": "#2f2f2f",
+   "maker": "MXR",
+   "desc": "10밴드 그래픽 이퀄라이저로, 앰프 앞에서 톤을 다듬는 데 쓰였다."
+  },
+  "sandoval-polka-dot-v": {
+   "name": "Karl Sandoval Polka Dot V",
+   "cat": "guitar",
+   "color": "#f5f5f5",
+   "maker": "칼 샌도벌 제작 · 1979~80",
+   "desc": "흑백 물방울무늬의 V형 기타로, 브리지에 DiMarzio Super Distortion을 달았다."
+  },
+  "jackson-rhoads-concorde": {
+   "name": "Jackson \"Concorde\" (Randy Rhoads)",
+   "cat": "guitar",
+   "color": "#f5f5f5",
+   "maker": "Jackson · 1980~81",
+   "desc": "랜디 로즈를 위해 만든 비대칭 V형 기타로, 이후 Jackson Rhoads 모델의 원형이 됐다."
+  },
+  "zakk-grail": {
+   "name": "Gibson Les Paul Custom \"The Grail\"",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "Gibson",
+   "desc": "잭 와일드의 과녁(불스아이) 무늬 레스폴 커스텀이다."
+  },
+  "marshall-jcm800-2203": {
+   "name": "Marshall JCM800 2203",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1981~",
+   "desc": "마스터 볼륨이 있는 100W 싱글 채널 헤드로, 80년대 하드록·메탈의 표준 앰프였다."
+  },
+  "marshall-jcm800": {
+   "name": "Marshall JCM800 (modded)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1980년대",
+   "desc": "개조된 JCM800 헤드다. 정확한 모델 번호는 자료로 확인되지 않는다."
+  },
+  "wylde-audio-odin": {
+   "name": "Wylde Audio Odin",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "Wylde Audio · 2016~",
+   "desc": "잭 와일드가 세운 브랜드의 싱글컷 기타다."
+  },
+  "wylde-audio-master-100": {
+   "name": "Wylde Audio Master 100",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Wylde Audio · 2016~",
+   "desc": "Marshall JCM800 회로를 바탕으로 한 100W 헤드다."
+  },
+  "gibson-flying-v": {
+   "name": "Gibson Flying V",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "Gibson",
+   "desc": "V자형 바디의 깁슨 솔리드 바디 기타다. 커크 해밋은 1974년형 검정 모델을 썼다."
+  },
+  "marshall-modded-head": {
+   "name": "Marshall head (Hetfield's modded)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 모델 미상",
+   "desc": "호세 아레돈도가 개조한 제임스 헷필드의 마샬 헤드로, 메탈리카 초창기에 썼다."
+  },
+  "mesa-mark-iic-plus": {
+   "name": "Mesa/Boogie Mark IIC+",
+   "cat": "amp",
+   "color": "#2a2a2a",
+   "maker": "Mesa/Boogie · 1984~85",
+   "desc": "그래픽 EQ를 갖춘 하이게인 진공관 앰프로, 80년대 메탈 리듬 톤의 기준이 됐다. 일부 아티스트용은 게인을 더 높인 IIC++로 개조됐다."
+  },
+  "mesa-412": {
+   "name": "Mesa/Boogie 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie",
+   "desc": "12인치 스피커 네 개를 단 메사 캐비닛이다."
+  },
+  "hammett-greeny": {
+   "name": "1959 Gibson Les Paul \"Greeny\"",
+   "cat": "guitar",
+   "color": "#b8862b",
+   "maker": "Gibson · 1959",
+   "desc": "피터 그린과 게리 무어가 쓰던 레스폴로, 2014년 커크 해밋이 손에 넣었다."
+  },
+  "mesa-dual-rectifier": {
+   "name": "Mesa/Boogie Dual Rectifier",
+   "cat": "amp",
+   "color": "#a8a8a8",
+   "maker": "Mesa/Boogie · 1990~",
+   "desc": "다이아몬드 무늬 전면 패널의 하이게인 진공관 헤드로, 90년대 이후 메탈 사운드에 널리 쓰였다."
+  },
+  "fortin-meathead": {
+   "name": "Fortin Meathead",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Fortin Amps",
+   "desc": "마이크 포틴이 설계한 6채널 MIDI 하이게인 앰프로, 랜들에서 KH 시그니처로도 나왔다."
+  },
+  "esp-mx-220": {
+   "name": "ESP MX-220",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "ESP",
+   "desc": "익스플로러형 검정 ESP 기타로, EMG 81·60 픽업을 달았다."
+  },
+  "mesa-mark-iv": {
+   "name": "Mesa/Boogie Mark IV",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie · 1990~",
+   "desc": "3채널 구성의 Mark 시리즈 진공관 앰프다."
+  },
+  "aphex-eqf-2": {
+   "name": "Aphex EQF-2",
+   "cat": "rack",
+   "color": "#2a2a2a",
+   "maker": "Aphex",
+   "desc": "반파라메트릭 랙 이퀄라이저다."
+  },
+  "aphex-cx-1": {
+   "name": "Aphex CX-1",
+   "cat": "rack",
+   "color": "#2a2a2a",
+   "maker": "Aphex",
+   "desc": "컴프레서·익스팬더·게이트 기능을 갖춘 랙 장비다."
+  },
+  "dean-from-hell": {
+   "name": "Dean ML \"Dean From Hell\"",
+   "cat": "guitar",
+   "color": "#1e5bc6",
+   "maker": "Dean · 1981~82년(자료 엇갈림)",
+   "desc": "다임백이 기타 경연 상품으로 받은 적갈색 Dean ML이다. 버디 블레이즈가 파란 번개 무늬로 다시 칠하고 Floyd Rose를 달았고, 이 기타가 다임백에게 돌아와 상징 기타가 됐다."
+  },
+  "mxr-6-band-eq": {
+   "name": "MXR 6 Band EQ",
+   "cat": "pedal",
+   "color": "#2b2b2b",
+   "maker": "MXR",
+   "desc": "6밴드 그래픽 이퀄라이저 페달이다."
+  },
+  "randall-rg100es": {
+   "name": "Randall RG100ES",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Randall · 1980년대",
+   "desc": "솔리드스테이트 100W 헤드로, 다임백이 가장 좋아한 앰프다."
+  },
+  "randall-412": {
+   "name": "Randall 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Randall",
+   "desc": "12인치 스피커 네 개를 단 랜들 캐비닛이다."
+  },
+  "mxr-flanger-doubler": {
+   "name": "MXR Flanger/Doubler (rack)",
+   "cat": "rack",
+   "color": "#2a2a2a",
+   "maker": "MXR",
+   "desc": "랙 플랜저·더블러로, 다임백이 리듬 톤을 두껍게 하는 데 썼다."
+  },
+  "randall-century-200": {
+   "name": "Randall Century 200",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Randall",
+   "desc": "솔리드스테이트 헤드로, Vulgar Display of Power와 Far Beyond Driven에 쓰였다."
+  },
+  "digitech-whammy": {
+   "name": "DigiTech Whammy WH-1",
+   "cat": "pedal",
+   "color": "#c8102e",
+   "maker": "DigiTech · 1989~",
+   "desc": "익스프레션 페달로 음정을 실시간으로 올리고 내리는 빨간색 피치 시프터다."
+  },
+  "ibanez-jem": {
+   "name": "Ibanez JEM",
+   "cat": "guitar",
+   "color": "#f5f5f5",
+   "maker": "Ibanez · 1987~",
+   "desc": "스티브 바이와 함께 개발한 슈퍼스트랫으로, 손잡이 모양으로 뚫린 '몽키 그립'이 특징이다."
+  },
+  "ibanez-universe": {
+   "name": "Ibanez Universe",
+   "cat": "guitar",
+   "color": "#7a3fa0",
+   "maker": "Ibanez · 1990~",
+   "desc": "스티브 바이와 개발한 양산형 7현 일렉트릭 기타다."
+  },
+  "vai-evo": {
+   "name": "Ibanez JEM \"EVO\"",
+   "cat": "guitar",
+   "color": "#f5f5f5",
+   "maker": "Ibanez · 1992",
+   "desc": "스티브 바이가 가장 많이 쓰는 흰색 JEM으로, 라이브·스튜디오 작업의 60~70%를 맡는다."
+  },
+  "morley-bad-horsie": {
+   "name": "Morley Bad Horsie Wah",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Morley",
+   "desc": "밟으면 자동으로 켜지는 스티브 바이 시그니처 와우다."
+  },
+  "carvin-legacy-3": {
+   "name": "Carvin VL300 Legacy 3",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Carvin · 2012",
+   "desc": "3채널 스티브 바이 시그니처 헤드로, 원래 Legacy의 성격을 이어받았다."
+  },
+  "fractal-axe-fx-ii": {
+   "name": "Fractal Audio Axe-Fx II",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Fractal Audio · 2011~",
+   "desc": "앰프 모델링과 이펙트를 처리하는 랙 프로세서다."
+  },
+  "kramer-pacer": {
+   "name": "Kramer Pacer",
+   "cat": "guitar",
+   "color": "#2b2b2b",
+   "maker": "Kramer · 1980년대",
+   "desc": "80년대 크레이머의 슈퍼스트랫 모델이다."
+  },
+  "chandler-tube-driver": {
+   "name": "Chandler Tube Driver",
+   "cat": "pedal",
+   "color": "#5a5a5a",
+   "maker": "Chandler",
+   "desc": "진공관을 넣은 오버드라이브 페달이다."
+  },
+  "marshall-1968-mv": {
+   "name": "Marshall 1968 head (master-volume mod)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1968",
+   "desc": "마스터 볼륨을 추가하는 개조를 한 1968년산 마샬 헤드다."
+  },
+  "boss-sd-1": {
+   "name": "Boss SD-1 Super OverDrive",
+   "cat": "pedal",
+   "color": "#f2d300",
+   "maker": "Boss · 1981~",
+   "desc": "비대칭 클리핑을 쓰는 노란색 오버드라이브다."
+  },
+  "roland-jc-120": {
+   "name": "Roland JC-120 Jazz Chorus",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Roland · 1975~",
+   "desc": "스테레오 코러스를 내장한 120W 트랜지스터 콤보로, 맑은 클린 톤으로 유명하다."
+  },
+  "eventide-h949": {
+   "name": "Eventide H949 Harmonizer",
+   "cat": "rack",
+   "color": "#2a2a2a",
+   "maker": "Eventide · 1977~",
+   "desc": "초기 디지털 피치 시프터·하모나이저 랙이다."
+  },
+  "ibanez-js": {
+   "name": "Ibanez JS (Joe Satriani)",
+   "cat": "guitar",
+   "color": "#b3001b",
+   "maker": "Ibanez · 1990~",
+   "desc": "새트리아니 시그니처 기타로, 둥근 뒷면 바디와 험버커 두 개가 특징이다."
+  },
+  "peavey-jsx": {
+   "name": "Peavey JSX",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Peavey · 2005~",
+   "desc": "새트리아니 시그니처 3채널 진공관 헤드다."
+  },
+  "fender-stratocaster": {
+   "name": "Fender Stratocaster",
+   "cat": "guitar",
+   "color": "#e8e0d0",
+   "maker": "Fender",
+   "desc": "싱글코일 세 개와 트레몰로를 갖춘 펜더의 대표 기타다."
+  },
+  "dod-250": {
+   "name": "DOD Overdrive Preamp 250",
+   "cat": "pedal",
+   "color": "#f2c200",
+   "maker": "DOD · 1970년대 후반~",
+   "desc": "노브 두 개짜리 오버드라이브로, 잉베이가 1978년부터 썼다."
+  },
+  "marshall-jmp-50": {
+   "name": "Marshall JMP 50W head",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1970년대",
+   "desc": "70년대 마샬 50W 진공관 헤드다."
+  },
+  "fender-yjm-strat": {
+   "name": "Fender Yngwie Malmsteen Stratocaster",
+   "cat": "guitar",
+   "color": "#f5f5f0",
+   "maker": "Fender",
+   "desc": "프렛 사이를 깎아 낸 스캘럽 지판과 큰 헤드스톡의 잉베이 시그니처 스트랫이다."
+  },
+  "dod-yjm308": {
+   "name": "DOD YJM308 Preamp Overdrive",
+   "cat": "pedal",
+   "color": "#f2c200",
+   "maker": "DOD",
+   "desc": "DOD 250을 바탕으로 한 잉베이 시그니처 오버드라이브다."
+  },
+  "marshall-yjm100": {
+   "name": "Marshall YJM100",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 2011~",
+   "desc": "잉베이 시그니처 헤드로, 50W와 100W로 전환할 수 있다."
+  },
+  "boss-ns-2": {
+   "name": "Boss NS-2 Noise Suppressor",
+   "cat": "pedal",
+   "color": "#f5f5f5",
+   "maker": "Boss",
+   "desc": "노이즈 게이트 페달이다."
+  },
+  "boss-ce-5": {
+   "name": "Boss CE-5 Chorus Ensemble",
+   "cat": "pedal",
+   "color": "#5bc2e7",
+   "maker": "Boss",
+   "desc": "하늘색 스테레오 코러스 페달이다."
+  },
+  "gibson-explorer-1976": {
+   "name": "Gibson Explorer (1976)",
+   "cat": "guitar",
+   "color": "#e9dcc0",
+   "maker": "Gibson · 1976",
+   "desc": "디 엣지가 1978년 미국에서 산 내추럴 마감 익스플로러로, U2 초기 사운드의 상징이다."
+  },
+  "ehx-memory-man": {
+   "name": "Electro-Harmonix Deluxe Memory Man",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Electro-Harmonix · 1970년대~",
+   "desc": "코러스·비브라토 기능이 있는 아날로그 딜레이다."
+  },
+  "vox-ac30": {
+   "name": "Vox AC30",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Vox · 1958~",
+   "desc": "EL84 진공관 4개를 쓰는 30W 2x12 콤보로, 영국 록의 대표 앰프다."
+  },
+  "korg-sdd-3000": {
+   "name": "Korg SDD-3000",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Korg · 1982~",
+   "desc": "디지털 딜레이 랙으로, 프리앰프 단의 색깔 때문에 디 엣지가 오랫동안 써 왔다."
+  },
+  "ibanez-ts9": {
+   "name": "Ibanez TS9 Tube Screamer",
+   "cat": "pedal",
+   "color": "#2e8b57",
+   "maker": "Ibanez · 1982~",
+   "desc": "TS808의 후속인 초록색 오버드라이브다."
+  },
+  "fender-telecaster-plus": {
+   "name": "Fender Telecaster Plus",
+   "cat": "guitar",
+   "color": "#7a4a1f",
+   "maker": "Fender · 1990년대",
+   "desc": "레이스 센서 픽업을 단 텔레캐스터로, 조니 그린우드가 25년 가까이 주력으로 썼다."
+  },
+  "marshall-shredmaster": {
+   "name": "Marshall ShredMaster",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1991~",
+   "desc": "마샬이 만든 하이게인 디스토션 페달이다."
+  },
+  "fender-eighty-five": {
+   "name": "Fender Eighty-Five",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Fender · 1988",
+   "desc": "80년대 펜더의 솔리드스테이트 콤보로, 조니 그린우드의 초기 디스토션 앰프였다."
+  },
+  "roland-re-201": {
+   "name": "Roland RE-201 Space Echo",
+   "cat": "other",
+   "color": "#2b2b2b",
+   "maker": "Roland · 1974~",
+   "desc": "테이프 에코와 스프링 리버브를 결합한 장비다."
+  },
+  "fender-starcaster": {
+   "name": "Fender Starcaster",
+   "cat": "guitar",
+   "color": "#3b2a1a",
+   "maker": "Fender · 1970년대",
+   "desc": "70년대 펜더의 세미 할로우 바디 기타다."
+  },
+  "arm-the-homeless": {
+   "name": "\"Arm the Homeless\" custom guitar",
+   "cat": "guitar",
+   "color": "#2b4c7e",
+   "maker": "커스텀 제작 · 1986",
+   "desc": "톰 모렐로가 1986년부터 쓴 슈퍼스트랫으로, 원래 부품 중 남은 것은 바디뿐이다. EMG 픽업과 Ibanez Edge 트레몰로를 달았다."
+  },
+  "marshall-jcm800-2205": {
+   "name": "Marshall JCM800 2205",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1980년대",
+   "desc": "2채널 50W 헤드로, 톰 모렐로는 부스트 채널만 쓴다."
+  },
+  "peavey-412": {
+   "name": "Peavey 4x12 (1987)",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "Peavey · 1987",
+   "desc": "Celestion G12K-85 스피커를 단 1987년산 피비 캐비닛이다."
+  },
+  "boss-dd-3": {
+   "name": "Boss DD-3 Digital Delay",
+   "cat": "pedal",
+   "color": "#f5f5f5",
+   "maker": "Boss · 1986~",
+   "desc": "흰색 디지털 딜레이 페달이다."
+  },
+  "morello-sendero-luminoso": {
+   "name": "Fender Telecaster \"Sendero Luminoso\" (1982)",
+   "cat": "guitar",
+   "color": "#e8e0d0",
+   "maker": "Fender · 1982",
+   "desc": "스티커만 붙인 순정 1982년 텔레캐스터다."
+  },
+  "fender-jazzmaster": {
+   "name": "Fender Jazzmaster",
+   "cat": "guitar",
+   "color": "#c46a2b",
+   "maker": "Fender · 1958~",
+   "desc": "오프셋 바디와 플로팅 트레몰로를 갖춘 펜더 기타로, 얼터너티브·슈게이즈 기타리스트들이 즐겨 쓴다."
+  },
+  "yamaha-spx90": {
+   "name": "Yamaha SPX90",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Yamaha · 1985~",
+   "desc": "디지털 멀티 이펙트 랙으로, 케빈 실즈는 리버스 리버브 프로그램을 썼다."
+  },
+  "alesis-midiverb-ii": {
+   "name": "Alesis Midiverb II",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Alesis · 1986~",
+   "desc": "저가형 디지털 리버브 랙이다."
+  },
+  "ada-mp-1": {
+   "name": "ADA MP-1",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "ADA · 1987~",
+   "desc": "MIDI로 제어하는 진공관 기타 프리앰프 랙이다."
+  },
+  "marshall-super-bass": {
+   "name": "Marshall Super Bass",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1960~70년대",
+   "desc": "원래 베이스용으로 만든 100W 마샬 헤드로, 기타리스트들도 많이 썼다."
+  },
+  "victoria-80212": {
+   "name": "Victoria 80212",
+   "cat": "amp",
+   "color": "#d9c38f",
+   "maker": "Victoria",
+   "desc": "50년대 펜더 트위드 트윈을 복제한 2x12 콤보다."
+  },
+  "mxr-phase-100": {
+   "name": "MXR Phase 100",
+   "cat": "pedal",
+   "color": "#8a8a8a",
+   "maker": "MXR",
+   "desc": "4개 프리셋을 고를 수 있는 10단 페이저다."
+  },
+  "airline-jb-hutto": {
+   "name": "Airline \"JB Hutto\" Res-O-Glas (1964)",
+   "cat": "guitar",
+   "color": "#c8102e",
+   "maker": "Valco/Airline · 1964",
+   "desc": "유리섬유 바디의 빨간 빈티지 기타로, 화이트 스트라입스 시절 잭 화이트의 상징이다."
+  },
+  "silvertone-1485": {
+   "name": "Silvertone 1485",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Sears/Silvertone · 1960년대",
+   "desc": "10인치 스피커 6개 캐비닛과 함께 쓰는 시어스 백화점 브랜드 진공관 앰프다."
+  },
+  "gretsch-copper-triple-jet": {
+   "name": "Gretsch \"Copper Triple Jet\"",
+   "cat": "guitar",
+   "color": "#b87333",
+   "maker": "랜디 파슨스 제작",
+   "desc": "랜디 파슨스가 잭 화이트를 위해 만든 구리색 기타로, MXR Micro Amp를 내장했다. 구리 프렛은 한 공연 만에 닳아 잠깐만 썼다."
+  },
+  "fender-telecaster-1969-bigsby": {
+   "name": "Fender Telecaster (1969, Bigsby)",
+   "cat": "guitar",
+   "color": "#e8e0d0",
+   "maker": "Fender · 1969",
+   "desc": "빅스비 트레몰로를 단 1969년형 텔레캐스터로, Icky Thump 녹음에 쓰였다."
+  },
+  "rickenbacker-330": {
+   "name": "Rickenbacker 330",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "Rickenbacker",
+   "desc": "세미 할로우 바디의 리켄배커 기타로, 조니 마는 1983년형 제트글로를 주로 썼다."
+  },
+  "porter-telecaster-1954": {
+   "name": "Fender Telecaster (1954, John Porter's)",
+   "cat": "guitar",
+   "color": "#e3c48d",
+   "maker": "Fender · 1954",
+   "desc": "프로듀서 존 포터 소유의 텔레캐스터로, 스미스의 여러 녹음에 쓰였다."
+  },
+  "fender-deluxe-reverb": {
+   "name": "Fender Deluxe Reverb (1965)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Fender · 1965",
+   "desc": "22W 블랙페이스 1x12 콤보다."
+  },
+  "fender-hot-rod-deville": {
+   "name": "Fender Hot Rod DeVille 410 III",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Fender",
+   "desc": "10인치 스피커 4개를 단 60W 진공관 콤보다."
+  },
+  "proco-turbo-rat": {
+   "name": "ProCo Turbo Rat",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "ProCo",
+   "desc": "RAT 디스토션의 출력을 높인 버전이다."
+  },
+  "gl-rampage-blue-dress": {
+   "name": "G&L Rampage \"Blue Dress\"",
+   "cat": "guitar",
+   "color": "#f2efe6",
+   "maker": "G&L · 1984",
+   "desc": "제리 캔트렐이 1984년에 산 험버커 하나짜리 G&L Rampage로, 이후 시그니처 모델이 나왔다."
+  },
+  "bogner-fish": {
+   "name": "Bogner Fish",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Bogner · 1990년대 초",
+   "desc": "4채널 진공관 기타 프리앰프 랙이다."
+  },
+  "bogner-head": {
+   "name": "Bogner head (model unspecified)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Bogner",
+   "desc": "보그너 진공관 헤드다. 투어에서 쓴 정확한 모델은 확인되지 않았다."
+  },
+  "friedman-marsha": {
+   "name": "Friedman Marsha",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Friedman",
+   "desc": "데이브 프리드먼이 만든 마샬 계열 개조 헤드다."
+  },
+  "manson-bellamy": {
+   "name": "Manson custom (Matt Bellamy)",
+   "cat": "guitar",
+   "color": "#c0c0c0",
+   "maker": "Manson Guitar Works",
+   "desc": "퍼즈 회로, 페이저, MIDI X-Y 패드 등을 내장한 벨라미의 맞춤 제작 기타들이다."
+  },
+  "line6-dl4": {
+   "name": "Line 6 DL4",
+   "cat": "pedal",
+   "color": "#2e8b57",
+   "maker": "Line 6 · 1999~",
+   "desc": "여러 딜레이 모델과 루퍼를 갖춘 초록색 딜레이 페달이다."
+  },
+  "marshall-jcm2000-dsl100": {
+   "name": "Marshall JCM2000 DSL100",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1997~",
+   "desc": "2채널 100W 진공관 헤드다."
+  },
+  "diezel-vh4": {
+   "name": "Diezel VH4",
+   "cat": "amp",
+   "color": "#1f4fa3",
+   "maker": "Diezel · 1994~",
+   "desc": "독일 디젤의 4채널 하이게인 진공관 헤드다."
+  },
+  "zvex-fuzz-factory": {
+   "name": "Z.Vex Fuzz Factory",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "Z.Vex · 1995~",
+   "desc": "게이트·스태빌리티 조절로 발진음까지 낼 수 있는 게르마늄 퍼즈다."
+  },
+  "korg-kaoss-pad-kp2": {
+   "name": "Korg Kaoss Pad KP2",
+   "cat": "other",
+   "color": "#1a1a1a",
+   "maker": "Korg · 2002~",
+   "desc": "X-Y 터치패드로 이펙트를 조작하는 장비다."
+  },
+  "marshall-1959hw": {
+   "name": "Marshall 1959HW",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 2005~",
+   "desc": "1959 Super Lead를 핸드와이어로 재현한 100W 헤드다."
+  },
+  "ampeg-v4b": {
+   "name": "Ampeg V-4B",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Ampeg · 1970년대",
+   "desc": "70년대 앰페그의 100W 진공관 베이스 헤드다."
+  },
+  "ampeg-vt-40": {
+   "name": "Ampeg VT-40",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Ampeg · 1970년대",
+   "desc": "10인치 스피커 4개의 진공관 콤보로, 조시 옴의 첫 앰프다."
+  },
+  "ampeg-vt-22": {
+   "name": "Ampeg VT-22",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Ampeg · 1970년대",
+   "desc": "12인치 스피커 2개의 진공관 콤보다."
+  },
+  "peavey-standard-260": {
+   "name": "Peavey Standard 260",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Peavey · 1970년대",
+   "desc": "70년대 피비의 솔리드스테이트 헤드다."
+  },
+  "maton-bb1200jh": {
+   "name": "Maton BB1200JH",
+   "cat": "guitar",
+   "color": "#8b1a1a",
+   "maker": "Maton (호주)",
+   "desc": "조시 옴 시그니처 세미 할로우 기타다."
+  },
+  "ibanez-jpm": {
+   "name": "Ibanez JPM",
+   "cat": "guitar",
+   "color": "#6a3fa0",
+   "maker": "Ibanez · 1990년대 초",
+   "desc": "존 페트루치의 첫 아이바니즈 시그니처 기타로, 화려한 그래픽 마감으로 알려져 있다."
+  },
+  "mesa-quad-preamp": {
+   "name": "Mesa/Boogie Quad Preamp",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie",
+   "desc": "Mark 시리즈 회로를 기반으로 한 랙 프리앰프다."
+  },
+  "mesa-290": {
+   "name": "Mesa/Boogie Simul-Class 2:Ninety",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie",
+   "desc": "스테레오 진공관 파워앰프 랙이다."
+  },
+  "mesa-triaxis": {
+   "name": "Mesa/Boogie TriAxis",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie · 1991~",
+   "desc": "MIDI로 제어하는 진공관 프리앰프 랙으로, Mark IIC+ 모드 등을 담았다."
+  },
+  "musicman-jp11": {
+   "name": "Ernie Ball Music Man JP11",
+   "cat": "guitar",
+   "color": "#2b2b2b",
+   "maker": "Ernie Ball Music Man · 2011",
+   "desc": "페트루치 시그니처 기타로, 피에조 브리지와 DiMarzio 시그니처 픽업을 달았다."
+  },
+  "mesa-mark-v": {
+   "name": "Mesa/Boogie Mark V",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Mesa/Boogie · 2009~",
+   "desc": "3채널에 채널마다 여러 모드를 둔 Mark 시리즈 헤드다."
+  },
+  "epiphone-les-paul-standard": {
+   "name": "Epiphone Les Paul Standard (1992)",
+   "cat": "guitar",
+   "color": "#7a1f1f",
+   "maker": "Epiphone · 1992",
+   "desc": "노엘 갤러거가 데뷔 앨범 무렵 쓴 저가형 레스폴이다."
+  },
+  "marshall-valvestate-8080": {
+   "name": "Marshall Valvestate 8080",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1990년대",
+   "desc": "진공관 프리앰프와 솔리드스테이트 파워앰프를 섞은 80W 콤보다."
+  },
+  "wem-dominator": {
+   "name": "WEM Dominator Mk III",
+   "cat": "amp",
+   "color": "#2a2a2a",
+   "maker": "WEM (영국)",
+   "desc": "영국 WEM의 15W 소형 콤보다."
+  },
+  "marshall-bluesbreaker": {
+   "name": "Marshall 1962 Bluesbreaker",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall",
+   "desc": "2x12 진공관 콤보로, 60년대 클랩튼의 앰프를 재현한 모델이다."
+  },
+  "epiphone-sheraton-union-jack": {
+   "name": "Epiphone Sheraton (Union Jack)",
+   "cat": "guitar",
+   "color": "#1d3f8f",
+   "maker": "Epiphone · 1993",
+   "desc": "영국 국기 무늬를 칠한 세미 할로우 기타다."
+  },
+  "sib-echodrive": {
+   "name": "SIB Echodrive",
+   "cat": "pedal",
+   "color": "#8a8a8a",
+   "maker": "SIB",
+   "desc": "진공관 프리앰프와 딜레이를 결합한 페달로, 노엘은 딜레이 없이 프리앰프 게인만 썼다."
+  },
+  "marshall-jcm900": {
+   "name": "Marshall JCM900",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Marshall · 1990~",
+   "desc": "90년대 마샬의 2채널 진공관 헤드다."
+  },
+  "orange-or120": {
+   "name": "Orange OR120",
+   "cat": "amp",
+   "color": "#f47a20",
+   "maker": "Orange (영국)",
+   "desc": "오렌지색 토렉스의 120W 진공관 헤드다."
+  },
+  "gibson-les-paul-custom-silverburst": {
+   "name": "Gibson Les Paul Custom Silverburst",
+   "cat": "guitar",
+   "color": "#a9a9a9",
+   "maker": "Gibson · 1979",
+   "desc": "가장자리가 검고 가운데가 은색인 실버버스트 마감의 레스폴 커스텀이다."
+  },
+  "mxr-micro-amp": {
+   "name": "MXR Micro Amp",
+   "cat": "pedal",
+   "color": "#f2efe6",
+   "maker": "MXR",
+   "desc": "깨끗하게 신호를 키우는 클린 부스트 페달이다."
+  },
+  "bogner-uberschall": {
+   "name": "Bogner Überschall",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Bogner",
+   "desc": "저음이 두꺼운 하이게인 진공관 헤드다."
+  },
+  "rivera-knucklehead": {
+   "name": "Rivera Knucklehead",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "Rivera",
+   "desc": "리베라의 하이게인 진공관 헤드다."
+  }
+ }
+}

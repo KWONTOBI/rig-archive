@@ -1,0 +1,28 @@
+module.exports=[
+{id:"lim-dong-chang-piatgo",artist:null,artistName:"Lim Dong-chang",artistKo:"임동창",nick:"피앗고(Piatgo)",cat:"keys",
+ base:{maker:null,model:"피아노 (제작사·모델 미공개)",year:null,note:"자료는 '기존의 피아노를 개조했다'고도, '특별히 고안된 액션을 단 새로운 피아노'라고도 적는다. 바탕이 된 피아노의 제작사는 확인되지 않았다."},
+ mods:[{type:"hardware",what:"해머에 씌운 양모(펠트) 부분을 거친 면으로 바꾸고, 해머에 경화제와 아크릴 혼합제를 발라 양금처럼 밝은 소리가 나게 했다."},
+  {type:"hardware",what:"새로 고안한 액션을 달았다."}],
+ by:"피아노 제작자 서상종 (임동창의 아이디어)",when:"2012",approx:false,
+ why:"국악, 특히 정악을 피아노로 표현하기 위해서였다. 서상종은 임동창과 함께 17년 전부터 준비해 왔다고 말했다.",
+ used:"2012년 7월 21일 '피앗고로 듣는 중광지곡' 콘서트에서 처음 연주했다. 이후 풍류축제 등 임동창의 공연에 썼다.",
+ fate:null,
+ result:"정악용 '임동창 피앗고 I'에 이어 민속악용 '임동창 피앗고 II'를 만들었다. 이름은 피아노와 가얏고(가야금)를 합친 말이다.",
+ note:"임동창은 '풍류 피아니스트'로 불리는 작곡가·피아니스트로 명단에는 없다. 이뉴스투데이 기사는 피앗고를 '특별히 고안된 액션을 장착한 새로운 피아노'라고 적어, 개조품인지 새로 만든 악기인지 자료마다 표현이 다르다.",
+ sources:[
+  {title:"[리얼인터뷰-임동창·서상종] “양금 소리와 같은 피앗고, 우리 정악 연주에 최고” - 천지일보, 2012-08-20",url:"http://www.newscj.com/news/articleView.html?idxno=145239"},
+  {title:"EBS 신사옥 건립기념 ‘2017 풍류 그리고 한류’ 개최 - 고양신문, 2017-09-28",url:"http://www.mygoyang.com/news/articleView.html?idxno=44021"},
+  {title:"임동창 사랑방 풍류학교, 토크·콘서트 개최 - 천지일보, 2016-05-09",url:"http://www.newscj.com/news/articleView.html?idxno=348841"},
+  {title:"전북 완주에서 임동창 '풍류콘서트' 열려 - 이뉴스투데이, 2022-08-30",url:"http://www.enewstoday.co.kr/news/articleView.html?idxno=1594577"}]},
+{id:"shin-joong-hyun-fender-gayageum",artist:"shin-joong-hyun",artistName:"Shin Joong-hyun",artistKo:"신중현",nick:null,cat:"guitar",
+ base:{maker:"Fender",model:"일렉트릭 기타 (모델명 미공개)",year:null,note:null},
+ mods:[{type:"other",what:"가야금의 부품을 펜더 일렉트릭 기타에 손수 결합해, 가야금 같은 농현(비브라토)을 낼 수 있게 했다."}],
+ by:"신중현 측",when:null,approx:false,
+ why:"기사에 따르면 비브라토를 한국식으로 내기 위해서였다.",
+ used:"2018년 코리아타임스 인터뷰 당시 자신의 옛 곡을 다시 녹음(리마스터)하는 데 쓰고 있었다.",
+ fate:null,
+ result:null,
+ note:"부산일보 연재(2016)는 신중현이 1982년 10월 대전 호텔 쇼 무대에서 '전기기타를 가야금과 같이 개조해' 가야금 같은 연주를 보여 줬다고 적는다. 이것이 2018년 기사의 펜더 기타와 같은 악기인지는 확인되지 않는다. 코리아타임스는 이 기타를 그의 'new prize instrument'라고 불렀고, 신중현은 '펜더가 내 것 같은 개조 기타를 만들면 요즘 밴드들이 한국 록의 새 세대를 열 수 있을 것'이라고 말했다. 2009년 펜더 커스텀샵 트리뷰트 스트라토캐스터(새로 만든 악기)와는 별개다.",
+ sources:[{title:"[YONGSAN LEGACY] Korean rock legend's rocky start in 1950s Yongsan Garrison - The Korea Times, 2018-05-16",url:"https://www.koreatimes.co.kr/southkorea/politics/20180516/yongsan-legacy-korean-rock-legends-rocky-start-in-1950s-yongsan-garrison"},
+  {title:"[대중음악가 열전] 18. 신중현 - 부산일보, 2016-07-14",url:"https://www.busan.com/view/busan/view.php?code=20160715000002"}]}
+];

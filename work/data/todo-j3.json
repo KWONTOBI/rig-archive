@@ -1,0 +1,246 @@
+{
+ "part": "mixed",
+ "country": "jp",
+ "artists": [
+  {
+   "name": "Kenichi Tahara",
+   "ja": "田原健一",
+   "part": "guitar",
+   "band": "Mr.Children",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Keisuke Nakagawa",
+   "ja": "中川敬輔",
+   "part": "bass",
+   "band": "Mr.Children",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Daita",
+   "ja": "DAITA",
+   "part": "guitar",
+   "band": "SIAM SHADE",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kenichi Asai",
+   "ja": "浅井健一",
+   "part": "guitar",
+   "band": "BLANKEY JET CITY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Toshiyuki Terui",
+   "ja": "照井利幸",
+   "part": "bass",
+   "band": "BLANKEY JET CITY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tatsuya Nakamura",
+   "ja": "中村達也",
+   "part": "drums",
+   "band": "BLANKEY JET CITY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Futoshi Abe",
+   "ja": "アベフトシ",
+   "part": "guitar",
+   "band": "THEE MICHELLE GUN ELEPHANT",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Koji Ueno",
+   "ja": "ウエノコウジ",
+   "part": "bass",
+   "band": "THEE MICHELLE GUN ELEPHANT",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kazuyuki Kuhara",
+   "ja": "クハラカズユキ",
+   "part": "drums",
+   "band": "THEE MICHELLE GUN ELEPHANT",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hisako Tabuchi",
+   "ja": "田渕ひさ子",
+   "part": "guitar",
+   "band": "NUMBER GIRL",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kentaro Nakao",
+   "ja": "中尾憲太郎",
+   "part": "bass",
+   "band": "NUMBER GIRL",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ahito Inazawa",
+   "ja": "アヒト・イナザワ",
+   "part": "drums",
+   "band": "NUMBER GIRL",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ken Yokoyama",
+   "ja": "横山健",
+   "part": "guitar",
+   "band": "Hi-STANDARD",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akihiro Namba",
+   "ja": "難波章浩",
+   "part": "bass",
+   "band": "Hi-STANDARD",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Wata",
+   "ja": "Wata",
+   "part": "guitar",
+   "band": "Boris",
+   "era": "1990s",
+   "source": "Rolling Stone 250 Greatest Guitarists #92"
+  },
+  {
+   "name": "Keigo Oyamada",
+   "ja": "小山田圭吾",
+   "part": "guitar",
+   "band": "Cornelius",
+   "era": "1990s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Kaoru",
+   "ja": "薫",
+   "part": "guitar",
+   "band": "DIR EN GREY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Die",
+   "ja": "Die",
+   "part": "guitar",
+   "band": "DIR EN GREY",
+   "era": "1990s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ryo Okumoto",
+   "ja": "奥本亮",
+   "part": "keys",
+   "band": "Spock's Beard",
+   "era": "1990s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Ikuo",
+   "ja": "IKUO",
+   "part": "bass",
+   "band": "BULL ZEICHEN 88 / セッション",
+   "era": "2000s",
+   "source": "famous session player"
+  },
+  {
+   "name": "Seiji Kameda",
+   "ja": "亀田誠治",
+   "part": "bass",
+   "band": "東京事変",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ryosuke Nagaoka",
+   "ja": "長岡亮介 (浮雲)",
+   "part": "guitar",
+   "band": "東京事変 / ペトロールズ",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ichiyo Izawa",
+   "ja": "伊澤一葉",
+   "part": "keys",
+   "band": "東京事変 / the HIATUS",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Miyavi",
+   "ja": "MIYAVI",
+   "part": "guitar",
+   "band": "ソロ",
+   "era": "2000s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Syu",
+   "ja": "SYU",
+   "part": "guitar",
+   "band": "GALNERYUS",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kotaro Oshio",
+   "ja": "押尾コータロー",
+   "part": "guitar",
+   "band": "ソロ",
+   "era": "2000s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Hiromi Uehara",
+   "ja": "上原ひろみ",
+   "part": "keys",
+   "band": "ソロ",
+   "era": "2000s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Shinichi Ubukata",
+   "ja": "生形真一",
+   "part": "guitar",
+   "band": "ELLEGARDEN / Nothing's Carved In Stone",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hiroaki Masukawa",
+   "ja": "増川弘明",
+   "part": "guitar",
+   "band": "BUMP OF CHICKEN",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yoshifumi Naoi",
+   "ja": "直井由文",
+   "part": "bass",
+   "band": "BUMP OF CHICKEN",
+   "era": "2000s",
+   "source": "famous band"
+  }
+ ]
+}

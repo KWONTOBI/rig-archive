@@ -1,0 +1,2584 @@
+{
+ "artists": [
+  {
+   "id": "gary-moore",
+   "name": "Gary Moore",
+   "ko": "게리 무어",
+   "alias": [
+    "gary moore",
+    "무어",
+    "thin lizzy",
+    "씬 리지",
+    "skid row",
+    "스키드 로우",
+    "colosseum ii",
+    "콜로세움 ii",
+    "g-force",
+    "bbm"
+   ],
+   "role": "기타 · 스키드 로우, 씬 리지, 콜로세움 II, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "북아일랜드 출신으로 씬 리지와 솔로 활동을 거치며 하드록과 블루스를 오간 기타리스트다.",
+   "eras": [
+    {
+     "title": "Back on the Streets",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "",
+     "note": "피터 그린에게서 넘겨받은 1959년형 레스폴 ‘그리니’가 그의 대표 기타로, 「Parisienne Walkways」가 이 앨범에 실렸다. 이 앨범의 앰프는 따로 기록되지 않았다.",
+     "chain": [
+      "green-greeny"
+     ],
+     "other": []
+    },
+    {
+     "title": "Thin Lizzy live",
+     "kind": "live",
+     "from": 1978,
+     "to": 1978,
+     "where": "호주 시드니 오페라 하우스, 1978년",
+     "note": "씬 리지 공연에서 깁슨 멜로디 메이커를 쳤다. 픽업을 디마지오 슈퍼 디스토션으로 바꿨다는 말이 있으나 확인되지 않았다.",
+     "chain": [
+      "gibson-melody-maker"
+     ],
+     "other": []
+    },
+    {
+     "title": "Corridors of Power",
+     "kind": "studio",
+     "from": 1982,
+     "to": 1984,
+     "where": "",
+     "note": "토미 스틸이 갖고 있던 1961년형 피에스타 레드 스트랫을 이 앨범과 「Victims of the Future」(1984)에 썼다. 보스 DS-1은 1980년대에 쓴 페달로 기록돼 있으나 이 앨범 개별 증언은 아니다.",
+     "chain": [
+      "moore-fiesta-red-strat"
+     ],
+     "other": [
+      "ds1"
+     ]
+    },
+    {
+     "title": "Still Got the Blues",
+     "kind": "studio",
+     "from": 1990,
+     "to": 1990,
+     "where": "",
+     "note": "1989년에 산 1959년형 레스폴 ‘스트라이프’와 솔다노 SLO-100을 썼다. 마샬 거버너는 타이틀곡에서 가장 두드러지게 쓰였고, 앨범 뒷면 사진에도 보인다.",
+     "chain": [
+      "moore-stripe-lp",
+      "marshall-guvnor",
+      "soldano-slo-100"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gary Moore – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gary_Moore"
+    },
+    {
+     "title": "Gary Moore Gear – Equipboard",
+     "url": "https://equipboard.com/pros/gary-moore"
+    }
+   ]
+  },
+  {
+   "id": "michael-schenker",
+   "name": "Michael Schenker",
+   "ko": "마이클 쉥커",
+   "alias": [
+    "michael schenker",
+    "쉥커",
+    "ufo",
+    "유에프오",
+    "scorpions",
+    "스콜피온스",
+    "msg",
+    "michael schenker group",
+    "마이클 쉥커 그룹",
+    "temple of rock"
+   ],
+   "role": "기타 · 스콜피온스, UFO, 마이클 쉥커 그룹",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "독일 출신으로 UFO와 마이클 쉥커 그룹에서 플라잉 V와 반쯤 밟은 와우 톤으로 알려진 기타리스트다.",
+   "eras": [
+    {
+     "title": "Lights Out",
+     "kind": "studio",
+     "from": 1977,
+     "to": 1977,
+     "where": "",
+     "note": "UFO 시절 주력은 깁슨 플라잉 V였고, 이 앨범 상당 부분에서 피그노스 앰프를 실험적으로 썼다는 기록이 있다.",
+     "chain": [
+      "gibson-flying-v",
+      "pignose-7-100"
+     ],
+     "other": []
+    },
+    {
+     "title": "Strangers in the Night",
+     "kind": "live",
+     "from": 1978,
+     "to": 1979,
+     "where": "1978년 UFO 미국 투어 녹음, 1979년 발매",
+     "note": "플라잉 V를 반쯤 밟아 고정한 와우 페달을 거쳐 마샬 앰프로 연주했고, 「Rock Bottom」에서 그 톤이 두드러진다. 와우 기종은 특정되지 않았고, 50W 마샬(1987)은 UFO 시절과 연결된 기록이다.",
+     "chain": [
+      "gibson-flying-v",
+      "generic-wah-pedal",
+      "marshall-1987"
+     ],
+     "other": []
+    },
+    {
+     "title": "Temple of Rock Tour",
+     "kind": "live",
+     "from": 2015,
+     "to": 2015,
+     "where": "",
+     "note": "2004년부터 딘의 시그니처 V로 바꿨고, 2015년 템플 오브 록 투어에서는 75대 한정 딘 USA 10주년 기념 V를 쳤다.",
+     "chain": [
+      "dean-schenker-v"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Michael Schenker – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Michael_Schenker"
+    },
+    {
+     "title": "Michael Schenker Gear – Equipboard",
+     "url": "https://equipboard.com/pros/michael-schenker"
+    }
+   ]
+  },
+  {
+   "id": "uli-jon-roth",
+   "name": "Uli Jon Roth",
+   "ko": "울리 존 로트",
+   "alias": [
+    "uli jon roth",
+    "uli roth",
+    "울리 로스",
+    "울리 존 로스",
+    "scorpions",
+    "스콜피온스",
+    "electric sun",
+    "일렉트릭 선",
+    "sky guitar",
+    "스카이 기타"
+   ],
+   "role": "기타 · 스콜피온스, 일렉트릭 선, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1970년대 스콜피온스의 리드 기타를 맡은 뒤 일렉트릭 선과 솔로로 활동하며 프렛을 늘린 ‘스카이 기타’를 만든 독일 기타리스트다.",
+   "eras": [
+    {
+     "title": "In Trance",
+     "kind": "studio",
+     "from": 1975,
+     "to": 1977,
+     "where": "",
+     "note": "CBS 시기 펜더 스트랫이 스콜피온스 시절 주력이었다. 로트는 100W 마샬 슈퍼 리드 트레몰로를 스콜피온스와 일렉트릭 선 앨범에 썼다고 말했다.",
+     "chain": [
+      "fender-stratocaster",
+      "marshall-1959t"
+     ],
+     "other": []
+    },
+    {
+     "title": "Tokyo Tapes",
+     "kind": "live",
+     "from": 1978,
+     "to": 1978,
+     "where": "일본 도쿄, 나카노 선플라자, 1978년 4월",
+     "note": "같은 스트랫(앨범 커버에도 등장)을 썼다. 퍼즈 페이스, 롤랜드 제트 페이저, 일렉트릭 미스트리스, RE-301은 ‘스콜피온스 시절’ 이펙터로 전해지며 이 공연 개별 기록은 아니다.",
+     "chain": [
+      "fender-stratocaster",
+      "fuzzface",
+      "roland-ap-7",
+      "ehx-electric-mistress",
+      "roland-re-301",
+      "marshall-1959t"
+     ],
+     "other": []
+    },
+    {
+     "title": "Beyond the Astral Skies",
+     "kind": "studio",
+     "from": 1985,
+     "to": 1985,
+     "where": "",
+     "note": "루시어 안드레아스 데메트리우에게 주문한 첫 스카이 기타(30프렛)로 녹음했다.",
+     "chain": [
+      "roth-sky-guitar"
+     ],
+     "other": []
+    },
+    {
+     "title": "Under a Dark Sky",
+     "kind": "studio",
+     "from": 2008,
+     "to": 2008,
+     "where": "",
+     "note": "연주곡 「Benediction」에서 바이브스웨어 기타 레조네이터(서스테이너)로 무한 서스테인을 냈다.",
+     "chain": [
+      "roth-sky-guitar",
+      "vibesware-guitar-resonator"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Uli Jon Roth – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Uli_Jon_Roth"
+    },
+    {
+     "title": "Uli Jon Roth Gear – Equipboard",
+     "url": "https://equipboard.com/pros/uli-jon-roth"
+    }
+   ]
+  },
+  {
+   "id": "george-lynch",
+   "name": "George Lynch",
+   "ko": "조지 린치",
+   "alias": [
+    "george lynch",
+    "린치",
+    "dokken",
+    "도켄",
+    "lynch mob",
+    "린치 몹",
+    "mr. scary",
+    "미스터 스케어리",
+    "kxm"
+   ],
+   "role": "기타 · 도켄, 린치 몹",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "도켄과 린치 몹에서 활동한 미국 하드록·헤비메탈 기타리스트로, 타이거 줄무늬 기타로 알려졌다.",
+   "eras": [
+    {
+     "title": "Tooth and Nail",
+     "kind": "studio",
+     "from": 1984,
+     "to": 1984,
+     "where": "",
+     "note": "1986년 이전에는 샤벨·크레이머의 타이거 줄무늬 기타를, 도켄 초기에는 마샬 ‘플렉시’ 헤드를 썼다. 에코플렉스 EP-2는 「Breaking the Chains」 이후 거의 모든 녹음에 쓰였다. 이 앨범 개별 증언은 아니다.",
+     "chain": [
+      "lynch-tiger",
+      "maestro-echoplex-ep2",
+      "marshall"
+     ],
+     "other": []
+    },
+    {
+     "title": "Wicked Sensation",
+     "kind": "studio",
+     "from": 1990,
+     "to": 1990,
+     "where": "",
+     "note": "린치 몹 데뷔작 녹음에 솔다노 SLO-100을 썼다.",
+     "chain": [
+      "soldano-slo-100"
+     ],
+     "other": []
+    },
+    {
+     "title": "REvolution",
+     "kind": "studio",
+     "from": 2003,
+     "to": 2003,
+     "where": "",
+     "note": "솔로는 존 수어가 개조한 JCM800 2203으로, 두 리듬 트랙은 보그너 위버샬과 디젤 VH4로 따로 녹음했다.",
+     "chain": [
+      "marshall-jcm800-2203"
+     ],
+     "other": [
+      "bogner-uberschall",
+      "diezel-vh4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "George Lynch – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/George_Lynch_(musician)"
+    },
+    {
+     "title": "George Lynch Gear – Equipboard",
+     "url": "https://equipboard.com/pros/george-lynch"
+    }
+   ]
+  },
+  {
+   "id": "vivian-campbell",
+   "name": "Vivian Campbell",
+   "ko": "비비안 캠벨",
+   "alias": [
+    "vivian campbell",
+    "viv campbell",
+    "캠벨",
+    "dio",
+    "디오",
+    "def leppard",
+    "데프 레파드",
+    "whitesnake",
+    "화이트스네이크",
+    "last in line",
+    "라스트 인 라인",
+    "sweet savage"
+   ],
+   "role": "기타 · 디오, 화이트스네이크, 데프 레파드, 라스트 인 라인",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "북아일랜드 출신으로 디오의 초기 앨범을 녹음하고 1992년부터 데프 레파드에서 활동하는 기타리스트다.",
+   "eras": [
+    {
+     "title": "Holy Diver",
+     "kind": "studio",
+     "from": 1983,
+     "to": 1983,
+     "where": "",
+     "note": "15살 때 산 와인 레드 레스폴 디럭스(미니 험버커를 디마지오 X2N으로 교체)를 JCM800에 꽂아 녹음했다. X2N으로 바꾼 것도 JCM800을 쓰고 있었기 때문이라고 말했다.",
+     "chain": [
+      "campbell-holy-diver-lp",
+      "marshall-jcm800"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Last in Line Tour",
+     "kind": "live",
+     "from": 1984,
+     "to": 1984,
+     "where": "미국 필라델피아 스펙트럼 등, 1984년",
+     "note": "디오 시절과 화이트스네이크 투어에서 랜달 RG100ES 헤드를 썼다. 1984년 스펙트럼 공연에서는 샤벨 기타를 든 모습이 확인된다.",
+     "chain": [
+      "randall-rg100es"
+     ],
+     "other": []
+    },
+    {
+     "title": "Adrenalize Tour",
+     "kind": "live",
+     "from": 1992,
+     "to": 1993,
+     "where": "영국 런던 웸블리 스타디움(프레디 머큐리 추모 공연, 1992년 4월) 등",
+     "note": "데프 레파드 합류 직후 파란 톰 앤더슨 기타를 많이 썼고, 프레디 머큐리 추모 공연 데뷔 무대도 이 기타로 했다.",
+     "chain": [
+      "tom-anderson-electric"
+     ],
+     "other": []
+    },
+    {
+     "title": "Diamond Star Halos",
+     "kind": "studio",
+     "from": 2022,
+     "to": 2022,
+     "where": "원격 녹음",
+     "note": "필 콜렌의 권유로 Guitar Rig를 써서 집에서 녹음했고, 솔로 대부분에 ENGL 플러그인을 썼다. 1966년형 텔레캐스터가 앨범 곳곳에 쓰였다.",
+     "chain": [
+      "fender-telecaster",
+      "ni-guitar-rig"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Vivian Campbell – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vivian_Campbell"
+    },
+    {
+     "title": "Vivian Campbell Gear – Equipboard",
+     "url": "https://equipboard.com/pros/vivian-campbell"
+    },
+    {
+     "title": "Vivian Campbell used the Holy Diver Les Paul to record the new Def Leppard album – Guitar World",
+     "url": "https://guitarworld.com/news/vivian-campbell-holy-diver-les-paul-new-def-leppard-album"
+    },
+    {
+     "title": "Interview: Viv Campbell talks guitars – MusicRadar",
+     "url": "https://www.musicradar.com/guitarist/interview-viv-campbell-talks-guitars-244269"
+    }
+   ]
+  },
+  {
+   "id": "steve-stevens",
+   "name": "Steve Stevens",
+   "ko": "스티브 스티븐스",
+   "alias": [
+    "steve stevens",
+    "스티븐스",
+    "billy idol",
+    "빌리 아이돌",
+    "atomic playboys",
+    "bozzio levin stevens"
+   ],
+   "role": "기타 · 빌리 아이돌, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "빌리 아이돌의 1980년대 히트곡을 함께 만든 미국 기타리스트로, 「Top Gun Anthem」 연주로도 알려졌다.",
+   "eras": [
+    {
+     "title": "Rebel Yell",
+     "kind": "studio",
+     "from": 1983,
+     "to": 1983,
+     "where": "",
+     "note": "빌리 아이돌에 합류하며 꾸린 페달보드(보스 CS-2, 프로코 RAT, 보스 CE-2)를 「Rebel Yell」 앨범과 1987년까지의 투어에 썼다. 페달 순서는 일반적인 배치를 따른 것이다.",
+     "chain": [
+      "boss-cs-2",
+      "proco-rat",
+      "boss-ce-2"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rebel Yell Tour",
+     "kind": "live",
+     "from": 1984,
+     "to": 1984,
+     "where": "",
+     "note": "투어에서 롤랜드 GR-707 기타 신디사이저 컨트롤러를 썼다. 같은 페달보드를 함께 썼다.",
+     "chain": [
+      "roland-gr-707",
+      "boss-cs-2",
+      "proco-rat",
+      "boss-ce-2"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Steve Stevens – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Steve_Stevens"
+    },
+    {
+     "title": "Steve Stevens Gear – Equipboard",
+     "url": "https://equipboard.com/pros/steve-stevens"
+    }
+   ]
+  },
+  {
+   "id": "richie-sambora",
+   "name": "Richie Sambora",
+   "ko": "리치 샘보라",
+   "alias": [
+    "richie sambora",
+    "샘보라",
+    "bon jovi",
+    "본 조비",
+    "rso"
+   ],
+   "role": "기타 · 본 조비, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1983년부터 2013년까지 본 조비의 리드 기타리스트로 활동한 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Slippery When Wet Tour",
+     "kind": "live",
+     "from": 1986,
+     "to": 1987,
+     "where": "",
+     "note": "자신을 위해 만든 오베이션 6현·12현 더블넥(일반과 달리 6현이 위)으로 「Wanted Dead or Alive」를 연주했다. 「Keep the Faith」 투어에서도 썼다.",
+     "chain": [
+      "ovation-sambora-double-neck"
+     ],
+     "other": []
+    },
+    {
+     "title": "New Jersey Syndicate Tour",
+     "kind": "live",
+     "from": 1988,
+     "to": 1990,
+     "where": "",
+     "note": "두 대만 만든 오베이션 트리플넥을 이 투어에서 썼다.",
+     "chain": [
+      "ovation-sambora-triple-neck"
+     ],
+     "other": []
+    },
+    {
+     "title": "Crush",
+     "kind": "studio",
+     "from": 2000,
+     "to": 2000,
+     "where": "",
+     "note": "「It's My Life」의 헤비한 톤은 마샬 JCM2000 듀얼 슈퍼 리드와 메사 듀얼 렉티파이어를 함께 쓰고 토크박스를 더한 것이라는 증언이 있다.",
+     "chain": [
+      [
+       "marshall-jcm2000-dsl100",
+       "mesa-dual-rectifier"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Have a Nice Day Tour",
+     "kind": "live",
+     "from": 2005,
+     "to": 2006,
+     "where": "",
+     "note": "디젤 허버트 헤드 두 대를 스테레오로 썼다.",
+     "chain": [
+      "diezel-herbert"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Richie Sambora – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Richie_Sambora"
+    },
+    {
+     "title": "Richie Sambora Gear – Equipboard",
+     "url": "https://equipboard.com/pros/richie-sambora"
+    }
+   ]
+  },
+  {
+   "id": "reb-beach",
+   "name": "Reb Beach",
+   "ko": "렙 비치",
+   "alias": [
+    "reb beach",
+    "렙 비치",
+    "winger",
+    "윙어",
+    "whitesnake",
+    "화이트스네이크",
+    "dokken",
+    "도켄",
+    "night ranger",
+    "black swan"
+   ],
+   "role": "기타 · 윙어, 화이트스네이크",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "윙어의 창립 멤버이자 2002년부터 화이트스네이크에서 활동한 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Winger",
+     "kind": "studio",
+     "from": 1988,
+     "to": 1988,
+     "where": "",
+     "note": "윙어 데뷔작에 키티 호크 콰트로 진공관 프리앰프를 썼다(광고로 전해짐). 크레이머 페이서 디럭스는 「Seventeen」 뮤직비디오에서 확인되며, 녹음 기타인지는 불확실하다.",
+     "chain": [
+      "kramer-pacer",
+      "kitty-hawk-quattro"
+     ],
+     "other": []
+    },
+    {
+     "title": "Whitesnake 2004 Tour",
+     "kind": "live",
+     "from": 2004,
+     "to": 2004,
+     "where": "",
+     "note": "수어가 손본 마샬 헤드와 마샬 캐비닛, 와우·디지테크 와미 II·메탈존·단에코를 페달보드에 두었다.",
+     "chain": [
+      "crybaby",
+      "digitech-whammy-ii",
+      "boss-mt-2",
+      "danelectro-dan-echo",
+      "marshall-head-suhr-mod",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Whitesnake 2005 World Tour",
+     "kind": "live",
+     "from": 2005,
+     "to": 2005,
+     "where": "",
+     "note": "주로 수어 커스텀 기타를 썼고, 앰프를 CAE OD-100으로 바꾸면서 메탈존 대신 풀톤 팻부스트 3을 넣었다.",
+     "chain": [
+      "suhr-reb-beach",
+      "fulltone-fatboost-3",
+      "cae-od100"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Reb Beach – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Reb_Beach"
+    },
+    {
+     "title": "Reb Beach Gear – Equipboard",
+     "url": "https://equipboard.com/pros/reb-beach"
+    }
+   ]
+  },
+  {
+   "id": "jake-e-lee",
+   "name": "Jake E. Lee",
+   "ko": "제이크 E. 리",
+   "alias": [
+    "jake e. lee",
+    "jake e lee",
+    "제이크 이 리",
+    "ozzy osbourne",
+    "오지 오스본",
+    "badlands",
+    "배드랜즈",
+    "red dragon cartel",
+    "레드 드래곤 카르텔"
+   ],
+   "role": "기타 · 오지 오스본, 배드랜즈, 레드 드래곤 카르텔",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1980년대 중반 오지 오스본 밴드의 기타리스트로 「Bark at the Moon」과 「The Ultimate Sin」을 녹음했다.",
+   "eras": [
+    {
+     "title": "Bark at the Moon",
+     "kind": "studio",
+     "from": 1983,
+     "to": 1983,
+     "where": "",
+     "note": "타이틀곡 솔로에 아이바니즈 SF10 스웰 플랜저를 썼다. 보스 SD-1은 이 앨범부터 「The Ultimate Sin」 투어(1986)까지 썼다.",
+     "chain": [
+      "boss-sd-1",
+      "ibanez-sf10"
+     ],
+     "other": []
+    },
+    {
+     "title": "US Festival",
+     "kind": "live",
+     "from": 1983,
+     "to": 1983,
+     "where": "미국 캘리포니아 샌버너디노, 1983년 5월",
+     "note": "오지 오스본 무대에서 마샬 JCM800 2203을 썼다.",
+     "chain": [
+      "boss-sd-1",
+      "marshall-jcm800-2203"
+     ],
+     "other": []
+    },
+    {
+     "title": "A Fine Pink Mist",
+     "kind": "studio",
+     "from": 1996,
+     "to": 1996,
+     "where": "",
+     "note": "곡마다 페달을 바꿨다. TS9는 「The Rapture」, CH-1은 「Exithouse」·「I Magnify」, DD-3는 「Exithouse」에 쓰였다.",
+     "chain": [
+      "ibanez-ts9",
+      "boss-ch1",
+      "boss-dd-3"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Jake E. Lee – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jake_E._Lee"
+    },
+    {
+     "title": "Jake E. Lee Gear – Equipboard",
+     "url": "https://equipboard.com/pros/jake-e-lee"
+    }
+   ]
+  },
+  {
+   "id": "vinnie-moore",
+   "name": "Vinnie Moore",
+   "ko": "비니 무어",
+   "alias": [
+    "vinnie moore",
+    "비니 무어",
+    "ufo",
+    "유에프오",
+    "shrapnel",
+    "슈랩넬"
+   ],
+   "role": "기타 · 솔로, UFO",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "슈랩넬 레코드에서 솔로 앨범을 내고 2003년부터 UFO의 기타리스트로 활동한 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Meltdown",
+     "kind": "studio",
+     "from": 1991,
+     "to": 1991,
+     "where": "",
+     "note": "이 시기 펜더 산하 하트필드의 탤런 모델을 쓰며 펜더 광고에 나왔다.",
+     "chain": [
+      "fender-heartfield-talon"
+     ],
+     "other": []
+    },
+    {
+     "title": "UFO Brazil Tour",
+     "kind": "live",
+     "from": 2010,
+     "to": 2010,
+     "where": "브라질, 2010년",
+     "note": "UFO 공연과 녹음에 딘 USA 빈맨 2000을 썼고, 브라질 투어 보드에 보스 DD-3가 있었다. 아날로그맨 미니 코러스는 2012년 UFO 투어에 가져갔다.",
+     "chain": [
+      "dean-vinman-2000",
+      "boss-dd-3"
+     ],
+     "other": [
+      "analogman-mini-chorus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Vinnie Moore – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vinnie_Moore"
+    },
+    {
+     "title": "Vinnie Moore Gear – Equipboard",
+     "url": "https://equipboard.com/pros/vinnie-moore"
+    }
+   ]
+  },
+  {
+   "id": "andy-timmons",
+   "name": "Andy Timmons",
+   "ko": "앤디 팀먼스",
+   "alias": [
+    "andy timmons",
+    "팀먼스",
+    "danger danger",
+    "데인저 데인저",
+    "andy timmons band"
+   ],
+   "role": "기타 · 데인저 데인저, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "데인저 데인저를 거쳐 솔로와 세션으로 활동하는 미국 기타리스트로, 아이바니즈 시그니처 모델을 써 왔다.",
+   "eras": [
+    {
+     "title": "Danger Danger",
+     "kind": "studio",
+     "from": 1989,
+     "to": 1991,
+     "where": "",
+     "note": "데인저 데인저 시절 크레이머를 쓰다가 피비 록마스터 프리앰프와 울트라버브를 플라이트케이스에 담아 썼다. 앨범 녹음에 쓰였는지는 확인되지 않았다.",
+     "chain": [
+      "peavey-rockmaster",
+      "peavey-ultraverb"
+     ],
+     "other": []
+    },
+    {
+     "title": "Resolution",
+     "kind": "studio",
+     "from": 2006,
+     "to": 2006,
+     "where": "",
+     "note": "1994년부터 주력인 아이바니즈 AT100 프로토타입과, 리드 톤을 만든 B.K. 버틀러 튜브 드라이버를 썼다.",
+     "chain": [
+      "ibanez-at100",
+      "bk-butler-tube-driver"
+     ],
+     "other": []
+    },
+    {
+     "title": "Electric Truth",
+     "kind": "studio",
+     "from": 2022,
+     "to": 2022,
+     "where": "",
+     "note": "1994년부터 쓴 AT100 프로토타입으로 「Shuggy」 「Apocryphal」 등의 솔로를 녹음했다.",
+     "chain": [
+      "ibanez-at100"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Andy Timmons – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Andy_Timmons"
+    },
+    {
+     "title": "Andy Timmons Gear – Equipboard",
+     "url": "https://equipboard.com/pros/andy-timmons"
+    }
+   ]
+  },
+  {
+   "id": "tony-macalpine",
+   "name": "Tony MacAlpine",
+   "ko": "토니 맥알파인",
+   "alias": [
+    "tony macalpine",
+    "맥알파인",
+    "planet x",
+    "플래닛 엑스",
+    "cab",
+    "psms",
+    "shrapnel",
+    "슈랩넬"
+   ],
+   "role": "기타·키보드 · 솔로, 플래닛 X, CAB",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "클래식 피아노를 배운 뒤 슈랩넬에서 데뷔해 기타와 키보드를 함께 연주해 온 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Edge of Insanity",
+     "kind": "studio",
+     "from": 1986,
+     "to": 1986,
+     "where": "",
+     "note": "앨범 크레디트에 크레이머 기타, 디마지오 픽업, 피비 앰프가 적혀 있다. 기종은 명시되지 않았다.",
+     "chain": [
+      "kramer-guitar",
+      "peavey-amplifier"
+     ],
+     "other": []
+    },
+    {
+     "title": "Maximum Security",
+     "kind": "studio",
+     "from": 1987,
+     "to": 1987,
+     "where": "",
+     "note": "크레디트는 B.C. 리치 기타, 피비 앰프, 아이바니즈 이펙터다. 이 시기 B.C. 리치 ST-3을 연주한 모습이 남아 있다.",
+     "chain": [
+      "bc-rich-st-3",
+      "peavey-amplifier"
+     ],
+     "other": []
+    },
+    {
+     "title": "Madness",
+     "kind": "studio",
+     "from": 1993,
+     "to": 1993,
+     "where": "",
+     "note": "워시번 머큐리 시리즈 기타와 휴즈 앤 케트너 앰프로 녹음했다(크레디트).",
+     "chain": [
+      "washburn-mercury",
+      "hughes-kettner-amp"
+     ],
+     "other": []
+    },
+    {
+     "title": "Tony MacAlpine",
+     "kind": "studio",
+     "from": 2011,
+     "to": 2011,
+     "where": "",
+     "note": "2010년 아이바니즈로 옮겨 RG 프레스티지 8현 커스텀을 쓰기 시작했다. 녹음에는 휴즈 앤 케트너 트라이앰프를, 투어에는 코어블레이드를 쓴다.",
+     "chain": [
+      "ibanez-rg-prestige-8",
+      "hk-triamp"
+     ],
+     "other": [
+      "hk-coreblade"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tony MacAlpine – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tony_MacAlpine"
+    },
+    {
+     "title": "Tony MacAlpine Gear – Equipboard",
+     "url": "https://equipboard.com/pros/tony-macalpine"
+    }
+   ]
+  },
+  {
+   "id": "greg-howe",
+   "name": "Greg Howe",
+   "ko": "그렉 하우",
+   "alias": [
+    "greg howe",
+    "그렉 하우",
+    "howe ii",
+    "maragold",
+    "shrapnel",
+    "슈랩넬"
+   ],
+   "role": "기타 · 솔로, 하우 II",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1988년 슈랩넬에서 데뷔해 록과 퓨전을 섞은 연주로 알려진 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Greg Howe",
+     "kind": "studio",
+     "from": 1988,
+     "to": 1988,
+     "where": "",
+     "note": "2007년 인터뷰에서 ‘대부분의 앨범을 듀얼 쇼맨으로 녹음했고 90%는 튜브 스크리머를 앞에 둔다’고 말했다. 이 데뷔작에 대한 개별 증언은 아니다.",
+     "chain": [
+      "ibanez-tube-screamer",
+      "fender-dual-showman"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Greg Howe – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Greg_Howe"
+    },
+    {
+     "title": "Greg Howe Gear – Equipboard",
+     "url": "https://equipboard.com/pros/greg-howe"
+    },
+    {
+     "title": "The Tone Odyssey: Greg Howe's Six-String Journey – Premier Guitar",
+     "url": "https://www.premierguitar.com/the-tone-odyssey-greg-howes-six-string-journey?page=2"
+    }
+   ]
+  },
+  {
+   "id": "richie-kotzen",
+   "name": "Richie Kotzen",
+   "ko": "리치 코첸",
+   "alias": [
+    "richie kotzen",
+    "코첸",
+    "poison",
+    "포이즌",
+    "mr. big",
+    "미스터 빅",
+    "the winery dogs",
+    "와이너리 독스",
+    "smith/kotzen"
+   ],
+   "role": "기타·보컬 · 포이즌, 미스터 빅, 더 와이너리 독스, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "슈랩넬 솔로 데뷔 뒤 포이즌·미스터 빅·더 와이너리 독스를 거친 미국 기타리스트이자 보컬이다.",
+   "eras": [
+    {
+     "title": "The Winery Dogs",
+     "kind": "live",
+     "from": 2013,
+     "to": 2013,
+     "where": "",
+     "note": "경력 대부분 동안 펜더 시그니처 텔레캐스터를 썼고, 2013년 와이너리 독스 활동에서는 펜더 바이브로킹 앰프를 썼다.",
+     "chain": [
+      "fender-kotzen-telecaster",
+      "fender-vibro-king"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Winery Dogs 2014 Tour",
+     "kind": "live",
+     "from": 2014,
+     "to": 2014,
+     "where": "",
+     "note": "Tech 21 RK5 플라이 rig의 최종 프로토타입을 투어 대부분에 썼다.",
+     "chain": [
+      "fender-kotzen-telecaster",
+      "tech21-rk5-fly-rig"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Richie Kotzen – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Richie_Kotzen"
+    },
+    {
+     "title": "Richie Kotzen Gear – Equipboard",
+     "url": "https://equipboard.com/pros/richie-kotzen"
+    }
+   ]
+  },
+  {
+   "id": "phil-collen",
+   "name": "Phil Collen",
+   "ko": "필 콜렌",
+   "alias": [
+    "phil collen",
+    "콜렌",
+    "def leppard",
+    "데프 레파드",
+    "girl",
+    "걸",
+    "man raze",
+    "delta deep"
+   ],
+   "role": "기타 · 걸, 데프 레파드",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "걸을 거쳐 1982년 「Pyromania」 녹음 중 데프 레파드에 합류한 영국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Pyromania",
+     "kind": "studio",
+     "from": 1983,
+     "to": 1983,
+     "where": "",
+     "note": "1981년 걸의 일본 투어 뒤 아이바니즈 디스트로이어 커스텀이 주력이 됐고 「Photograph」 등의 솔로를 쳤다. 녹음 앰프는 100W JCM800 2203이며, 레스폴 커스텀도 솔로에 썼다.",
+     "chain": [
+      "ibanez-destroyer-collen",
+      "marshall-jcm800-2203"
+     ],
+     "other": [
+      "gibson-les-paul-custom"
+     ]
+    },
+    {
+     "title": "Hysteria",
+     "kind": "studio",
+     "from": 1987,
+     "to": 1987,
+     "where": "",
+     "note": "21번째 생일 선물로 받은 일본제 스트랫이 주력이었고, 록맨 X100도 썼다.",
+     "chain": [
+      "fender-stratocaster",
+      "rockman-x100"
+     ],
+     "other": []
+    },
+    {
+     "title": "Hysteria Tour",
+     "kind": "live",
+     "from": 1987,
+     "to": 1988,
+     "where": "",
+     "note": "1986년에 얻은 잭슨 ‘크래클 잭’이 이 투어의 주력이었고 「Pour Some Sugar on Me」 인트로에서 들린다.",
+     "chain": [
+      "collen-crackle-jack"
+     ],
+     "other": []
+    },
+    {
+     "title": "Slang World Tour",
+     "kind": "live",
+     "from": 1996,
+     "to": 1996,
+     "where": "",
+     "note": "잭슨 PC1 ‘커밋’이 주력이었고 「Promises」에서 들린다.",
+     "chain": [
+      "collen-pc1-kermit"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Phil Collen – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Phil_Collen"
+    },
+    {
+     "title": "Phil Collen Gear – Equipboard",
+     "url": "https://equipboard.com/pros/phil-collen"
+    }
+   ]
+  },
+  {
+   "id": "mick-mars",
+   "name": "Mick Mars",
+   "ko": "믹 마스",
+   "alias": [
+    "mick mars",
+    "믹 마스",
+    "mötley crüe",
+    "motley crue",
+    "머틀리 크루",
+    "모틀리 크루"
+   ],
+   "role": "기타 · 머틀리 크루",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1981년 결성부터 2022년 투어 은퇴까지 머틀리 크루의 기타리스트였다.",
+   "eras": [
+    {
+     "title": "Too Fast for Love",
+     "kind": "studio",
+     "from": 1981,
+     "to": 1981,
+     "where": "",
+     "note": "초기 앨범을 1972년형 검은 레스폴 커스텀으로 녹음했다.",
+     "chain": [
+      "gibson-les-paul-custom"
+     ],
+     "other": []
+    },
+    {
+     "title": "Shout at the Devil Tour",
+     "kind": "live",
+     "from": 1983,
+     "to": 1984,
+     "where": "",
+     "note": "이 투어에서 깁슨 플라잉 V를 썼다.",
+     "chain": [
+      "gibson-flying-v"
+     ],
+     "other": []
+    },
+    {
+     "title": "Girls, Girls, Girls Tour",
+     "kind": "live",
+     "from": 1987,
+     "to": 1988,
+     "where": "",
+     "note": "이 시기 페인트칠한 크레이머 텔레 커스텀과 미러 도금 버전을 썼다.",
+     "chain": [
+      "kramer-mars-tele"
+     ],
+     "other": []
+    },
+    {
+     "title": "Dr. Feelgood",
+     "kind": "studio",
+     "from": 1989,
+     "to": 1989,
+     "where": "캐나다 밴쿠버, 리틀 마운틴 사운드",
+     "note": "이 앨범에 가넷 앰프를 썼다는 인터뷰 기록이 있으나 기종과 쓰임새는 분명하지 않다.",
+     "chain": [
+      "garnet-amp"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mick Mars – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mick_Mars"
+    },
+    {
+     "title": "Mick Mars Gear – Equipboard",
+     "url": "https://equipboard.com/pros/mick-mars"
+    }
+   ]
+  },
+  {
+   "id": "ace-frehley",
+   "name": "Ace Frehley",
+   "ko": "에이스 프렐리",
+   "alias": [
+    "ace frehley",
+    "에이스",
+    "spaceman",
+    "스페이스맨",
+    "kiss",
+    "키스",
+    "frehley's comet",
+    "프렐리스 코멧"
+   ],
+   "role": "기타 · 키스, 프렐리스 코멧, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "키스의 초대 리드 기타리스트로, 연기를 뿜는 레스폴 등 무대 장치로 알려졌다.",
+   "eras": [
+    {
+     "title": "Hotter Than Hell",
+     "kind": "studio",
+     "from": 1974,
+     "to": 1974,
+     "where": "",
+     "note": "「Strange Ways」 솔로에 일렉트로하모닉스 빅 머프를 썼고, 초기 키스 음반의 오버드라이브에도 썼다고 말했다.",
+     "chain": [
+      "bigmuff"
+     ],
+     "other": []
+    },
+    {
+     "title": "Alive!",
+     "kind": "live",
+     "from": 1975,
+     "to": 1975,
+     "where": "",
+     "note": "1973년형 타바코 버스트 레스폴 디럭스가 이 시기 주력이었고, 앰프는 마샬 슈퍼 리드였다.",
+     "chain": [
+      "gibson-les-paul-deluxe",
+      "marshall"
+     ],
+     "other": []
+    },
+    {
+     "title": "Ace Frehley",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "",
+     "note": "솔로 앨범 스튜디오 녹음에 1959년형 레스폴 스탠더드를 썼다는 기록이 있다.",
+     "chain": [
+      "gibson-les-paul-standard"
+     ],
+     "other": []
+    },
+    {
+     "title": "Dynasty Tour",
+     "kind": "live",
+     "from": 1979,
+     "to": 1979,
+     "where": "",
+     "note": "스티브 카가 만든 라이트업 레스폴을 무대에서 썼다.",
+     "chain": [
+      "frehley-light-up-lp"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ace Frehley – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ace_Frehley"
+    },
+    {
+     "title": "Ace Frehley Gear – Equipboard",
+     "url": "https://equipboard.com/pros/ace-frehley"
+    }
+   ]
+  },
+  {
+   "id": "brian-setzer",
+   "name": "Brian Setzer",
+   "ko": "브라이언 셋처",
+   "alias": [
+    "brian setzer",
+    "셋처",
+    "stray cats",
+    "스트레이 캐츠",
+    "brian setzer orchestra",
+    "브라이언 셋처 오케스트라"
+   ],
+   "role": "기타·보컬 · 스트레이 캐츠, 브라이언 셋처 오케스트라",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "스트레이 캐츠로 로커빌리를 되살리고 브라이언 셋처 오케스트라로 스윙을 이끈 미국 기타리스트이자 보컬이다.",
+   "eras": [
+    {
+     "title": "Top of the Pops",
+     "kind": "live",
+     "from": 1980,
+     "to": 1980,
+     "where": "영국 BBC 「Top of the Pops」, 1980년 12월 12일",
+     "note": "스트레이 캐츠 출연분에서 1970년대 중반 아이바니즈 2616 아티스트를 쳤다.",
+     "chain": [
+      "ibanez-2616"
+     ],
+     "other": []
+    },
+    {
+     "title": "Stray Cats",
+     "kind": "studio",
+     "from": 1981,
+     "to": 1981,
+     "where": "",
+     "note": "스트레이 캐츠 시절 원래 기타는 1959년형 그레치 6120이다(프리미어 기타 릭 런다운).",
+     "chain": [
+      "gretsch-6120"
+     ],
+     "other": []
+    },
+    {
+     "title": "Woodstock '99",
+     "kind": "live",
+     "from": 1999,
+     "to": 1999,
+     "where": "미국 뉴욕주 롬, 1999년 7월",
+     "note": "그레치 실버 제트를 쳤다.",
+     "chain": [
+      "gretsch-silver-jet"
+     ],
+     "other": []
+    },
+    {
+     "title": "13",
+     "kind": "studio",
+     "from": 2006,
+     "to": 2006,
+     "where": "",
+     "note": "리켄배커 330/12를 「Mini Bar Blues」와 투어에서 썼다.",
+     "chain": [
+      "rickenbacker-330-12"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Brian Setzer – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Brian_Setzer"
+    },
+    {
+     "title": "Brian Setzer Gear – Equipboard",
+     "url": "https://equipboard.com/pros/brian-setzer"
+    }
+   ]
+  },
+  {
+   "id": "steve-morse",
+   "name": "Steve Morse",
+   "ko": "스티브 모스",
+   "alias": [
+    "steve morse",
+    "모스",
+    "dixie dregs",
+    "딕시 드렉스",
+    "deep purple",
+    "딥 퍼플",
+    "kansas",
+    "캔자스",
+    "flying colors",
+    "플라잉 컬러스"
+   ],
+   "role": "기타 · 딕시 드렉스, 캔자스, 딥 퍼플, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "딕시 드렉스를 이끌고 1994년부터 2022년까지 딥 퍼플의 기타를 맡은 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "What If",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "",
+     "note": "1970~80년대 내내 텔레캐스터 바디에 스트랫 넥을 단 자작 ‘프랑켄텔레’를 썼다. 이 앨범 개별 증언은 아니다.",
+     "chain": [
+      "morse-frankentele"
+     ],
+     "other": []
+    },
+    {
+     "title": "High Tension Wires",
+     "kind": "studio",
+     "from": 1989,
+     "to": 1989,
+     "where": "",
+     "note": "이 시기 IVL 피치라이더 피치-투-미디 장치로 개조한 엔소닉 ESQ-M 모듈을 울려 신스 소리를 냈다. 이 앨범 녹음에 직접 쓰였는지는 확인되지 않았다.",
+     "chain": [
+      "ivl-pitchrider",
+      "ensoniq-esq-m"
+     ],
+     "other": []
+    },
+    {
+     "title": "Infinite",
+     "kind": "studio",
+     "from": 2017,
+     "to": 2017,
+     "where": "",
+     "note": "딥 퍼플 「The Surprising」의 옥타브 업에 TC 일렉트로닉 퀸테센스 하모나이저를 썼다고 전해진다. 기타는 시그니처 뮤직맨이다.",
+     "chain": [
+      "musicman-steve-morse",
+      "tc-quintessence"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Steve Morse – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Steve_Morse"
+    },
+    {
+     "title": "Steve Morse Gear – Equipboard",
+     "url": "https://equipboard.com/pros/steve-morse"
+    }
+   ]
+  },
+  {
+   "id": "dave-navarro",
+   "name": "Dave Navarro",
+   "ko": "데이브 나바로",
+   "alias": [
+    "dave navarro",
+    "나바로",
+    "jane's addiction",
+    "제인스 어딕션",
+    "red hot chili peppers",
+    "레드 핫 칠리 페퍼스",
+    "rhcp",
+    "deconstruction"
+   ],
+   "role": "기타 · 제인스 어딕션, 레드 핫 칠리 페퍼스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "제인스 어딕션의 기타리스트로, 1993~1998년에는 레드 핫 칠리 페퍼스에서 활동했다.",
+   "eras": [
+    {
+     "title": "Nothing's Shocking",
+     "kind": "studio",
+     "from": 1988,
+     "to": 1988,
+     "where": "",
+     "note": "제인스 어딕션의 첫 두 앨범에 아이바니즈 RG와 깁슨 레스폴을 썼다.",
+     "chain": [
+      "ibanez-rg"
+     ],
+     "other": [
+      "gibson-les-paul"
+     ]
+    },
+    {
+     "title": "Woodstock '94",
+     "kind": "live",
+     "from": 1994,
+     "to": 1994,
+     "where": "미국 뉴욕주 소거티스, 1994년 8월",
+     "note": "레드 핫 칠리 페퍼스로 출연해 토터스 픽가드의 선버스트 멕시코산 스트랫을 쳤다. 이 시기 보스 DS-2를 썼고, 어쿠스틱 소리가 필요한 곡에는 파란 파커 플라이를 썼다.",
+     "chain": [
+      "fender-stratocaster",
+      "ds2"
+     ],
+     "other": [
+      "parker-fly-deluxe"
+     ]
+    },
+    {
+     "title": "The Great Escape Artist Tour",
+     "kind": "live",
+     "from": 2012,
+     "to": 2012,
+     "where": "",
+     "note": "2012년 기타 긱 rig 다이어그램에서 시그니처 PRS 두 대와 마샬 JCM900, '65 트윈 리버브를 함께 썼다.",
+     "chain": [
+      "prs-navarro",
+      [
+       "marshall-jcm900",
+       "twin"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dave Navarro – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dave_Navarro"
+    },
+    {
+     "title": "Dave Navarro Gear – Equipboard",
+     "url": "https://equipboard.com/pros/dave-navarro"
+    }
+   ]
+  },
+  {
+   "id": "mike-einziger",
+   "name": "Mike Einziger",
+   "ko": "마이크 아인지거",
+   "alias": [
+    "mike einziger",
+    "아인지거",
+    "incubus",
+    "인큐버스"
+   ],
+   "role": "기타 · 인큐버스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "인큐버스의 공동 창립 기타리스트로, 아비치의 「Wake Me Up」 공동 작곡에도 참여했다.",
+   "eras": [
+    {
+     "title": "Make Yourself",
+     "kind": "studio",
+     "from": 1999,
+     "to": 1999,
+     "where": "",
+     "note": "PRS 매카티 아치톱으로 타이틀곡을 녹음했고, 「S.C.I.E.N.C.E.」와 이 앨범에 메사 트레모버브를 썼다.",
+     "chain": [
+      "prs-mccarty-archtop",
+      "mesa-trem-o-verb"
+     ],
+     "other": []
+    },
+    {
+     "title": "Morning View",
+     "kind": "studio",
+     "from": 2001,
+     "to": 2001,
+     "where": "",
+     "note": "PRS 매카티 아치톱만 썼다. 「The Morning View Sessions」 다큐에 웨이 휴즈 스월른 피클이 보이며, 메사 듀얼 렉티파이어가 이 시기 녹음·투어 주력 헤드였다.",
+     "chain": [
+      "prs-mccarty-archtop",
+      "way-huge-swollen-pickle",
+      "mesa-dual-rectifier"
+     ],
+     "other": []
+    },
+    {
+     "title": "A Crow Left of the Murder... Tour",
+     "kind": "live",
+     "from": 2004,
+     "to": 2004,
+     "where": "",
+     "note": "이 투어부터 펜더 재즈마스터를 쓰기 시작했다.",
+     "chain": [
+      "fender-jazzmaster"
+     ],
+     "other": []
+    },
+    {
+     "title": "Light Grenades Tour",
+     "kind": "live",
+     "from": 2006,
+     "to": 2007,
+     "where": "",
+     "note": "P-90 깁슨 SG 주니어(넥 픽업과 셀렉터 추가)를 썼다.",
+     "chain": [
+      "gibson-sg-junior"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mike Einziger – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mike_Einziger"
+    },
+    {
+     "title": "Mike Einziger Gear – Equipboard",
+     "url": "https://equipboard.com/pros/mike-einziger-incubus"
+    }
+   ]
+  },
+  {
+   "id": "phil-x",
+   "name": "Phil X",
+   "ko": "필 X",
+   "alias": [
+    "phil x",
+    "phil xenidis",
+    "필 엑스",
+    "bon jovi",
+    "본 조비",
+    "the drills",
+    "드릴스",
+    "powder",
+    "triumph"
+   ],
+   "role": "기타 · 본 조비, 더 드릴스, 세션",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "캐나다 출신 세션 기타리스트로, 2016년부터 본 조비의 정식 멤버로 활동한다.",
+   "eras": [
+    {
+     "title": "Daughtry",
+     "kind": "studio",
+     "from": 2006,
+     "to": 2006,
+     "where": "",
+     "note": "오버드라이브 없이 오래된 마샬 플렉시에 레스폴 주니어 또는 레스폴을 꽂았다고 말했다(어느 쪽인지 본인도 단정하지 않음).",
+     "chain": [
+      "gibson-les-paul-junior",
+      "marshall"
+     ],
+     "other": []
+    },
+    {
+     "title": "This House Is Not for Sale Tour",
+     "kind": "live",
+     "from": 2017,
+     "to": 2017,
+     "where": "미국 내슈빌, 브리지스톤 아레나",
+     "note": "프리미어 기타 릭 런다운에서 프리드먼 필 X 시그니처 앰프가 쓰였다. 2025년 인터뷰에서도 100W EL34 프리드먼 X가 본 조비 고정 rig이라고 했다.",
+     "chain": [
+      "friedman-phil-x"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Phil X – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Phil_X"
+    },
+    {
+     "title": "Phil X Gear – Equipboard",
+     "url": "https://equipboard.com/pros/phil-x"
+    },
+    {
+     "title": "Rig Rundown: Bon Jovi – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-bon-jovi"
+    },
+    {
+     "title": "Phil X on overdrive pedals – MusicRadar",
+     "url": "https://www.musicradar.com/news/phil-x-overdrive-pedals-gain-modelling-amps"
+    },
+    {
+     "title": "Phil X: Bought & Sold – Guitar World",
+     "url": "https://www.guitarworld.com/artists/guitarists/phil-x-bought-and-sold"
+    }
+   ]
+  },
+  {
+   "id": "brad-whitford",
+   "name": "Brad Whitford",
+   "ko": "브래드 휘트포드",
+   "alias": [
+    "brad whitford",
+    "휘트포드",
+    "aerosmith",
+    "에어로스미스",
+    "whitford/st. holmes"
+   ],
+   "role": "기타 · 에어로스미스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1971년 에어로스미스에 합류한 리듬·리드 기타리스트로, 「Last Child」를 공동 작곡했다.",
+   "eras": [
+    {
+     "title": "Live! Bootleg",
+     "kind": "live",
+     "from": 1978,
+     "to": 1978,
+     "where": "",
+     "note": "1970년대 후반 에어로스미스 전성기에 칠하지 않은 B.C. 리치 이글을 즐겨 썼다. 이 앨범 공연 개별 기록은 아니다.",
+     "chain": [
+      "bc-rich-eagle"
+     ],
+     "other": []
+    },
+    {
+     "title": "Global Warming Tour",
+     "kind": "live",
+     "from": 2012,
+     "to": 2012,
+     "where": "미국 위스콘신주 밀워키, 2012년 7월",
+     "note": "톰 머피 에이징 레스폴 리이슈 등을 썼다. 프램톤 셀렉터로 직접 만든 3 몽키스 앰프와 PRS에게 빌린 앰프를 늘 함께 켜 두었고, B.K. 버틀러 튜브 드라이버·TC 플래시백·풀톤 수파트렘 등을 거쳤다.",
+     "chain": [
+      "gibson-les-paul-r9",
+      "bk-butler-tube-driver",
+      "tc-flashback",
+      "fulltone-supa-trem",
+      [
+       "three-monkeys-amp",
+       "prs-amp-whitford"
+      ]
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Brad Whitford – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Brad_Whitford"
+    },
+    {
+     "title": "Brad Whitford Gear – Equipboard",
+     "url": "https://equipboard.com/pros/brad-whitford"
+    },
+    {
+     "title": "Rig Rundown: Aerosmith's Joe Perry and Brad Whitford – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-aerosmiths-joe-perry-and-brad-whitford"
+    }
+   ]
+  },
+  {
+   "id": "neal-schon",
+   "name": "Neal Schon",
+   "ko": "닐 숀",
+   "alias": [
+    "neal schon",
+    "닐 숀",
+    "journey",
+    "저니",
+    "santana",
+    "산타나",
+    "bad english",
+    "배드 잉글리시",
+    "hardline"
+   ],
+   "role": "기타 · 산타나, 저니, 배드 잉글리시",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "17살에 산타나에 합류하고 저니를 공동 창립해 이끈 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Bad English",
+     "kind": "studio",
+     "from": 1989,
+     "to": 1989,
+     "where": "",
+     "note": "배드 잉글리시 첫 앨범에 랜달 RG100ES를 썼다.",
+     "chain": [
+      "randall-rg100es"
+     ],
+     "other": []
+    },
+    {
+     "title": "Arrival",
+     "kind": "studio",
+     "from": 2001,
+     "to": 2001,
+     "where": "",
+     "note": "앨범이 나온 2001년 저니 공연에서 PRS 프라이빗 스톡 커스텀 22를 썼다. 녹음 기타인지는 확인되지 않았다.",
+     "chain": [
+      "prs-private-stock"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Neal Schon – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Neal_Schon"
+    },
+    {
+     "title": "Neal Schon Gear – Equipboard",
+     "url": "https://equipboard.com/pros/neal-schon"
+    }
+   ]
+  },
+  {
+   "id": "ted-nugent",
+   "name": "Ted Nugent",
+   "ko": "테드 뉴전트",
+   "alias": [
+    "ted nugent",
+    "뉴전트",
+    "amboy dukes",
+    "앰보이 듀크스",
+    "damn yankees",
+    "댐 양키스",
+    "motor city madman"
+   ],
+   "role": "기타·보컬 · 앰보이 듀크스, 솔로, 댐 양키스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "앰보이 듀크스와 솔로 활동으로 알려진 미국 디트로이트 출신 하드록 기타리스트로, 깁슨 버드랜드를 써 왔다.",
+   "eras": [
+    {
+     "title": "Ted Nugent",
+     "kind": "studio",
+     "from": 1975,
+     "to": 1975,
+     "where": "",
+     "note": "「Stranglehold」 인트로 톤을 깁슨 버드랜드와 연결해 말했다.",
+     "chain": [
+      "gibson-byrdland"
+     ],
+     "other": []
+    },
+    {
+     "title": "Double Live Gonzo!",
+     "kind": "live",
+     "from": 1978,
+     "to": 1978,
+     "where": "",
+     "note": "1977년 무렵부터 1982년까지 트윈 리버브 대신 슈퍼 트윈 180W 콤보 여섯 대와 듀얼 쇼맨 2x15 캐비닛 여섯 개를 썼다.",
+     "chain": [
+      "gibson-byrdland",
+      [
+       "fender-super-twin",
+       "fender-showman-2x15"
+      ]
+     ],
+     "other": []
+    },
+    {
+     "title": "Damn Yankees",
+     "kind": "studio",
+     "from": 1990,
+     "to": 1990,
+     "where": "",
+     "note": "댐 양키스 시절 「High Enough」 등에 던롭 GCB-95 크라이베이비를 썼고, 이 시기 피비 5150을 처음 써 봤다.",
+     "chain": [
+      "crybaby",
+      "peavey-5150"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ted Nugent – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ted_Nugent"
+    },
+    {
+     "title": "Ted Nugent Gear – Equipboard",
+     "url": "https://equipboard.com/pros/ted-nugent"
+    }
+   ]
+  },
+  {
+   "id": "rick-nielsen",
+   "name": "Rick Nielsen",
+   "ko": "릭 닐슨",
+   "alias": [
+    "rick nielsen",
+    "닐슨",
+    "cheap trick",
+    "칩 트릭"
+   ],
+   "role": "기타 · 칩 트릭",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "칩 트릭의 기타리스트이자 주요 작곡가로, 해머의 다양한 커스텀 기타로 알려졌다.",
+   "eras": [
+    {
+     "title": "Heaven Tonight",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "",
+     "note": "1977년형 해머 일렉트릭 만도첼로(CGDA 튜닝)가 첫 앨범의 「Mandocello」와 이 앨범에 쓰였다.",
+     "chain": [
+      "hamer-mandocello"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rockford",
+     "kind": "studio",
+     "from": 2006,
+     "to": 2006,
+     "where": "",
+     "note": "해머가 이 앨범을 위해 2006년 더블넥 ‘록퍼드’를 만들었다.",
+     "chain": [
+      "hamer-rockford-double-neck"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rick Nielsen – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rick_Nielsen"
+    },
+    {
+     "title": "Rick Nielsen Gear – Equipboard",
+     "url": "https://equipboard.com/pros/rick-nielsen"
+    }
+   ]
+  },
+  {
+   "id": "tom-scholz",
+   "name": "Tom Scholz",
+   "ko": "톰 숄츠",
+   "alias": [
+    "tom scholz",
+    "숄츠",
+    "boston",
+    "보스턴",
+    "rockman",
+    "록맨"
+   ],
+   "role": "기타·키보드 · 보스턴",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "MIT 출신 엔지니어로, 보스턴 데뷔작 대부분을 자택 지하 스튜디오에서 녹음하고 록맨 장비를 만들었다.",
+   "eras": [
+    {
+     "title": "Boston",
+     "kind": "studio",
+     "from": 1976,
+     "to": 1976,
+     "where": "미국 매사추세츠, 숄츠 자택 지하 스튜디오",
+     "note": "골드톱 레스폴 두 대를 크라이베이비 와우, EQ, 마에스트로 에코플렉스를 거쳐 마샬 헤드에 걸고, 파워 소크 프로토타입으로 작게 울려 EV RE16으로 근접 녹음했다. 인터뷰에는 ‘EQ’로만 나오며 MXR 6밴드라는 것은 전해지는 말이다.",
+     "chain": [
+      "gibson-les-paul-goldtop",
+      "crybaby",
+      "mxr-6-band-eq",
+      "echoplex",
+      "marshall",
+      "scholz-power-soak",
+      "ev-re16"
+     ],
+     "other": [
+      "hammond-b3"
+     ]
+    },
+    {
+     "title": "Don't Look Back",
+     "kind": "studio",
+     "from": 1978,
+     "to": 1978,
+     "where": "",
+     "note": "직접 만든 'Space Echo' 페달('하이퍼스페이스 페달'로도 소개된다)로 음을 끝없이 끌며 음정을 바꿨다. 본인은 두 대만 만들었다고 했고 1집 'Foreplay/Long Time'에도 썼다. Guitar Player는 이를 크게 개조한 Echoplex로 설명하며 'Don't Look Back' 타이틀곡의 피크 슬라이드를 예로 든다.",
+     "chain": [
+      "gibson-les-paul-goldtop",
+      "scholz-hyperspace"
+     ],
+     "other": []
+    },
+    {
+     "title": "Walk On",
+     "kind": "studio",
+     "from": 1994,
+     "to": 1994,
+     "where": "",
+     "note": "야마하 CP-70을 록맨 서스테이너와 코러스에 걸어 썼다.",
+     "chain": [
+      "yamaha-cp70",
+      "rockman-sustainor",
+      "rockman-stereo-chorus"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tom Scholz – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tom_Scholz"
+    },
+    {
+     "title": "Tom Scholz Gear – Equipboard",
+     "url": "https://equipboard.com/pros/tom-scholz"
+    },
+    {
+     "title": "Interview: Tom Scholz Recalls Making 'Boston' and 'Don't Look Back' – Guitar World",
+     "url": "https://www.guitarworld.com/features/interview-tom-scholz-recalls-making-boston-and-don-t-look-back"
+    }
+   ]
+  },
+  {
+   "id": "alvin-lee",
+   "name": "Alvin Lee",
+   "ko": "앨빈 리",
+   "alias": [
+    "alvin lee",
+    "앨빈 리",
+    "ten years after",
+    "텐 이어스 애프터",
+    "ten years later"
+   ],
+   "role": "기타·보컬 · 텐 이어스 애프터, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "텐 이어스 애프터를 이끌며 1969년 우드스톡 무대로 이름을 알린 영국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Woodstock",
+     "kind": "live",
+     "from": 1969,
+     "to": 1969,
+     "where": "미국 뉴욕주 베설, 1969년 8월",
+     "note": "대표 기타는 빨간 깁슨 ES-335 ‘빅 레드’이며, 우드스톡 시절의 원본은 금고에 보관했다고 말했다.",
+     "chain": [
+      "alvin-big-red"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rockpalast",
+     "kind": "live",
+     "from": 1978,
+     "to": 1978,
+     "where": "독일 에센, 1978년 9월 15일",
+     "note": "텐 이어스 레이터로 출연해 스피커 출력이 넷인 커스텀 마샬 JMP 1987 50W 헤드에 1982B 4x12 네 대를 물렸다.",
+     "chain": [
+      "marshall-1987",
+      "marshall-1982b"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alvin Lee – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alvin_Lee"
+    },
+    {
+     "title": "Alvin Lee Gear – Equipboard",
+     "url": "https://equipboard.com/pros/alvin-lee"
+    }
+   ]
+  },
+  {
+   "id": "paul-kossoff",
+   "name": "Paul Kossoff",
+   "ko": "폴 코소프",
+   "alias": [
+    "paul kossoff",
+    "코소프",
+    "free",
+    "프리",
+    "back street crawler",
+    "백 스트리트 크롤러"
+   ],
+   "role": "기타 · 프리, 백 스트리트 크롤러",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "프리의 기타리스트로 「All Right Now」 등을 연주했으며 1976년 25세로 세상을 떠난 영국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Blind Faith 1969 North American Tour",
+     "kind": "live",
+     "from": 1969,
+     "to": 1969,
+     "where": "미국, 1969년 중반",
+     "note": "블라인드 페이스와 함께한 투어 중 에릭 클랩튼과 기타를 맞바꿔 1958년형 다크버스트 레스폴 스탠더드를 받았다.",
+     "chain": [
+      "kossoff-1958-darkburst"
+     ],
+     "other": []
+    },
+    {
+     "title": "Isle of Wight Festival",
+     "kind": "live",
+     "from": 1970,
+     "to": 1970,
+     "where": "영국 와이트섬, 1970년 8월",
+     "note": "피니시를 벗겨 낸 레스폴로 공연했다.",
+     "chain": [
+      "kossoff-stripped-lp"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Paul Kossoff – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Paul_Kossoff"
+    },
+    {
+     "title": "Paul Kossoff Gear – Equipboard",
+     "url": "https://equipboard.com/pros/paul-kossoff"
+    }
+   ]
+  }
+ ],
+ "gear": {
+  "moore-fiesta-red-strat": {
+   "name": "Fender Stratocaster 1961 Fiesta Red (Gary Moore)",
+   "cat": "guitar",
+   "color": "#c8102e",
+   "maker": "펜더 · 1961년",
+   "desc": "토미 스틸이 갖고 있던 피에스타 레드 스트랫으로, 1980년대 그의 주력 스트랫이었다."
+  },
+  "moore-stripe-lp": {
+   "name": "Gibson Les Paul Standard 1959 \"Stripe\"",
+   "cat": "guitar",
+   "color": "#b5651d",
+   "maker": "깁슨 · 1959년",
+   "desc": "게리 무어가 1989년에 산 1959년형 레스폴로, 2000년대 그의 주력 기타가 됐다."
+  },
+  "marshall-guvnor": {
+   "name": "Marshall The Guv'nor",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1980년대 후반",
+   "desc": "마샬 앰프 톤을 겨냥한 마샬의 초기 디스토션 페달이다."
+  },
+  "dean-schenker-v": {
+   "name": "Dean Michael Schenker V",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "딘 · 2004년~",
+   "desc": "흑백 분할 피니시를 살린 마이클 쉥커 시그니처 플라잉 V형 기타다."
+  },
+  "roland-ap-7": {
+   "name": "Roland AP-7 Jet Phaser",
+   "cat": "pedal",
+   "color": "#3a3a3a",
+   "maker": "롤랜드 · 1970년대",
+   "desc": "페이저와 퍼즈를 합친 롤랜드의 초기 페달이다."
+  },
+  "ehx-electric-mistress": {
+   "name": "Electro-Harmonix Electric Mistress",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "일렉트로하모닉스 · 1976년~",
+   "desc": "필터 매트릭스 모드가 있는 아날로그 플랜저다."
+  },
+  "roland-re-301": {
+   "name": "Roland RE-301 Chorus Echo",
+   "cat": "other",
+   "color": "#1a1a1a",
+   "maker": "롤랜드 · 1977년~",
+   "desc": "테이프 에코에 스프링 리버브와 코러스를 더한 롤랜드 장비다."
+  },
+  "roth-sky-guitar": {
+   "name": "Sky Guitar (Uli Jon Roth)",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "안드레아스 데메트리우 등 · 1980년대~",
+   "desc": "바이올린 음역을 내려고 프렛을 30개 이상으로 늘리고 지판을 스캘럽 가공한 울리 존 로트의 커스텀 기타다."
+  },
+  "vibesware-guitar-resonator": {
+   "name": "Vibesware Guitar Resonator",
+   "cat": "other",
+   "color": "#2b2b2b",
+   "maker": "바이브스웨어 · 독일",
+   "desc": "기타 줄을 자기장으로 계속 진동시켜 서스테인을 늘리는 장치다."
+  },
+  "lynch-tiger": {
+   "name": "\"Tiger\" Strat (George Lynch)",
+   "cat": "guitar",
+   "color": "#d9a400",
+   "maker": "조지 린치 · 1980년대(샤벨 부품)",
+   "desc": "샤벨에서 산 부품으로 조립한 타이거 줄무늬 스트랫형 기타로, ESP 카미카제 모델의 바탕이 됐다."
+  },
+  "maestro-echoplex-ep2": {
+   "name": "Maestro Echoplex EP-2",
+   "cat": "other",
+   "color": "#3a3a3a",
+   "maker": "마에스트로 · 1960년대",
+   "desc": "테이프 루프로 에코를 만드는 진공관식 에코플렉스다."
+  },
+  "campbell-holy-diver-lp": {
+   "name": "Gibson Les Paul Deluxe (Vivian Campbell)",
+   "cat": "guitar",
+   "color": "#722f37",
+   "maker": "깁슨 · 1970년대",
+   "desc": "캠벨이 15살 때 산 와인 레드 레스폴 디럭스로, 미니 험버커를 디마지오로 바꾸고 「Holy Diver」를 녹음했다."
+  },
+  "ni-guitar-rig": {
+   "name": "Native Instruments Guitar Rig",
+   "cat": "other",
+   "color": "#2a2a2a",
+   "maker": "네이티브 인스트루먼츠 · 소프트웨어",
+   "desc": "앰프와 이펙터를 흉내 내는 컴퓨터용 플러그인이다."
+  },
+  "roland-gr-707": {
+   "name": "Roland GR-707",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "롤랜드 · 1984년",
+   "desc": "GR-700 신디사이저를 연주하기 위한 기타형 컨트롤러로, 헤드와 바디를 잇는 막대가 특징이다."
+  },
+  "ovation-sambora-double-neck": {
+   "name": "Ovation double-neck 6/12 (Richie Sambora)",
+   "cat": "acoustic",
+   "color": "#111111",
+   "maker": "오베이션 · 1980년대",
+   "desc": "리치 샘보라를 위해 만든 6현·12현 더블넥 어쿠스틱으로, 6현 넥이 위에 있다."
+  },
+  "ovation-sambora-triple-neck": {
+   "name": "Ovation triple-neck (Richie Sambora)",
+   "cat": "acoustic",
+   "color": "#111111",
+   "maker": "오베이션 · 1980년대",
+   "desc": "리치 샘보라를 위해 두 대만 만든 트리플넥 어쿠스틱이다."
+  },
+  "kitty-hawk-quattro": {
+   "name": "Kitty Hawk Quattro",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "키티 호크 · 독일, 1980년대",
+   "desc": "네 채널을 가진 진공관 기타 프리앰프다."
+  },
+  "boss-mt-2": {
+   "name": "Boss MT-2 Metal Zone",
+   "cat": "pedal",
+   "color": "#2b2b2b",
+   "maker": "보스 · 1991년~",
+   "desc": "강한 게인과 3밴드 EQ를 가진 디스토션 페달이다."
+  },
+  "danelectro-dan-echo": {
+   "name": "Danelectro DE-1 Dan-Echo",
+   "cat": "pedal",
+   "color": "#c8c8c8",
+   "maker": "댄일렉트로 · 1990년대 후반",
+   "desc": "테이프 에코 느낌을 내는 디지털 딜레이 페달이다."
+  },
+  "marshall-head-suhr-mod": {
+   "name": "Marshall head (Suhr-modified)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 존 수어 개조",
+   "desc": "존 수어가 손본 마샬 헤드로, 기종은 알려지지 않았다."
+  },
+  "suhr-reb-beach": {
+   "name": "Suhr custom guitar (Reb Beach)",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "수어 · 2000년대",
+   "desc": "렙 비치가 화이트스네이크 투어에서 주로 쓴 수어 커스텀 기타다."
+  },
+  "fulltone-fatboost-3": {
+   "name": "Fulltone FatBoost 3",
+   "cat": "pedal",
+   "color": "#b87333",
+   "maker": "풀톤 · 2000년대",
+   "desc": "볼륨과 드라이브를 올리는 클린 부스트 페달이다."
+  },
+  "cae-od100": {
+   "name": "Custom Audio Electronics OD-100",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "커스텀 오디오 일렉트로닉스 · 2000년대",
+   "desc": "밥 브래드쇼의 회사가 만든 100W 진공관 헤드다."
+  },
+  "ibanez-sf10": {
+   "name": "Ibanez SF10 Swell Flanger",
+   "cat": "pedal",
+   "color": "#4b3f72",
+   "maker": "아이바니즈 · 1980년대",
+   "desc": "아이바니즈 10 시리즈의 아날로그 플랜저다."
+  },
+  "fender-heartfield-talon": {
+   "name": "Fender/Heartfield Talon",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "하트필드(펜더) · 1990년대 초",
+   "desc": "펜더가 일본에서 만든 하트필드 브랜드의 하드록용 슈퍼스트랫이다."
+  },
+  "dean-vinman-2000": {
+   "name": "Dean USA Vinman 2000",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "딘 · 2000년대",
+   "desc": "비니 무어 시그니처로 만든 딘의 미국산 기타다."
+  },
+  "analogman-mini-chorus": {
+   "name": "Analog Man Mini Chorus",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "아날로그맨 · 미국",
+   "desc": "작은 케이스에 넣은 아날로그 코러스 페달이다."
+  },
+  "peavey-rockmaster": {
+   "name": "Peavey Rockmaster",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "피비 · 1980년대 후반",
+   "desc": "랙 마운트형 진공관 기타 프리앰프다."
+  },
+  "peavey-ultraverb": {
+   "name": "Peavey Ultraverb",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "피비 · 1980년대 후반",
+   "desc": "리버브·딜레이 등을 담은 랙 이펙터다."
+  },
+  "ibanez-at100": {
+   "name": "Ibanez AT100",
+   "cat": "guitar",
+   "color": "#e8e4d8",
+   "maker": "아이바니즈 · 1990년대~",
+   "desc": "앤디 팀먼스 시그니처로, 그는 1994년 프로토타입을 주력으로 써 왔다."
+  },
+  "kramer-guitar": {
+   "name": "Kramer electric guitar (model unspecified)",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "크레이머 · 1980년대",
+   "desc": "기종이 밝혀지지 않은 크레이머 일렉트릭 기타다."
+  },
+  "peavey-amplifier": {
+   "name": "Peavey guitar amplifier (model unspecified)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "피비 · 1980년대",
+   "desc": "기종이 밝혀지지 않은 피비 기타 앰프다."
+  },
+  "bc-rich-st-3": {
+   "name": "B.C. Rich ST-3",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "B.C. 리치 · 1980년대",
+   "desc": "B.C. 리치의 스트랫형 기타다."
+  },
+  "washburn-mercury": {
+   "name": "Washburn Mercury series",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "워시번 · 1990년대 초",
+   "desc": "워시번의 슈퍼스트랫형 기타 시리즈다."
+  },
+  "hughes-kettner-amp": {
+   "name": "Hughes & Kettner amplifier (model unspecified)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "휴즈 앤 케트너 · 독일",
+   "desc": "기종이 밝혀지지 않은 휴즈 앤 케트너 앰프다."
+  },
+  "hk-triamp": {
+   "name": "Hughes & Kettner TriAmp",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "휴즈 앤 케트너 · 독일",
+   "desc": "세 개의 앰프 회로를 한 헤드에 담은 진공관 헤드다."
+  },
+  "ibanez-rg-prestige-8": {
+   "name": "Ibanez RG Prestige 8-string (custom)",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "아이바니즈 · 2010년대",
+   "desc": "토니 맥알파인이 EMG 픽업을 달아 쓴 RG 프레스티지 8현 커스텀이다."
+  },
+  "ibanez-tube-screamer": {
+   "name": "Ibanez Tube Screamer (model unspecified)",
+   "cat": "pedal",
+   "color": "#2e8b57",
+   "maker": "아이바니즈",
+   "desc": "기종이 밝혀지지 않은 아이바니즈 튜브 스크리머 오버드라이브다."
+  },
+  "fender-kotzen-telecaster": {
+   "name": "Fender Richie Kotzen Telecaster",
+   "cat": "guitar",
+   "color": "#8b4513",
+   "maker": "펜더 재팬",
+   "desc": "플레임 메이플 캡과 디마지오 픽업을 단 리치 코첸 시그니처 텔레캐스터다."
+  },
+  "tech21-rk5-fly-rig": {
+   "name": "Tech 21 RK5 Fly Rig",
+   "cat": "pedal",
+   "color": "#2b2b2b",
+   "maker": "Tech 21 · 2014년",
+   "desc": "리치 코첸 시그니처로 만든 페달보드형 멀티 이펙터다."
+  },
+  "ibanez-destroyer-collen": {
+   "name": "Ibanez Destroyer (Phil Collen)",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "아이바니즈 · 1980년대 초",
+   "desc": "필 콜렌이 「Pyromania」 시기 주력으로 쓴 디스트로이어다."
+  },
+  "rockman-x100": {
+   "name": "Scholz R&D Rockman X100",
+   "cat": "other",
+   "color": "#1a1a1a",
+   "maker": "스콜츠 R&D · 1980년대",
+   "desc": "톰 숄츠가 만든 헤드폰 기타 앰프로, 80년대 음반 녹음에 널리 쓰였다."
+  },
+  "collen-crackle-jack": {
+   "name": "Jackson \"Crackle Jack\" (Phil Collen)",
+   "cat": "guitar",
+   "color": "#b22222",
+   "maker": "잭슨 · 1986년",
+   "desc": "크래클 피니시를 입힌 필 콜렌의 넥스루 잭슨이다."
+  },
+  "collen-pc1-kermit": {
+   "name": "Jackson PC1 \"Kermit\" (Phil Collen)",
+   "cat": "guitar",
+   "color": "#3cb043",
+   "maker": "잭슨 · 1990년대",
+   "desc": "필 콜렌 시그니처 PC1 가운데 초록색 개체다."
+  },
+  "kramer-mars-tele": {
+   "name": "Kramer Telecaster custom (Mick Mars)",
+   "cat": "guitar",
+   "color": "#c0c0c0",
+   "maker": "크레이머 · 1987년",
+   "desc": "믹 마스가 「Girls, Girls, Girls」 시기에 쓴 크레이머 텔레형 커스텀으로, 미러 도금 버전도 있다."
+  },
+  "garnet-amp": {
+   "name": "Garnet amplifier",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "가넷 · 캐나다",
+   "desc": "캐나다 위니펙의 앰프 제조사 가넷의 기타 앰프로, 기종은 밝혀지지 않았다."
+  },
+  "frehley-light-up-lp": {
+   "name": "Light-up Les Paul (Ace Frehley)",
+   "cat": "guitar",
+   "color": "#e8e8e8",
+   "maker": "깁슨 레스폴 개조 · 1979년",
+   "desc": "바디 앞면을 파고 전구 1,000개 가까이를 박아 줄무늬로 불이 켜지다 가장자리 전체가 번쩍이게 한 에이스 프렐리의 무대용 레스폴이다. 전자 장치는 John Elder Robison이 설계했고 Steve Carr가 프렛과 셋업을 맡았다."
+  },
+  "ibanez-2616": {
+   "name": "Ibanez 2616 Artist",
+   "cat": "guitar",
+   "color": "#5a3a1a",
+   "maker": "아이바니즈 · 1970년대 중반",
+   "desc": "아이바니즈 아티스트 시리즈의 초기 모델이다."
+  },
+  "morse-frankentele": {
+   "name": "\"Frankentele\" (Steve Morse)",
+   "cat": "guitar",
+   "color": "#d2b48c",
+   "maker": "스티브 모스 자작 · 1970년대",
+   "desc": "텔레캐스터 바디에 스트랫 넥과 험버커·싱글을 섞어 단 스티브 모스의 개조 기타다."
+  },
+  "ivl-pitchrider": {
+   "name": "IVL Pitchrider",
+   "cat": "other",
+   "color": "#2b2b2b",
+   "maker": "IVL 테크놀로지스 · 1980년대",
+   "desc": "기타 음정을 읽어 MIDI 신호로 바꾸는 피치-투-미디 변환기다."
+  },
+  "ensoniq-esq-m": {
+   "name": "Ensoniq ESQ-M",
+   "cat": "rack",
+   "color": "#2b2b2b",
+   "maker": "엔소닉 · 1986년",
+   "desc": "ESQ-1 신디사이저의 랙 모듈 버전이다."
+  },
+  "musicman-steve-morse": {
+   "name": "Ernie Ball Music Man Steve Morse",
+   "cat": "guitar",
+   "color": "#c49a6c",
+   "maker": "어니볼 뮤직맨 · 1987년~",
+   "desc": "험버커 두 개와 싱글 하나를 단 스티브 모스 시그니처 기타다."
+  },
+  "tc-quintessence": {
+   "name": "TC Electronic Quintessence Harmonizer",
+   "cat": "pedal",
+   "color": "#5b2c83",
+   "maker": "TC 일렉트로닉 · 2010년대",
+   "desc": "음정을 더해 화음을 만드는 하모나이저 페달이다."
+  },
+  "ibanez-rg": {
+   "name": "Ibanez RG",
+   "cat": "guitar",
+   "color": "#f2f2f2",
+   "maker": "아이바니즈 · 1987년~",
+   "desc": "24프렛과 플로이드 로즈 계열 브리지를 단 아이바니즈의 슈퍼스트랫 시리즈다."
+  },
+  "parker-fly-deluxe": {
+   "name": "Parker Fly Deluxe",
+   "cat": "guitar",
+   "color": "#1f4fa0",
+   "maker": "파커 · 1990년대",
+   "desc": "피에조 픽업으로 어쿠스틱 소리도 내는 가벼운 솔리드 기타다."
+  },
+  "prs-navarro": {
+   "name": "PRS Dave Navarro Signature",
+   "cat": "guitar",
+   "color": "#f5f5f5",
+   "maker": "PRS",
+   "desc": "커스텀 24를 바탕으로 흰 바디에 금색 하드웨어를 단 데이브 나바로 시그니처다."
+  },
+  "prs-mccarty-archtop": {
+   "name": "PRS McCarty Archtop",
+   "cat": "guitar",
+   "color": "#a0522d",
+   "maker": "PRS · 1998년~",
+   "desc": "두꺼운 할로우 바디에 험버커를 단 PRS의 아치톱이다."
+  },
+  "gibson-sg-junior": {
+   "name": "Gibson SG Junior",
+   "cat": "guitar",
+   "color": "#8b1a1a",
+   "maker": "깁슨 · 1961년~",
+   "desc": "P-90 하나를 단 SG의 보급형 모델이다."
+  },
+  "friedman-phil-x": {
+   "name": "Friedman Phil X Signature (Friedman X)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "프리드먼 · 2010년대",
+   "desc": "EL34 파워관을 쓰는 100W 필 X 시그니처 헤드다."
+  },
+  "bc-rich-eagle": {
+   "name": "B.C. Rich Eagle",
+   "cat": "guitar",
+   "color": "#c8a165",
+   "maker": "B.C. 리치 · 1970년대 후반",
+   "desc": "넥스루 구조의 B.C. 리치 기타로, 브래드 휘트포드는 칠하지 않은 개체를 썼다."
+  },
+  "three-monkeys-amp": {
+   "name": "3 Monkeys amplifier",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "3 몽키스 앰플리피케이션",
+   "desc": "브래드 휘트포드가 세운 부티크 앰프 회사의 진공관 앰프다."
+  },
+  "prs-amp-whitford": {
+   "name": "PRS amplifier (Whitford's loaner)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "PRS · 2012년",
+   "desc": "폴 리드 스미스가 아끼던 앰프를 휘트포드에게 투어용으로 빌려준 것으로, 기종은 밝혀지지 않았다."
+  },
+  "gibson-byrdland": {
+   "name": "Gibson Byrdland",
+   "cat": "guitar",
+   "color": "#8b4513",
+   "maker": "깁슨 · 1955년~",
+   "desc": "얇은 바디와 짧은 스케일을 가진 깁슨의 풀할로우 기타다."
+  },
+  "fender-super-twin": {
+   "name": "Fender Super Twin (Reverb) 180W",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "펜더 · 1975~1980년",
+   "desc": "180W 출력의 펜더 2x12 콤보다."
+  },
+  "peavey-5150": {
+   "name": "Peavey 5150",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "피비 · 1992년~",
+   "desc": "에디 밴 헤일런과 함께 만든 100W 하이게인 헤드다."
+  },
+  "hamer-mandocello": {
+   "name": "Hamer electric mandocello (1977)",
+   "cat": "guitar",
+   "color": "#8b4513",
+   "maker": "해머 · 1977년",
+   "desc": "릭 닐슨을 위해 만든 해머의 일렉트릭 만도첼로다."
+  },
+  "hamer-rockford-double-neck": {
+   "name": "Hamer \"Rockford\" double-neck",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "해머 · 2006년",
+   "desc": "칩 트릭 「Rockford」 앨범을 위해 만든 릭 닐슨의 더블넥이다."
+  },
+  "scholz-power-soak": {
+   "name": "Scholz R&D Power Soak",
+   "cat": "other",
+   "color": "#1a1a1a",
+   "maker": "스콜츠 R&D · 1980년 발매",
+   "desc": "앰프를 세게 몰면서 소리를 줄이는 어테뉴에이터로, 상업용으로는 처음 나온 제품이다."
+  },
+  "ev-re16": {
+   "name": "Electro-Voice RE16",
+   "cat": "mic",
+   "color": "#a9a9a9",
+   "maker": "일렉트로-보이스",
+   "desc": "슈퍼카디오이드 다이내믹 마이크다."
+  },
+  "scholz-hyperspace": {
+   "name": "\"Space Echo\" (Hyperspace) pedal (Tom Scholz)",
+   "cat": "pedal",
+   "color": "#3a3a3a",
+   "maker": "톰 숄츠 자작 · 1970년대",
+   "desc": "톰 숄츠가 직접 만든 에코 장치로, 본인은 'Space Echo 페달'이라 부르며 두 대만 만들었다. Echoplex를 크게 개조한 것이라고 전해진다."
+  },
+  "rockman-sustainor": {
+   "name": "Scholz R&D Rockman Sustainor",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "스콜츠 R&D · 1980년대",
+   "desc": "컴프레서와 디스토션을 합친 록맨 랙 장비다."
+  },
+  "rockman-stereo-chorus": {
+   "name": "Scholz R&D Rockman Stereo Chorus",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "스콜츠 R&D · 1980년대",
+   "desc": "록맨 랙 시리즈의 스테레오 코러스다."
+  },
+  "alvin-big-red": {
+   "name": "Gibson ES-335 \"Big Red\" (Alvin Lee)",
+   "cat": "guitar",
+   "color": "#a51c1c",
+   "maker": "깁슨",
+   "desc": "피스 마크 스티커가 붙은 앨빈 리의 빨간 ES-335다."
+  },
+  "marshall-1982b": {
+   "name": "Marshall 1982B 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1960~70년대",
+   "desc": "12인치 스피커 넷을 넣은 마샬 4x12 캐비닛이다."
+  },
+  "kossoff-1958-darkburst": {
+   "name": "Gibson Les Paul Standard 1958 (Paul Kossoff, ex-Clapton)",
+   "cat": "guitar",
+   "color": "#4a2a12",
+   "maker": "깁슨 · 1958년",
+   "desc": "1969년 에릭 클랩튼과 맞바꿔 얻은 짙은 선버스트 레스폴이다."
+  },
+  "kossoff-stripped-lp": {
+   "name": "Gibson Les Paul (stripped, Paul Kossoff)",
+   "cat": "guitar",
+   "color": "#c8a165",
+   "maker": "깁슨",
+   "desc": "피니시를 벗겨 낸 레스폴로, 코소프가 1970년 와이트섬 페스티벌에서 썼다."
+  }
+ }
+}

@@ -1,0 +1,125 @@
+const W=n=>`https://en.wikipedia.org/wiki/${n}`;
+const EB=n=>`https://equipboard.com/pros/${n}`;
+const artists=[
+{id:"steve-smith",name:"Steve Smith",ko:"스티브 스미스",alias:["journey","저니","vital information","바이탈 인포메이션"],role:"드럼 · 저니, 바이탈 인포메이션",part:"drums",country:"intl",rank:"RS100Drums #36",
+blurb:"저니의 전성기 앨범과 재즈 퓨전 밴드 바이탈 인포메이션을 이끈 드러머로, 오랫동안 Sonor 드럼을 써 왔다.",
+eras:[
+{title:"Departure Tour / Captured",kind:"live",from:1980,to:1981,where:"미국 투어 (1980), 라이브 앨범 'Captured'로 발매",note:"Modern Drummer에 따르면 1980년 Departure 투어에서 9플라이 비치 셸에 오크 베니어 마감의 Sonor Phonic 키트를 처음 썼다. 24x14 베이스 드럼 세 개와 20x14 베이스 드럼 하나를 포함한 대형 구성이었다.",chain:["sonor-phonic-oak"],other:[]},
+{title:"Escape / Frontiers",kind:"studio",from:1981,to:1983,where:"미국 스튜디오",note:"Modern Drummer와 키트 판매 기록은 같은 Sonor Phonic 키트가 'Escape'를 포함한 이후 저니 앨범 녹음에 계속 쓰였다고 적는다. 구성 드럼 수는 11피스·13피스로 출처마다 다르다.",chain:["sonor-phonic-oak"],other:[]},
+{title:"Vital Information 40th Anniversary Tour",kind:"live",from:2023,to:2023,where:"미국 투어",note:"Modern Drummer 투어 키트 영상 기사에 따르면 저니의 첫 라이브 앨범에 썼던 바로 그 Sonor 키트를 40주년 투어에 다시 들고 나왔다. 스네어·심벌 상세는 기사 본문에 없다.",chain:["sonor-phonic-oak"],other:[]}],
+sources:[{title:"Steve Smith's 1980 Sonor Phonic Kit - Modern Drummer",url:"https://www.moderndrummer.com/article/steve-smiths-1980-sonor-phonic-kit/"},{title:"Steve Smith Vital Information Tour Kit Rundown - Modern Drummer",url:"https://www.moderndrummer.com/drum-videos/steve-smith-vital-information-tour-kit-rundown/"},{title:"Steve Smith's Journey 1980 Sonor Phonic set - Donn Bennett Drum Studio",url:"https://donnbennett.com/drums/steve-smiths-journey-1980-sonor-phonic-11-piece-set-departure-tour-captured-frontiers-escape-albums-vital-information-platinum-album-more-authenticated-99995-00/"},{title:"Steve Smith (drummer) - Wikipedia",url:W("Steve_Smith_(drummer)")}]},
+{id:"jim-keltner",name:"Jim Keltner",ko:"짐 켈트너",alias:["traveling wilburys","트래블링 윌버리스","session drummer","세션 드러머"],role:"드럼 · 세션 (존 레논, 조지 해리슨, 밥 딜런 등)",part:"drums",country:"intl",rank:"RS100Drums #38",
+blurb:"존 레논·조지 해리슨·밥 딜런·라이 쿠더 등 수많은 음반에 참여한 미국 세션 드러머로, DW 드럼과 Paiste 심벌을 엔도스한다.",
+eras:[
+{title:"Steely Dan – \"Josie\" (Aja)",kind:"studio",from:1977,to:1977,where:"미국 LA 스튜디오",note:"위키백과에 따르면 이 곡에서 Vistalite 키트를 썼는데, 세션에서 그 키트를 쓴 유일한 경우였다. 크리스마스 선물로 받은 리벳 달린 쓰레기통 뚜껑으로 패턴을 오버더빙하기도 했다.",chain:["ludwig-vistalite"],other:["keltner-garbage-can-lid"]}],
+sources:[{title:"Jim Keltner - Wikipedia",url:W("Jim_Keltner")},{title:"Jim Keltner's Gear - Equipboard",url:EB("jim-keltner")}]},
+{id:"bill-ward",name:"Bill Ward",ko:"빌 워드",alias:["black sabbath","블랙 사바스","블랙사바스"],role:"드럼 · 블랙 사바스",part:"drums",country:"intl",rank:"RS100Drums #42",
+blurb:"블랙 사바스의 원년 드러머로, 빅밴드 재즈에서 영향을 받은 스윙감으로 초기 헤비메탈 드럼을 만들었다.",
+eras:[
+{title:"Black Sabbath / Paranoid 시기",kind:"studio",from:1970,to:1972,where:"영국 스튜디오",note:"위키백과는 초기 블랙 사바스 시절 Ludwig·Slingerland 키트와 Zyn·Zildjian 심벌을 썼다고 적는다. 그레이 리플 Ludwig(22 베이스, 12 탐, 18 플로어)와 Supra-Phonic 400 스네어 구성은 사진 자료 기준이며 어느 앨범인지는 특정되지 않는다.",chain:["ludwig-gray-ripple","ludwig-supraphonic-400","zildjian-a-cymbals"],other:[]},
+{title:"Paris 1970 (TV 라이브)",kind:"live",from:1970,to:1970,where:"프랑스 파리 (1970년 12월)",note:"Equipboard는 1970년 파리 공연 영상 등에서 Slingerland 키트를 쓰는 모습이 확인된다고 정리한다.",chain:["slingerland-kit","zildjian-a-cymbals"],other:[]}],
+sources:[{title:"Bill Ward (musician) - Wikipedia",url:W("Bill_Ward_(musician)")},{title:"Bill Ward's Gear - Equipboard",url:EB("bill-ward")}]},
+{id:"billy-cobham",name:"Billy Cobham",ko:"빌리 코햄",alias:["mahavishnu orchestra","마하비슈누 오케스트라","spectrum","스펙트럼"],role:"드럼 · 마하비슈누 오케스트라, 솔로",part:"drums",country:"intl",rank:"RS100Drums #45",
+blurb:"마하비슈누 오케스트라와 솔로작 'Spectrum'으로 재즈 퓨전 드럼을 대표한 파나마 출신 드러머로, 대형 투명 아크릴 키트와 오픈 핸드 주법으로 유명하다.",
+eras:[
+{title:"Crosswinds / Total Eclipse",kind:"studio",from:1974,to:1974,where:"미국 스튜디오",note:"위키백과에 따르면 'Crosswinds'에서 알 더피(Al Duffy)가 만든 파이버글래스 셸 스네어와 더피 제작 체인 드라이브 베이스 페달을 썼다.",chain:["duffy-fiberglass-snare"],other:[]},
+{title:"1970년대 중반 투어 (Live On Tour In Europe 등)",kind:"live",from:1975,to:1976,where:"유럽·미국 투어",note:"70년대 중반 키트는 Fibes 투명 아크릴 세트 기반으로 Fibes 베이스 드럼 2개, 더피 스네어, North 플레어 탐, Zildjian 심벌 5장, 36인치 공으로 구성됐다. 더피 공 드럼 2개는 드럼 테크 제프 오첼트리가 개조했다. 특정 공연과의 대응은 출처에 명시되지 않는다.",chain:["fibes-acrylic-kit","duffy-fiberglass-snare","duffy-gong-drum","zildjian-a-cymbals"],other:["symphonic-gong"]},
+{title:"Jack Bruce & Friends",kind:"live",from:1980,to:1980,where:"투어",note:"Tama가 설계한 대형 커스텀 키트로, 페달이 연동된 베이스 드럼 3개와 피콜로 스네어, Hinger Space Tone 스네어를 포함한 스네어 3개를 썼다.",chain:["tama-cobham-custom-1980"],other:[]}],
+sources:[{title:"Billy Cobham - Wikipedia",url:W("Billy_Cobham")}]},
+{id:"dave-lombardo",name:"Dave Lombardo",ko:"데이브 롬바르도",alias:["slayer","슬레이어","testament","테스타먼트","fantomas","판토마스","dead cross"],role:"드럼 · 슬레이어, 테스타먼트",part:"drums",country:"intl",rank:"RS100Drums #47",
+blurb:"슬레이어의 'Reign in Blood' 등에서 빠른 더블 베이스 드럼으로 스래시 메탈 드럼의 기준을 만든 쿠바 출신 드러머다.",
+eras:[
+{title:"World Painted Blood Tour",kind:"live",from:2010,to:2010,where:"슬레이어 투어",note:"독일 인터뷰를 인용한 Equipboard 기록에 따르면 2010년 투어 키트는 'World Painted Blood' 전용 마감의 ddrum USA Custom으로, 24x18 베이스 드럼 2개, 14x7 스네어, 탐 4개, 플로어 탐 2개였다. 심벌은 Paiste 엔도서지만 이 투어의 모델은 확인되지 않는다.",chain:["ddrum-usa-custom","paiste-cymbals"],other:[]}],
+sources:[{title:"Dave Lombardo - Wikipedia",url:W("Dave_Lombardo")},{title:"Dave Lombardo's Gear - Equipboard",url:EB("dave-lombardo")}]},
+{id:"cozy-powell",name:"Cozy Powell",ko:"코지 파웰",alias:["rainbow","레인보우","whitesnake","화이트스네이크","black sabbath","블랙 사바스","jeff beck group","제프 벡 그룹"],role:"드럼 · 레인보우, 화이트스네이크, 블랙 사바스",part:"drums",country:"intl",rank:"RS100Drums #50",
+blurb:"제프 벡 그룹·레인보우·화이트스네이크·블랙 사바스를 거친 영국 하드록 드러머로, 대형 더블 베이스 키트와 1971년부터 이어진 Paiste 심벌로 알려졌다.",
+eras:[
+{title:"Rising / 1976 Tour",kind:"live",from:1976,to:1976,where:"레인보우 투어 (Record Mirror 1976년 기사)",note:"Record Mirror 1976년 기사에 따르면 26x20 베이스 드럼 2개, 14x10 탐 2개, 16x16 플로어 2개의 커스텀 Ludwig 레드 스파클 키트에 Premier 250 베이스 페달을 달았다. 같은 해 Paiste 셋업은 2002 시리즈로 구성됐다.",chain:["ludwig-red-sparkle","paiste-2002"],other:[]},
+{title:"Long Live Rock 'n' Roll 시기",kind:"live",from:1977,to:1978,where:"레인보우 투어",note:"MusicRadar는 레인보우 시절 크롬 Yamaha 키트를 언급하며 첫 Yamaha 키트용 스티커가 1977년에 인쇄됐다고 적는다. Paiste의 1978년 셋업은 2002와 Formula 602를 섞었다. 정확한 교체 시점은 출처마다 엇갈린다.",chain:["yamaha-chrome-kit",["paiste-2002","paiste-formula-602"]],other:[]},
+{title:"Headless Cross",kind:"studio",from:1989,to:1989,where:"블랙 사바스",note:"Paiste의 1989년 셋업은 3000 시리즈 Power Crash·Power Ride 위주였다. 이 시기 드럼 키트 모델은 출처에서 확인되지 않아 생략했다.",chain:["paiste-3000"],other:[]}],
+sources:[{title:"Cozy Powell - Rainbow tribute (Record Mirror 1976 reprint)",url:"https://www.rainbowfanclan.com/vintage/specials/cozy-tribute/cozy-tribute-pt14.html"},{title:"Cozy Powell - Paiste",url:"https://www.paiste.com/en/musicians/cozy-powell"},{title:"In Pictures: Vintage Cozy Powell Kit - MusicRadar",url:"https://www.musicradar.com/rhythm/in-pictures-vintage-cozy-powell-kit-273359"},{title:"Cozy Powell - Wikipedia",url:W("Cozy_Powell")}]},
+{id:"alex-van-halen",name:"Alex Van Halen",ko:"알렉스 반 헤일런",alias:["van halen","반 헤일런","밴 헤일런","avh"],role:"드럼 · 반 헤일런",part:"drums",country:"intl",rank:"RS100Drums #51",
+blurb:"반 헤일런의 드러머이자 에디 반 헤일런의 형으로, '브라운 사운드'라는 말을 자신의 스네어 소리를 가리키려고 만들었다고 알려져 있다.",
+eras:[
+{title:"Fair Warning Tour",kind:"live",from:1981,to:1981,where:"미국 투어",note:"Equipboard에 인용된 인터뷰에서 셸이 부러진 뒤 파이버글래스 코팅을 한 Vistalite를 두고 '81년에 쓴 것'이라고 말했다. 심벌은 Paiste 2002 계열(20인치 차이나, 15인치 사운드 엣지 하이햇 등)을 썼다.",chain:["ludwig-vistalite","paiste-2002"],other:[]}],
+sources:[{title:"Alex Van Halen's Gear - Equipboard",url:EB("alex-van-halen")},{title:"Alex Van Halen - Wikipedia",url:W("Alex_Van_Halen")}]},
+{id:"matt-cameron",name:"Matt Cameron",ko:"맷 캐머런",alias:["soundgarden","사운드가든","pearl jam","펄 잼","펄잼"],role:"드럼 · 사운드가든, 펄 잼",part:"drums",country:"intl",rank:"RS100Drums #52",
+blurb:"사운드가든과 펄 잼에서 활동한 시애틀 드러머로, 변박이 많은 그런지 곡들을 연주했다.",
+eras:[
+{title:"Badmotorfinger",kind:"live",from:1991,to:1992,where:"사운드가든 투어",note:"Modern Drummer 1992년 11월호 기준 그레이 슬레이트 DW 키트(14x6 스네어, 22x18 킥, 12·13 탐, 15 플로어)를 썼다. 심벌은 19인치 Zildjian A 록 크래시 2~3장 위주였고 이 무렵 차이나는 뺐다.",chain:["dw-kit","zildjian-a-cymbals"],other:[]},
+{title:"Superunknown",kind:"studio",from:1993,to:1994,where:"미국 시애틀 Bad Animals 스튜디오",note:"위키백과에 따르면 블랙 글로스 DW 키트(12·13·14 탐, 16 플로어, 24x16 베이스)를 썼고, 'Black Hole Sun'에서는 심벌을 모두 라이드로 썼다.",chain:["dw-kit","zildjian-a-cymbals"],other:[]},
+{title:"Down on the Upside",kind:"studio",from:1996,to:1996,where:"미국 시애틀",note:"이 무렵 캐나다 커스텀 제작사 Ayotte를 엔도스하며 내추럴 메이플 Ayotte 키트로 바꿨다.",chain:["ayotte-maple-kit"],other:[]},
+{title:"Riot Act ~ Backspacer (펄 잼)",kind:"studio",from:2002,to:2009,where:"펄 잼",note:"2002년 Yamaha로 옮기며 Birch Custom Absolute 키트를 썼고, 2009년 Oak Custom으로 바꿨다.",chain:[["yamaha-birch-custom-absolute","yamaha-oak-custom"]],other:[]}],
+sources:[{title:"Matt Cameron - Wikipedia",url:W("Matt_Cameron")},{title:"Matt Cameron's Gear - Equipboard",url:EB("matt-cameron")}]},
+{id:"jimmy-chamberlin",name:"Jimmy Chamberlin",ko:"지미 체임벌린",alias:["smashing pumpkins","스매싱 펌킨스","zwan","즈완"],role:"드럼 · 스매싱 펌킨스",part:"drums",country:"intl",rank:"RS100Drums #53",
+blurb:"스매싱 펌킨스의 드러머로, 재즈 기반의 손기술을 얼터너티브 록에 가져온 연주로 평가받는다.",
+eras:[
+{title:"Siamese Dream",kind:"studio",from:1992,to:1993,where:"미국 조지아주 매리에타 Triclops Sound 등",note:"Equipboard는 1994~2010년 Yamaha 엔도서 시절의 Maple Custom 키트가 'Siamese Dream'과 초기 'Mellon Collie' 시기에 쓰였다고 정리한다.",chain:["yamaha-maple-custom"],other:[]},
+{title:"Lollapalooza 1994 / Mellon Collie World Tour",kind:"live",from:1994,to:1996,where:"미국·세계 투어",note:"같은 Maple Custom 키트에 1994년에는 Sabian HH 퓨전 하이햇과 AAX 메탈 크래시, 1996년에는 AA 하이햇과 19인치 AA 크래시를 쓴 기록이 있다.",chain:["yamaha-maple-custom","sabian-aa"],other:[]},
+{title:"Machina Tour ~ Zeitgeist",kind:"live",from:2000,to:2007,where:"스매싱 펌킨스·즈완 활동",note:"1999~2009년에는 Maple Custom Absolute를 주로 썼다. 2000년 투어에는 커스텀 그린 마감이었고, 'Zeitgeist'(2007) 키트는 60도 베어링 엣지였다고 위키백과는 적는다.",chain:["yamaha-maple-custom-absolute"],other:[]}],
+sources:[{title:"Jimmy Chamberlin - Wikipedia",url:W("Jimmy_Chamberlin")},{title:"Jimmy Chamberlin's Gear - Equipboard",url:EB("jimmy-chamberlin")}]},
+{id:"max-weinberg",name:"Max Weinberg",ko:"맥스 와인버그",alias:["e street band","이 스트리트 밴드","bruce springsteen","브루스 스프링스틴","mighty max"],role:"드럼 · E 스트리트 밴드",part:"drums",country:"intl",rank:"RS100Drums #55",
+blurb:"브루스 스프링스틴의 E 스트리트 밴드 드러머로, 'Born to Run' 녹음 때 스네어를 종이 타월로 덮어 멤피스 소울 느낌을 낸 일화로 유명하다.",
+eras:[
+{title:"Springsteen & E Street Band 2023 Tour",kind:"live",from:2023,to:2023,where:"미국·유럽 투어",note:"Modern Drummer 투어 키트 영상 기준 9x13 탐, 16x16 플로어, 14x22 베이스의 DW Collector's 4피스와 15인치 Zildjian K 팻 하이햇, K 스위트 크래시를 썼다. 예비 스네어는 Ludwig Keystone 6.5x14였다.",chain:["dw-collectors","zildjian-k-cymbals"],other:[]}],
+sources:[{title:"Max Weinberg - Wikipedia",url:W("Max_Weinberg")},{title:"Max Weinberg Bruce Springsteen Tour Kit Rundown - Modern Drummer",url:"https://www.moderndrummer.com/drum-videos/max-weinberg-bruce-springsteen-tour-kit-rundown/"},{title:"Max Weinberg's Gear - Equipboard",url:EB("max-weinberg")}]},
+{id:"sheila-e",name:"Sheila E.",ko:"실라 E.",alias:["sheila escovedo","실라 에스코베도","prince","프린스","the glamorous life"],role:"드럼·퍼커션 · 솔로, 프린스",part:"drums",country:"intl",rank:"RS100Drums #58",
+blurb:"'The Glamorous Life'로 데뷔한 미국 퍼커셔니스트·드러머로, 프린스의 Sign o' the Times 투어에서 음악감독을 맡았다.",
+eras:[
+{title:"The Glamorous Life Tour",kind:"live",from:1984,to:1985,where:"미국 투어",note:"위키백과는 카우벨 두 개를 단 커스텀 팀발레스를 대표 악기로 꼽는다. 같은 구성이 이후 LP 시그니처 팀발레스로 나왔지만, 이 투어 당시 팀발레스 제조사는 출처에서 확인되지 않는다.",chain:["sheila-e-timbales"],other:[]}],
+sources:[{title:"Sheila E. - Wikipedia",url:W("Sheila_E.")},{title:"Sheila E.'s Gear - Equipboard",url:EB("sheila-e")}]},
+{id:"jim-gordon",name:"Jim Gordon",ko:"짐 고든",alias:["derek and the dominos","데릭 앤 더 도미노스","wrecking crew","레킹 크루"],role:"드럼 · 데릭 앤 더 도미노스, 세션",part:"drums",country:"intl",rank:"RS100Drums #59",
+blurb:"60~70년대 LA 세션 드러머로 'Pet Sounds', 'Imagine', 'Layla and Other Assorted Love Songs' 등에 참여했다.",
+eras:[
+{title:"Layla and Other Assorted Love Songs",kind:"studio",from:1970,to:1970,where:"미국 마이애미 Criteria Studios",note:"드러머 데이터베이스 Drummerszone은 그의 드럼 브랜드를 Gretsch로 적지만 키트 모델이나 이 앨범과의 연결은 밝히지 않아, 확인된 정보는 브랜드뿐이다.",chain:["gretsch-kit"],other:[]}],
+sources:[{title:"Jim Gordon (musician) - Wikipedia",url:W("Jim_Gordon_(musician)")},{title:"Jim Gordon profile - Drummerszone",url:"https://drummerszone.com/artists/jim-gordon/4507/profile/"}]},
+{id:"mick-fleetwood",name:"Mick Fleetwood",ko:"믹 플리트우드",alias:["fleetwood mac","플리트우드 맥","플리트우드맥"],role:"드럼 · 플리트우드 맥",part:"drums",country:"intl",rank:"RS100Drums #60",
+blurb:"플리트우드 맥의 공동 창립자이자 드러머로, 'Rumours' 등에서 단순하고 무게감 있는 그루브를 연주했다.",
+eras:[
+{title:"Rumours",kind:"studio",from:1976,to:1977,where:"미국 캘리포니아 Record Plant (소살리토) 등",note:"위키백과에 따르면 라이브에서는 Ludwig, 스튜디오에서는 Sonor를 썼고 심벌은 60년대 말~90년대 초 Paiste였다. 엔지니어 켄 캘럿은 킥에 Sennheiser MD 441, 스네어에 AKG C414, 오버헤드에 AKG C451을 썼다고 밝혔다.",chain:["sonor-kit","paiste-cymbals"],other:["sennheiser-md441","akg-c414-comb","akg-c451"]},
+{title:"Rumours Tour",kind:"live",from:1977,to:1978,where:"세계 투어",note:"대형 베이스 드럼과 탐 때문에 일부러 Ludwig를 골라 라이브에 썼다고 위키백과는 적는다.",chain:["ludwig-kit","paiste-cymbals"],other:[]},
+{title:"Tusk Tour",kind:"live",from:1979,to:1980,where:"세계 투어",note:"Tusk 투어 무렵 Ludwig와 Sonor를 모두 접고 Tama로 바꿨다. Ludwig의 품질 저하와 Sonor 베이스 드럼이 체격에 맞지 않은 점이 이유였다.",chain:["tama-drum-kit","paiste-cymbals"],other:[]},
+{title:"Say You Will Tour",kind:"live",from:2003,to:2004,where:"북미·유럽 투어",note:"오대호 바닥에서 건져 올린 목재로 만든 키트를 썼다. 1994년 무렵 Zildjian으로 옮겼고 40인치 Zildjian 공도 쓴다.",chain:["fleetwood-great-lakes-kit","zildjian-cymbals"],other:[]}],
+sources:[{title:"Mick Fleetwood - Wikipedia",url:W("Mick_Fleetwood")},{title:"Mick Fleetwood's Gear - Equipboard",url:EB("mick-fleetwood")}]},
+{id:"clem-burke",name:"Clem Burke",ko:"클렘 버크",alias:["blondie","블론디","eurythmics","유리스믹스"],role:"드럼 · 블론디",part:"drums",country:"intl",rank:"RS100Drums #61",
+blurb:"블론디의 원년 드러머로, 펑크와 뉴웨이브에 60년대 팝 드럼의 에너지를 섞은 연주를 했다.",
+eras:[
+{title:"Blondie 2023 Tour",kind:"live",from:2023,to:2023,where:"미국 LA 그릭 시어터 (Modern Drummer 촬영), 코첼라·글래스턴베리",note:"Modern Drummer 투어 키트 영상에서 메인 투어 키트로 골드 글래스 마감 DW Collector's(14 탐, 24x16 베이스, 16·18 플로어)와 Ludwig Black Beauty 14x6.5 스네어, Zildjian A 심벌, Roland Octapad를 보여줬다.",chain:["dw-collectors","ludwig-black-beauty","zildjian-a-cymbals"],other:["roland-octapad-spd30"]}],
+sources:[{title:"Clem Burke Blondie Tour Kit Rundown - Modern Drummer",url:"https://www.moderndrummer.com/drum-videos/clem-burke-blondie-tour-kit-rundown/"},{title:"Clem Burke's Gear - Equipboard",url:EB("clem-burke")},{title:"Clem Burke - Wikipedia",url:W("Clem_Burke")}]},
+{id:"tony-thompson",name:"Tony Thompson",ko:"토니 톰슨",alias:["chic","시크","the power station","파워 스테이션"],role:"드럼 · 시크, 파워 스테이션",part:"drums",country:"intl",rank:"RS100Drums #62",
+blurb:"시크와 파워 스테이션의 드러머로, 데이비드 보위 'Let's Dance'와 마돈나 'Like a Virgin'에도 참여했다.",
+eras:[
+{title:"The Power Station",kind:"studio",from:1984,to:1985,where:"미국 뉴욕 Power Station 스튜디오",note:"1985년 인터뷰 기준 체리 레드 Yamaha Recording 키트(24 베이스, 12~18 탐 5개)와 6.5인치 Yamaha 스네어, Zildjian 페이퍼 신 크래시를 썼다. 거대한 게이트 드럼 소리는 돔형 천장의 라이브 룸과 세게 치는 주법에서 나왔다고 기사들은 설명한다.",chain:["yamaha-recording-custom","zildjian-a-cymbals"],other:[]}],
+sources:[{title:"Dr Beat: Tony Thompson - International Musician & Recording World, Oct 1985 (Muzines)",url:"https://www.muzines.co.uk/articles/dr-beat/12670"},{title:"Batters The Power Station - One Two Testing, May 1985 (Muzines)",url:"https://www.muzines.co.uk/articles/batters-the-power-station/11741"},{title:"Tony Thompson (drummer) - Wikipedia",url:W("Tony_Thompson_(drummer)")}]}
+];
+const gear={
+"sonor-phonic-oak":{name:"Sonor Phonic (Oak Veneer)",cat:"drum",color:"#b4834f",maker:"Sonor · 1980",desc:"9플라이 비치 셸에 오크 베니어 마감을 한 독일 Sonor의 상급 키트로, 스티브 스미스는 베이스 드럼 4개짜리 대형 구성으로 썼다."},
+"keltner-garbage-can-lid":{name:"Garbage Can Lid (riveted)",cat:"other",color:"#9a9a9a",maker:"선물받은 개조품",desc:"리벳을 단 쓰레기통 뚜껑으로, 짐 켈트너가 스틸리 댄 'Josie'에서 오버더빙 퍼커션으로 썼다."},
+"ludwig-gray-ripple":{name:"Ludwig Kit (Gray Ripple)",cat:"drum",color:"#8d8f93",maker:"Ludwig · 1960년대 후반",desc:"회색 물결무늬 랩 마감의 Ludwig 키트로, 빌 워드의 초기 블랙 사바스 사진에서 확인된다."},
+"ludwig-supraphonic-400":{name:"Ludwig Supra-Phonic 400",cat:"drum",color:"#c9ccd0",maker:"Ludwig",desc:"크롬 도금 알루미늄 셸의 14x5 스네어로, 수많은 록·팝 녹음에 쓰인 표준 모델이다."},
+"duffy-fiberglass-snare":{name:"Al Duffy Fiberglass Snare",cat:"drum",color:"#d9d2c3",maker:"Al Duffy · 1970년대 (커스텀)",desc:"드럼 제작자 알 더피가 빌리 코햄을 위해 만든 파이버글래스 셸 스네어다."},
+"duffy-gong-drum":{name:"Duffy Gong Drum",cat:"drum",color:"#e5e1d8",maker:"Al Duffy (커스텀, 제프 오첼트리 개조)",desc:"한쪽 면만 헤드를 씌운 대구경 공 베이스 드럼으로, 코햄의 70년대 키트에 2개가 들어갔다."},
+"fibes-acrylic-kit":{name:"Fibes Acrylic Kit",cat:"drum",color:"#dfe7ea",maker:"Fibes · 1970년대",desc:"투명 아크릴 셸 드럼으로, 코햄의 70년대 중반 대형 세트의 바탕이 됐다."},
+"tama-cobham-custom-1980":{name:"Tama Custom Kit (Billy Cobham, 1980)",cat:"drum",color:"#2b2b2b",maker:"Tama · 1980",desc:"페달이 연동된 베이스 드럼 3개와 스네어 3개를 갖춘 Tama 설계 대형 커스텀 키트다."},
+"ddrum-usa-custom":{name:"ddrum USA Custom",cat:"drum",color:"#7a1414",maker:"ddrum",desc:"ddrum의 미국 제작 상급 어쿠스틱 드럼 라인으로, 롬바르도는 2010년 슬레이어 투어에 'World Painted Blood' 마감으로 썼다."},
+"ludwig-red-sparkle":{name:"Ludwig Kit (Red Sparkle)",cat:"drum",color:"#b3202a",maker:"Ludwig · 1970년대",desc:"레드 스파클 마감의 Ludwig 대형 더블 베이스 키트로, 코지 파웰의 레인보우 초기 셋업이다."},
+"yamaha-chrome-kit":{name:"Yamaha Drum Kit (Chrome)",cat:"drum",color:"#d5d8dc",maker:"Yamaha · 1977년경",desc:"크롬 마감 Yamaha 키트로, 코지 파웰이 레인보우 시절 Ludwig 대신 쓰기 시작했다."},
+"paiste-formula-602":{name:"Paiste Formula 602",cat:"other",color:"#d6b15e",maker:"Paiste · 스위스",desc:"Paiste의 고급 심벌 라인으로, 밝고 맑은 소리로 재즈와 록에 두루 쓰였다."},
+"paiste-3000":{name:"Paiste 3000",cat:"other",color:"#c9a04e",maker:"Paiste · 1980년대",desc:"2002와 같은 CuSn8 청동으로 만든 80년대 Paiste 라인으로, Power Crash·Power Ride 등 헤비한 모델이 있었다."},
+"dw-kit":{name:"DW Drum Kit",cat:"drum",color:"#3a3a3a",maker:"Drum Workshop · 미국",desc:"미국 캘리포니아 Drum Workshop의 드럼 키트로, 맷 캐머런은 사운드가든 시절 그레이 슬레이트·블랙 글로스 마감을 썼다."},
+"ayotte-maple-kit":{name:"Ayotte Maple Kit",cat:"drum",color:"#d8b483",maker:"Ayotte · 캐나다",desc:"캐나다 커스텀 제작사 Ayotte의 메이플 셸 키트로, 맷 캐머런이 'Down on the Upside' 무렵 썼다."},
+"yamaha-birch-custom-absolute":{name:"Yamaha Birch Custom Absolute",cat:"drum",color:"#5a3b2a",maker:"Yamaha · 일본",desc:"버치 셸의 Yamaha 상급 키트로, 맷 캐머런이 2002년 Yamaha로 옮기며 처음 썼다."},
+"yamaha-oak-custom":{name:"Yamaha Oak Custom",cat:"drum",color:"#6b4a2b",maker:"Yamaha · 일본",desc:"오크 셸의 Yamaha 키트로, 맷 캐머런이 2009년부터 썼다."},
+"yamaha-maple-custom":{name:"Yamaha Maple Custom",cat:"drum",color:"#a5652f",maker:"Yamaha · 1990년대",desc:"메이플 셸의 Yamaha 상급 키트로, 지미 체임벌린이 'Siamese Dream' 시기에 썼다."},
+"yamaha-maple-custom-absolute":{name:"Yamaha Maple Custom Absolute",cat:"drum",color:"#4f7a3a",maker:"Yamaha · 1999~",desc:"Maple Custom의 후속 상급 라인으로, 체임벌린은 1999~2009년 여러 마감으로 썼다."},
+"zildjian-k-cymbals":{name:"Zildjian K Cymbals",cat:"other",color:"#a9873f",maker:"Zildjian · 미국",desc:"어둡고 복합적인 음색의 Zildjian K 라인 심벌이다."},
+"zildjian-cymbals":{name:"Zildjian Cymbals",cat:"other",color:"#c8a449",maker:"Zildjian · 미국",desc:"미국 Zildjian의 심벌로, 구체적 모델 구성은 출처마다 다르다."},
+"sheila-e-timbales":{name:"Sheila E. Custom Timbales",cat:"drum",color:"#c0c4c8",maker:"커스텀 (이후 LP 시그니처로 출시)",desc:"카우벨 두 개를 단 팀발레스 세트로, 실라 E.의 대표 악기다."},
+"sennheiser-md441":{name:"Sennheiser MD 441",cat:"mic",color:"#2a2a2a",maker:"Sennheiser · 독일",desc:"다이내믹 마이크로, 'Rumours' 녹음에서 킥 드럼에 쓰였다."},
+"akg-c414-comb":{name:"AKG C414 E/C (comb)",cat:"mic",color:"#3b3b3b",maker:"AKG · 오스트리아",desc:"초기형 C414 콘덴서 마이크로, 'Rumours'에서 스네어에 쓰였다."},
+"akg-c451":{name:"AKG C451",cat:"mic",color:"#4a4a4a",maker:"AKG · 오스트리아",desc:"소형 다이어프램 콘덴서 마이크로, 'Rumours'에서 오버헤드로 쓰였다."},
+"tama-drum-kit":{name:"Tama Drum Kit",cat:"drum",color:"#2d2d2d",maker:"Tama · 일본",desc:"일본 Tama의 드럼 키트로, 플리트우드는 Tusk 투어 무렵부터 썼다."},
+"fleetwood-great-lakes-kit":{name:"Great Lakes Sunken Wood Kit",cat:"drum",color:"#7a5531",maker:"제작사 출처 미기재",desc:"오대호 바닥에서 건져 올린 목재로 셸을 만든 키트로, 플리트우드가 Say You Will 투어에서 썼다."},
+"roland-octapad-spd30":{name:"Roland Octapad SPD-30",cat:"other",color:"#1e1e1e",maker:"Roland · 일본",desc:"8개 패드를 갖춘 Roland 전자 퍼커션 패드다."}
+};
+require('fs').writeFileSync('/home/user/rig-archive/data/batch-d2.json',JSON.stringify({artists,gear},null,1));

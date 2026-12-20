@@ -1,0 +1,126 @@
+{
+ "part": "guitar",
+ "country": "intl",
+ "artists": [
+  {
+   "name": "Sister Rosetta Tharpe",
+   "rank": "RS250 #6"
+  },
+  {
+   "name": "Joni Mitchell",
+   "rank": "RS250 #9"
+  },
+  {
+   "name": "Jimmy Nolen",
+   "rank": "RS250 #12"
+  },
+  {
+   "name": "Robert Johnson",
+   "rank": "RS250 #16"
+  },
+  {
+   "name": "Mother Maybelle Carter",
+   "rank": "RS250 #17"
+  },
+  {
+   "name": "Freddie King",
+   "rank": "RS250 #19"
+  },
+  {
+   "name": "James Burton",
+   "rank": "RS250 #24"
+  },
+  {
+   "name": "Eddie Hazel",
+   "rank": "RS250 #29"
+  },
+  {
+   "name": "Elizabeth Cotten",
+   "rank": "RS250 #36"
+  },
+  {
+   "name": "Malcolm Young",
+   "rank": "RS250 #38"
+  },
+  {
+   "name": "Chet Atkins",
+   "rank": "RS250 #39"
+  },
+  {
+   "name": "John Fahey",
+   "rank": "RS250 #40"
+  },
+  {
+   "name": "Bo Diddley",
+   "rank": "RS250 #41"
+  },
+  {
+   "name": "Vernon Reid",
+   "rank": "RS250 #42"
+  },
+  {
+   "name": "Ed O'Brien",
+   "rank": "RS250 #43"
+  },
+  {
+   "name": "Johnny Ramone",
+   "rank": "RS250 #44"
+  },
+  {
+   "name": "Steve Cropper",
+   "rank": "RS250 #45"
+  },
+  {
+   "name": "Frank Zappa",
+   "rank": "RS250 #46"
+  },
+  {
+   "name": "Curtis Mayfield",
+   "rank": "RS250 #48"
+  },
+  {
+   "name": "PJ Harvey",
+   "rank": "RS250 #49"
+  },
+  {
+   "name": "Elmore James",
+   "rank": "RS250 #50"
+  },
+  {
+   "name": "Tom Verlaine",
+   "rank": "RS250 #51"
+  },
+  {
+   "name": "John Lee Hooker",
+   "rank": "RS250 #52"
+  },
+  {
+   "name": "Trey Anastasio",
+   "rank": "RS250 #53"
+  },
+  {
+   "name": "Mick Taylor",
+   "rank": "RS250 #55"
+  },
+  {
+   "name": "Lee Ranaldo",
+   "rank": "RS250 #57"
+  },
+  {
+   "name": "Robert Fripp",
+   "rank": "RS250 #59"
+  },
+  {
+   "name": "Scotty Moore",
+   "rank": "RS250 #60"
+  },
+  {
+   "name": "Richard Thompson",
+   "rank": "RS250 #63"
+  },
+  {
+   "name": "Carrie Brownstein",
+   "rank": "RS250 #64"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# 맥에서 빌드가 되는지만 확인합니다(서명·업로드 없음). Actions 탭에서 손으로 실행합니다.
+# 실제 앱스토어 제출은 docs/APPLE.md 순서대로 Mac의 Xcode로 합니다.
+name: apple-check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin,aarch64-apple-ios
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - run: npm ci
+      - name: Build universal Mac app (unsigned)
+        run: npx tauri build --bundles app --target universal-apple-darwin --no-sign
+      - name: Compile for iPhone (Rust part only)
+        working-directory: src-tauri
+        run: cargo build --release --lib --target aarch64-apple-ios
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac-app-unsigned
+          path: src-tauri/target/universal-apple-darwin/release/bundle/macos/*.app

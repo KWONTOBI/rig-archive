@@ -1,0 +1,93 @@
+{
+ "part": "guitar",
+ "country": "intl",
+ "artists": [
+  {
+   "name": "Paul Gilbert"
+  },
+  {
+   "name": "Jason Becker"
+  },
+  {
+   "name": "Synyster Gates"
+  },
+  {
+   "name": "Misha Mansoor"
+  },
+  {
+   "name": "Plini"
+  },
+  {
+   "name": "Mateus Asato"
+  },
+  {
+   "name": "Tom Misch"
+  },
+  {
+   "name": "Jeff Loomis"
+  },
+  {
+   "name": "Alexi Laiho"
+  },
+  {
+   "name": "Michael Amott"
+  },
+  {
+   "name": "Herman Li"
+  },
+  {
+   "name": "Chris Broderick"
+  },
+  {
+   "name": "Kiko Loureiro"
+  },
+  {
+   "name": "Jim Root"
+  },
+  {
+   "name": "Mick Thomson"
+  },
+  {
+   "name": "Matt Heafy"
+  },
+  {
+   "name": "Joe Duplantier"
+  },
+  {
+   "name": "Mikael Åkerfeldt"
+  },
+  {
+   "name": "Devin Townsend"
+  },
+  {
+   "name": "Steven Wilson"
+  },
+  {
+   "name": "Buckethead"
+  },
+  {
+   "name": "Alex Skolnick"
+  },
+  {
+   "name": "Jeff Hanneman"
+  },
+  {
+   "name": "Chuck Schuldiner"
+  },
+  {
+   "name": "Daron Malakian"
+  },
+  {
+   "name": "Wes Borland"
+  },
+  {
+   "name": "Stephen Carpenter"
+  },
+  {
+   "name": "Mark Morton"
+  },
+  {
+   "name": "John 5"
+  }
+ ]
+}

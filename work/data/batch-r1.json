@@ -1,0 +1,3110 @@
+{
+ "artists": [
+  {
+   "id": "paul-gilbert",
+   "name": "Paul Gilbert",
+   "ko": "폴 길버트",
+   "alias": [
+    "paul gilbert",
+    "길버트",
+    "racer x",
+    "레이서 엑스",
+    "mr. big",
+    "mr big",
+    "미스터 빅"
+   ],
+   "role": "기타 · 레이서 엑스, 미스터 빅, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "레이서 엑스와 미스터 빅에서 활동하고 솔로 음반을 내 온 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Lean into It",
+     "kind": "studio",
+     "from": 1991,
+     "to": 1991,
+     "where": "미스터 빅 2집 녹음 (장소 미상)",
+     "note": "1991년부터 쓴 시그니처 PGM300 시기로, 미스터 빅 시절 로킹 트레몰로를 떼고 고정 브리지로 바꿔 썼다. 녹음 앰프는 확인되지 않아 기타만 적었다.",
+     "chain": [
+      "ibanez-pgm300"
+     ],
+     "other": []
+    },
+    {
+     "title": "Get Out of My Yard Tour",
+     "kind": "live",
+     "from": 2007,
+     "to": 2007,
+     "where": "프랑스 파리 공연 등",
+     "note": "일본어 위키백과는 마샬 빈티지 모던 2466 헤드와 425 캐비닛을 적고 있으나, 같은 투어에 Laney GH100L을 썼다는 기록도 있어 증언이 엇갈린다. 이 공연의 기타는 확인되지 않았다.",
+     "chain": [
+      "marshall-vm-2466",
+      "marshall-vm-425"
+     ],
+     "other": [
+      "laney-gh100l"
+     ]
+    },
+    {
+     "title": "Mr. Big Reunion Tour",
+     "kind": "live",
+     "from": 2009,
+     "to": 2009,
+     "where": "미스터 빅 재결성 투어",
+     "note": "사케 '기쿠스이' 병에서 디자인을 딴 파이어맨 PGM-FRM2를 들었다. 이 시기 레이니와 계약했지만 앰프 모델명은 확인되지 않았다.",
+     "chain": [
+      "ibanez-pgm-frm2"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Paul Gilbert – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Paul_Gilbert"
+    },
+    {
+     "title": "ポール・ギルバート – Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%AE%E3%83%AB%E3%83%90%E3%83%BC%E3%83%88"
+    },
+    {
+     "title": "Paul Gilbert Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/paul-gilbert"
+    }
+   ]
+  },
+  {
+   "id": "jason-becker",
+   "name": "Jason Becker",
+   "ko": "제이슨 베커",
+   "alias": [
+    "jason becker",
+    "베커",
+    "cacophony",
+    "카코포니",
+    "david lee roth",
+    "데이빗 리 로스"
+   ],
+   "role": "기타 · 카코포니, 데이빗 리 로스, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "카코포니와 데이빗 리 로스 밴드에서 활동한 미국 기타리스트로, 루게릭병(ALS) 진단 뒤에도 작곡을 이어 왔다.",
+   "eras": [
+    {
+     "title": "Speed Metal Symphony",
+     "kind": "studio",
+     "from": 1987,
+     "to": 1987,
+     "where": "카코포니 데뷔 앨범 녹음",
+     "note": "검은 펜더 스트랫과 ADA MP-1 프리앰프를 쓴 것으로 기록돼 있다. 파워앰프와 캐비닛은 확인되지 않았다.",
+     "chain": [
+      "fender-stratocaster",
+      "ada-mp-1"
+     ],
+     "other": []
+    },
+    {
+     "title": "Perpetual Burn",
+     "kind": "studio",
+     "from": 1988,
+     "to": 1988,
+     "where": "솔로 데뷔 앨범 녹음",
+     "note": "흰색 Hurricane 기타와 Boss SD-1을 썼다. 앰프는 위키백과가 빌린 1970년대 마샬 하프 스택이라 하고 베커 본인은 게시판에서 JCM800 2203이라 밝혀 증언이 엇갈린다.",
+     "chain": [
+      "hurricane-ltd2",
+      "boss-sd-1",
+      "marshall-jcm800-2203"
+     ],
+     "other": []
+    },
+    {
+     "title": "Go Off!",
+     "kind": "studio",
+     "from": 1989,
+     "to": 1989,
+     "where": "카코포니 2집 녹음과 1989년 일본 투어",
+     "note": "카코포니 2집과 1989년 일본 투어 무렵 카빈 DC 시리즈 기타와 카빈 X-100B 헤드를 썼다.",
+     "chain": [
+      "carvin-dc200",
+      "carvin-x100b"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Jason Becker – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jason_Becker"
+    },
+    {
+     "title": "Jason Becker Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/jason-becker"
+    }
+   ]
+  },
+  {
+   "id": "synyster-gates",
+   "name": "Synyster Gates",
+   "ko": "시니스터 게이츠",
+   "alias": [
+    "synyster gates",
+    "syn",
+    "brian haner jr.",
+    "avenged sevenfold",
+    "a7x",
+    "어벤지드 세븐폴드"
+   ],
+   "role": "기타 · 어벤지드 세븐폴드",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "어벤지드 세븐폴드의 리드 기타리스트로, 본명은 브라이언 헤이너 주니어다.",
+   "eras": [
+    {
+     "title": "Waking the Fallen Tour",
+     "kind": "live",
+     "from": 2003,
+     "to": 2004,
+     "where": "미국 투어 (2003년 워프트 투어 포함)",
+     "note": "2004년형 쉑터 블랙잭을 썼고, 「Unholy Confessions」 뮤직비디오에서는 레스폴 커스텀을 들었다. 2003년 워프트 투어에서는 파커 플라이를 쓴 기록도 있으며 앰프는 확인되지 않았다.",
+     "chain": [
+      "schecter-blackjack-pt"
+     ],
+     "other": [
+      "gibson-les-paul-custom"
+     ]
+    },
+    {
+     "title": "City of Evil",
+     "kind": "studio",
+     "from": 2005,
+     "to": 2005,
+     "where": "3집 녹음과 이어진 투어",
+     "note": "녹음과 투어에 쉑터 C-1 FR을 썼다. 보그너 위버샬과 연결한 자료는 근거가 약해 넣지 않았다.",
+     "chain": [
+      "schecter-c1-fr"
+     ],
+     "other": []
+    },
+    {
+     "title": "Hail to the King Tour",
+     "kind": "live",
+     "from": 2013,
+     "to": 2013,
+     "where": "미국 네브래스카주 오마하, 2013년 가을",
+     "note": "인베이더 픽업과 서스테이니악을 단 시그니처 기타를 무선으로 Hellwin 100에 넣고, 앰프 루프에 Axe-Fx II를 걸었다. 랙 와우와 MFC-101로 전환했다.",
+     "chain": [
+      "schecter-synyster-custom",
+      "schecter-hellwin-100",
+      "fractal-axe-fx-ii"
+     ],
+     "other": [
+      "dunlop-dcr-2sr"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Synyster Gates – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Synyster_Gates"
+    },
+    {
+     "title": "Synyster Gates Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/synyster-gates"
+    },
+    {
+     "title": "Rig Rundown: Avenged Sevenfold – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/avenged-sevenfold"
+    }
+   ]
+  },
+  {
+   "id": "misha-mansoor",
+   "name": "Misha Mansoor",
+   "ko": "미샤 맨수어",
+   "alias": [
+    "misha mansoor",
+    "bulb",
+    "periphery",
+    "페리페리",
+    "미샤"
+   ],
+   "role": "기타 · 페리페리",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "2005년 결성된 미국 프로그레시브 메탈 밴드 페리페리의 창립 멤버이자 기타리스트다.",
+   "eras": [
+    {
+     "title": "Periphery 2014 Tour",
+     "kind": "live",
+     "from": 2014,
+     "to": 2014,
+     "where": "2014년 투어 (Premier Guitar 2014년 10월 기사)",
+     "note": "기사는 투어 이름을 밝히지 않았다. 잭슨 커스텀숍 7현 'No. 1'을 무선으로 Axe-FX II XL에 넣고 QSC 파워앰프와 질라 2x12로 출력했으며, 이펙트 전환은 프로툴스 MIDI로 했다.",
+     "chain": [
+      "jackson-custom-shop-7-misha",
+      "fractal-axe-fx-ii-xl",
+      "qsc-pld-4-3",
+      "zilla-2x12"
+     ],
+     "other": []
+    },
+    {
+     "title": "Periphery 2023 Spring Tour",
+     "kind": "live",
+     "from": 2023,
+     "to": 2023,
+     "where": "미국 내슈빌 매러선 뮤직 웍스, 2023년 4월 2일",
+     "note": "에버튠 브리지를 단 Juggernaut HT6를 Peavey Invective120과 Axe-Fx II XL+로 연주하고 Invective 412 캐비닛을 썼다. 정확한 신호 순서는 밝혀지지 않아 Axe-Fx는 기타 장비로 분류했다.",
+     "chain": [
+      "jackson-juggernaut-ht6",
+      "peavey-invective-120",
+      "peavey-invective-412"
+     ],
+     "other": [
+      "fractal-axe-fx-xl-plus"
+     ]
+    },
+    {
+     "title": "Periphery V: Djent Is Not a Genre",
+     "kind": "studio",
+     "from": 2023,
+     "to": 2023,
+     "where": "페리페리 7집 녹음",
+     "note": "마지막 두 앨범의 파트 대부분을 이 Juggernaut HT6로 녹음했다고 밝혔다.",
+     "chain": [
+      "jackson-juggernaut-ht6"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Misha Mansoor – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Misha_Mansoor"
+    },
+    {
+     "title": "Misha Mansoor Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/misha-mansoor"
+    },
+    {
+     "title": "Rig Rundown: Periphery – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-periphery"
+    },
+    {
+     "title": "Rig Rundown: Periphery (2023) – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/periphery-2023"
+    }
+   ]
+  },
+  {
+   "id": "plini",
+   "name": "Plini",
+   "ko": "플리니",
+   "alias": [
+    "plini",
+    "plini roessler-holgate",
+    "플리니"
+   ],
+   "role": "기타 · 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1992년생 호주 시드니 출신의 인스트루멘털 프로그레시브 기타리스트다.",
+   "eras": [
+    {
+     "title": "Handmade Cities",
+     "kind": "studio",
+     "from": 2016,
+     "to": 2016,
+     "where": "데뷔 정규 앨범 녹음",
+     "note": "첫 앨범에서 LePou 앰프 시뮬레이터를 썼다고 알려져 있다. 녹음 기타는 확인되지 않았다.",
+     "chain": [
+      "lepou-amp-sims"
+     ],
+     "other": []
+    },
+    {
+     "title": "NAMM Show 2016 (Dunlop booth)",
+     "kind": "live",
+     "from": 2016,
+     "to": 2016,
+     "where": "미국 애너하임 NAMM 쇼, 던롭 부스",
+     "note": "메사 Mark V:35 콤보에 MXR Il Torino와 던롭 Echoplex EP103을 썼다. 페달 순서는 알려지지 않아 기타 장비로 분류했다.",
+     "chain": [
+      "mesa-mark-v-35"
+     ],
+     "other": [
+      "mxr-il-torino",
+      "dunlop-echoplex-ep103"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Plini – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Plini"
+    },
+    {
+     "title": "Plini Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/plini"
+    }
+   ]
+  },
+  {
+   "id": "mateus-asato",
+   "name": "Mateus Asato",
+   "ko": "마테우스 아사토",
+   "alias": [
+    "mateus asato",
+    "아사토",
+    "tori kelly",
+    "토리 켈리",
+    "jessie j",
+    "제시 제이"
+   ],
+   "role": "기타 · 토리 켈리·제시 제이 세션, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "브라질 캄푸그란지 출신으로 미국 뮤지션스 인스티튜트에서 공부했고 2015년부터 토리 켈리의 투어 기타리스트로 활동했다.",
+   "eras": [
+    {
+     "title": "Tori Kelly Tour",
+     "kind": "live",
+     "from": 2015,
+     "to": 2018,
+     "where": "토리 켈리 투어",
+     "note": "핑크 수어 클래식을 시바 드라이브 리로디드를 거쳐 수어 Badger와 2x12로 연주했다. Equipboard의 투어 영상은 날짜가 없고 PG는 Badger 35로 적어 30/35가 엇갈리며, Tumnus와 blueSky는 2016년 9월 인스타그램 보드에 있던 페달이다.",
+     "chain": [
+      "suhr-classic-pink",
+      "suhr-shiba-drive-reloaded",
+      "suhr-badger-30",
+      "suhr-212"
+     ],
+     "other": [
+      "wampler-tumnus",
+      "strymon-bluesky"
+     ]
+    },
+    {
+     "title": "Tori Kelly Live (2018-12-18)",
+     "kind": "live",
+     "from": 2018,
+     "to": 2018,
+     "where": "토리 켈리 공연, 2018년 12월 18일",
+     "note": "이 공연에서 Milkman The Amp 100을 쓴 것으로 기록돼 있다.",
+     "chain": [
+      "milkman-the-amp-100"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cyber Sensei: Mateus Asato – Premier Guitar",
+     "url": "https://www.premierguitar.com/artists/cyber-sensei-mateus-asato"
+    },
+    {
+     "title": "Mateus Asato's Gear – Premier Guitar",
+     "url": "https://www.premierguitar.com/mateus-asatos-gear"
+    },
+    {
+     "title": "Mateus Asato new single – Premier Guitar",
+     "url": "https://www.premierguitar.com/news/mateus-asato-new-single"
+    },
+    {
+     "title": "Mateus Asato Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/mateus-asato"
+    }
+   ]
+  },
+  {
+   "id": "tom-misch",
+   "name": "Tom Misch",
+   "ko": "톰 미쉬",
+   "alias": [
+    "tom misch",
+    "톰 미쉬"
+   ],
+   "role": "기타 · 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "런던 출신의 싱어송라이터·프로듀서·기타리스트로, 2018년 데뷔 정규 앨범 「Geography」를 냈다.",
+   "eras": [
+    {
+     "title": "Geography",
+     "kind": "studio",
+     "from": 2018,
+     "to": 2018,
+     "where": "데뷔 정규 앨범 녹음",
+     "note": "1960년형 깁슨 ES-335TD를 「Against the Clock」에 썼고, 노베이션 Bass Station II도 앨범에 쓰였다.",
+     "chain": [
+      "gibson-es-335"
+     ],
+     "other": [
+      "novation-bass-station-ii"
+     ]
+    },
+    {
+     "title": "Geography Tour",
+     "kind": "live",
+     "from": 2018,
+     "to": 2018,
+     "where": "2018년 투어 (미국 공연 포함)",
+     "note": "켐퍼를 리모트로 조작했고, 보드에 Nano POG·MF-101·Lo-Fi Junky·TS Mini·RC-30 등이 있었다. 기타와 페달 순서는 확인되지 않아 페달은 기타 장비로 분류했다.",
+     "chain": [
+      "kemper-profiler"
+     ],
+     "other": [
+      "kemper-profiler-remote",
+      "ehx-nano-pog",
+      "moog-mf101",
+      "zvex-instant-lofi-junky",
+      "ibanez-ts-mini",
+      "boss-rc-30"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tom Misch – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tom_Misch"
+    },
+    {
+     "title": "Tom Misch Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/tom-misch"
+    }
+   ]
+  },
+  {
+   "id": "jeff-loomis",
+   "name": "Jeff Loomis",
+   "ko": "제프 루미스",
+   "alias": [
+    "jeff loomis",
+    "루미스",
+    "nevermore",
+    "네버모어",
+    "sanctuary",
+    "생추어리",
+    "arch enemy",
+    "아치 에너미"
+   ],
+   "role": "기타 · 생추어리, 네버모어, 아치 에너미",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "네버모어의 기타리스트로 이름을 알렸고 2014년부터 2023년까지 아치 에너미에서 활동한 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "The Year of the Voyager",
+     "kind": "live",
+     "from": 2008,
+     "to": 2008,
+     "where": "네버모어 라이브 DVD (2008년 발매)",
+     "note": "이 라이브 작품에서 Krank Krankenstein 헤드를 쓴 것으로 기록돼 있다. 기타는 확인되지 않았다.",
+     "chain": [
+      "krank-krankenstein"
+     ],
+     "other": []
+    },
+    {
+     "title": "Zero Order Phase",
+     "kind": "studio",
+     "from": 2008,
+     "to": 2008,
+     "where": "솔로 데뷔 앨범 녹음",
+     "note": "2007년 나온 쉑터 7현 시그니처와 2008년 기준 ENGL Savage 120·E670을 썼다고 기록돼 있으며, 곡별로 어느 헤드를 썼는지는 확인되지 않았다.",
+     "chain": [
+      "schecter-jeff-loomis-7",
+      "engl-savage-120"
+     ],
+     "other": [
+      "engl-e670"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Jeff Loomis – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jeff_Loomis"
+    },
+    {
+     "title": "Jeff Loomis Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/jeff-loomis"
+    }
+   ]
+  },
+  {
+   "id": "alexi-laiho",
+   "name": "Alexi Laiho",
+   "ko": "알렉시 라이호",
+   "alias": [
+    "alexi laiho",
+    "wildchild",
+    "라이호",
+    "children of bodom",
+    "칠드런 오브 보덤",
+    "보덤"
+   ],
+   "role": "기타 · 칠드런 오브 보덤",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "핀란드 밴드 칠드런 오브 보덤의 기타리스트 겸 보컬로, 2020년 세상을 떠났다.",
+   "eras": [
+    {
+     "title": "Something Wild",
+     "kind": "studio",
+     "from": 1997,
+     "to": 1997,
+     "where": "데뷔 앨범 녹음",
+     "note": "아이바니즈 RG550과 피비 5150으로 녹음한 것으로 기록돼 있다.",
+     "chain": [
+      "ibanez-rg550",
+      "peavey-5150"
+     ],
+     "other": []
+    },
+    {
+     "title": "Blooddrunk",
+     "kind": "studio",
+     "from": 2008,
+     "to": 2008,
+     "where": "6집 녹음",
+     "note": "이 시기 켈리 킹 시그니처 마샬 JCM800 2203KK를 썼다. 기타는 확인되지 않았다.",
+     "chain": [
+      "marshall-jcm800-2203kk"
+     ],
+     "other": []
+    },
+    {
+     "title": "Children of Bodom 2016 Tour",
+     "kind": "live",
+     "from": 2016,
+     "to": 2016,
+     "where": "Premier Guitar 2016년 rig 런다운 (「I Worship Chaos」 시기)",
+     "note": "기사는 투어 이름을 밝히지 않았다. EMG를 단 ESP 시그니처를 JVM410H와 마샬 1960BV 캐비닛으로 연주했고, 페달 순서는 확인되지 않아 기타 장비로 분류했다.",
+     "chain": [
+      "esp-alexi-laiho",
+      "marshall-jvm410h",
+      "m412"
+     ],
+     "other": [
+      "boss-ns-2",
+      "dunlop-kh95",
+      "boss-ch1",
+      "boss-dd-7"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alexi Laiho – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alexi_Laiho"
+    },
+    {
+     "title": "Alexi Laiho Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/alexi-laiho"
+    },
+    {
+     "title": "Rig Rundown: Children of Bodom – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-children-of-bodom"
+    },
+    {
+     "title": "Children of Bodom's Gear – Premier Guitar",
+     "url": "https://www.premierguitar.com/children-of-bodoms-gear"
+    }
+   ]
+  },
+  {
+   "id": "michael-amott",
+   "name": "Michael Amott",
+   "ko": "마이클 아모트",
+   "alias": [
+    "michael amott",
+    "아모트",
+    "arch enemy",
+    "아치 에너미",
+    "carcass",
+    "카르카스",
+    "spiritual beggars",
+    "스피리추얼 베거스"
+   ],
+   "role": "기타 · 카르카스, 아치 에너미, 스피리추얼 베거스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "카르카스에서 활동한 뒤 아치 에너미를 결성한 스웨덴 기타리스트다.",
+   "eras": [
+    {
+     "title": "Heartwork",
+     "kind": "studio",
+     "from": 1993,
+     "to": 1993,
+     "where": "카르카스 4집 녹음",
+     "note": "카르카스 시절(1991~1993) 아이바니즈 RG550을 썼고, 피비 5150을 「Heartwork」와 「Wages of Sin」에 썼다. 뮤직비디오에서는 깁슨 플라잉 V를 들었다.",
+     "chain": [
+      "ibanez-rg550",
+      "peavey-5150"
+     ],
+     "other": [
+      "gibson-flying-v"
+     ]
+    },
+    {
+     "title": "Doomsday Machine",
+     "kind": "studio",
+     "from": 2005,
+     "to": 2005,
+     "where": "아치 에너미 6집 녹음",
+     "note": "2004~2008년 ESP Ninja V를 썼고, 이 앨범에서 Krank Revolution One 헤드를 썼다.",
+     "chain": [
+      "esp-ninja-v",
+      "krank-revolution-one"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rise of the Tyrant",
+     "kind": "studio",
+     "from": 2007,
+     "to": 2007,
+     "where": "아치 에너미 7집 녹음",
+     "note": "Ultra XL 모듈을 꽂은 랜달 RM100으로 녹음했고, 투어에서는 랜달 V2 Ninja를 썼다.",
+     "chain": [
+      "randall-rm100"
+     ],
+     "other": []
+    },
+    {
+     "title": "Khaos Legions Tour",
+     "kind": "live",
+     "from": 2011,
+     "to": 2012,
+     "where": "아치 에너미 월드 투어",
+     "note": "딘 Time Capsule V와 마샬 JCM2000을 썼다.",
+     "chain": [
+      "dean-time-capsule-v",
+      "marshall-jcm2000"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Michael Amott – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Michael_Amott"
+    },
+    {
+     "title": "Michael Amott Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/michael-amott"
+    }
+   ]
+  },
+  {
+   "id": "herman-li",
+   "name": "Herman Li",
+   "ko": "허먼 리",
+   "alias": [
+    "herman li",
+    "허먼 리",
+    "dragonforce",
+    "드래곤포스"
+   ],
+   "role": "기타 · 드래곤포스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "홍콩 출신으로 영국 파워 메탈 밴드 드래곤포스를 공동 결성한 기타리스트다.",
+   "eras": [
+    {
+     "title": "Inhuman Rampage",
+     "kind": "studio",
+     "from": 2006,
+     "to": 2006,
+     "where": "드래곤포스 3집 녹음",
+     "note": "「Revolution Deathsquad」 「Storming the Burning Fields」 「Operation Ground and Pound」에서 아이바니즈 540S7을 썼고, 모든 앨범의 리듬 파트는 JEM 7BSB로 녹음했다.",
+     "chain": [
+      "ibanez-540s7"
+     ],
+     "other": [
+      "ibanez-jem7bsb"
+     ]
+    },
+    {
+     "title": "Twilight Dementia",
+     "kind": "live",
+     "from": 2010,
+     "to": 2010,
+     "where": "드래곤포스 라이브 앨범 (2010년)",
+     "note": "2010년 인터뷰에서 Rocktron Prophesy와 PatchMate, Hot Hand, Harmony Man을 쓴다고 밝혔다. 기타와 앰프는 이 인터뷰에서 확인되지 않았다.",
+     "chain": [
+      "rocktron-prophesy"
+     ],
+     "other": [
+      "rocktron-patchmate",
+      "source-audio-hot-hand",
+      "digitech-harmony-man"
+     ]
+    },
+    {
+     "title": "The Power Within Tour",
+     "kind": "live",
+     "from": 2012,
+     "to": 2012,
+     "where": "Premier Guitar 2012년 6월 rig 런다운",
+     "note": "아이바니즈 EGEN8을 Rocktron Prophesy II 프리앰프와 메사 2:Fifty 스테레오 파워앰프로 연주했다. 보스 페달과 랙 크라이베이비, 와미 등의 순서는 확인되지 않았다.",
+     "chain": [
+      "ibanez-egen8",
+      "rocktron-prophesy-ii",
+      "mesa-stereo-2-fifty"
+     ],
+     "other": [
+      "boss-ch1",
+      "boss-oc-3",
+      "boss-st-3",
+      "boss-ac-3",
+      "crybaby",
+      "digitech-harmony-man",
+      "source-audio-hot-hand"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Herman Li – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Herman_Li"
+    },
+    {
+     "title": "Rig Rundown: DragonForce's Herman Li and Sam Totman – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-dragonforces-herman-li-and-sam-totman"
+    },
+    {
+     "title": "DragonForce interview: Herman Li talks live album – MusicRadar",
+     "url": "https://musicradar.com/totalguitar/dragonforce-interview-herman-li-talks-live-album-279006"
+    }
+   ]
+  },
+  {
+   "id": "chris-broderick",
+   "name": "Chris Broderick",
+   "ko": "크리스 브로데릭",
+   "alias": [
+    "chris broderick",
+    "브로데릭",
+    "megadeth",
+    "메가데스",
+    "nevermore",
+    "네버모어",
+    "jag panzer",
+    "재그 팬저",
+    "act of defiance",
+    "액트 오브 디파이언스",
+    "in flames",
+    "인 플레임스"
+   ],
+   "role": "기타 · 재그 팬저, 네버모어, 메가데스, 액트 오브 디파이언스, 인 플레임스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "재그 팬저와 네버모어를 거쳐 2008~2014년 메가데스에서 활동한 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Endgame Tour",
+     "kind": "live",
+     "from": 2008,
+     "to": 2010,
+     "where": "메가데스 합류 초기 투어",
+     "note": "2011년 1월까지 아이바니즈 프레스티지 S5470F를 썼고, 2008년부터 마샬 EL34 100/100 파워앰프와 V30 4x12를 썼다. 프리앰프는 확인되지 않았다.",
+     "chain": [
+      "ibanez-s5470f",
+      "marshall-el34-100-100",
+      "m412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Th1rt3en",
+     "kind": "studio",
+     "from": 2011,
+     "to": 2011,
+     "where": "메가데스 13집 녹음",
+     "note": "앨범 전체를 Axe-Fx II로 녹음했다고 하며, 리듬은 디젤 VH4와 보그너 위버샬, 리드는 위버샬 톤을 썼다. 실물 앰프인지 Axe-Fx 모델인지는 확인되지 않았다.",
+     "chain": [
+      "fractal-axe-fx-ii"
+     ],
+     "other": [
+      "diezel-vh4",
+      "bogner-uberschall"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Chris Broderick – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chris_Broderick"
+    },
+    {
+     "title": "Chris Broderick Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/chris-broderick"
+    }
+   ]
+  },
+  {
+   "id": "kiko-loureiro",
+   "name": "Kiko Loureiro",
+   "ko": "키코 루레이루",
+   "alias": [
+    "kiko loureiro",
+    "키코",
+    "angra",
+    "앙그라",
+    "megadeth",
+    "메가데스"
+   ],
+   "role": "기타 · 앙그라, 메가데스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "브라질 밴드 앙그라에서 활동했고 2015~2023년 메가데스 기타리스트로 「Dystopia」 그래미 수상에 참여했다.",
+   "eras": [
+    {
+     "title": "Temple of Shadows",
+     "kind": "studio",
+     "from": 2004,
+     "to": 2004,
+     "where": "앙그라 5집 녹음",
+     "note": "타지마 T737 시그니처를 썼다. Equipboard는 사용 시기를 2005~2007년으로 적어 증언이 엇갈린다.",
+     "chain": [
+      "tagima-kiko-t737"
+     ],
+     "other": []
+    },
+    {
+     "title": "Aqua",
+     "kind": "studio",
+     "from": 2010,
+     "to": 2010,
+     "where": "앙그라 7집 녹음",
+     "note": "ESP 시그니처 기타를 썼고, 앙그라 시절 Boss DD-3를 썼다.",
+     "chain": [
+      "esp-kiko-loureiro"
+     ],
+     "other": [
+      "boss-dd-3"
+     ]
+    },
+    {
+     "title": "Megadeth 2022 Tour",
+     "kind": "live",
+     "from": 2022,
+     "to": 2022,
+     "where": "미국 내슈빌 브리지스톤 아레나, 2022년 5월 5일",
+     "note": "KIKO200 시그니처를 Shure Axient 무선과 Radial JX44를 거쳐 Quad Cortex(Friedman BE 모델)로 보내고 Matrix 파워앰프와 1960B-DM 캐비닛으로 출력했다. 「Peace Sells」 「Trust」에는 레스폴 모던, 어쿠스틱 파트에는 야마하 NCX3를 썼다.",
+     "chain": [
+      "ibanez-kiko200",
+      "neural-quad-cortex",
+      "matrix-gt1000fx",
+      "marshall-1960bdm"
+     ],
+     "other": [
+      "gibson-les-paul-modern",
+      "yamaha-ncx3"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kiko Loureiro – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kiko_Loureiro"
+    },
+    {
+     "title": "Kiko Loureiro Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/kiko-loureiro"
+    },
+    {
+     "title": "Rig Rundown: Megadeth – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/megadeth"
+    }
+   ]
+  },
+  {
+   "id": "jim-root",
+   "name": "Jim Root",
+   "ko": "짐 루트",
+   "alias": [
+    "jim root",
+    "짐 루트",
+    "slipknot",
+    "슬립낫",
+    "stone sour",
+    "스톤 사워"
+   ],
+   "role": "기타 · 슬립낫, 스톤 사워",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "슬립낫과 스톤 사워에서 활동한 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Vol. 3: (The Subliminal Verses)",
+     "kind": "studio",
+     "from": 2004,
+     "to": 2004,
+     "where": "슬립낫 3집 녹음",
+     "note": "위키백과는 이 앨범과 「We Are Not Your Kind」에 메사 Mark IIC 계열 앰프를 썼다고 적는다. 기타는 확인되지 않았다.",
+     "chain": [
+      "mesa-mark-iic-plus"
+     ],
+     "other": []
+    },
+    {
+     "title": "Eurockéennes 2009",
+     "kind": "live",
+     "from": 2009,
+     "to": 2009,
+     "where": "프랑스 벨포르, 외로케엔 페스티벌",
+     "note": "이 공연과 2010~2012년 공연에서 깁슨 플라잉 V를 쓴 것으로 기록돼 있다. 앰프는 확인되지 않았다.",
+     "chain": [
+      "gibson-flying-v"
+     ],
+     "other": []
+    },
+    {
+     "title": "Slipknot 2015 Tour",
+     "kind": "live",
+     "from": 2015,
+     "to": 2015,
+     "where": "미국 아이오와주 시더래피즈, 2015년 5월",
+     "note": "가장 아끼는 시그니처 텔레캐스터와 샌드블라스트 재즈마스터를 오렌지 Rockerverb 100과 4x12로 연주했다. 페달 순서는 확인되지 않았고, PT-9 페이저도 보드에 있었다.",
+     "chain": [
+      "fender-jim-root-telecaster",
+      "orange-rockerverb-100",
+      "orange-412"
+     ],
+     "other": [
+      "fender-jim-root-jazzmaster",
+      "boss-ns-2",
+      "mxr-auto-q",
+      "maxon-af9",
+      "mxr-carbon-copy",
+      "ehx-holy-grail",
+      "ehx-micro-pog"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Jim Root – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jim_Root"
+    },
+    {
+     "title": "Rig Rundown: Slipknot – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/slipknot"
+    }
+   ]
+  },
+  {
+   "id": "mick-thomson",
+   "name": "Mick Thomson",
+   "ko": "믹 톰슨",
+   "alias": [
+    "mick thomson",
+    "믹 톰슨",
+    "slipknot",
+    "슬립낫"
+   ],
+   "role": "기타 · 슬립낫",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "슬립낫에서 짐 루트와 함께 기타를 맡아 온 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "Slipknot",
+     "kind": "studio",
+     "from": 1999,
+     "to": 1999,
+     "where": "슬립낫 데뷔 앨범 녹음",
+     "note": "잭슨 킹 V와 Rocktron Piranha를 썼고, 1995~1996년부터 2005년까지 Boss GX-700을 썼다. 1998~1999년 공연에서는 아이바니즈 RG560을 들었다.",
+     "chain": [
+      "jackson-king-v",
+      "rocktron-piranha"
+     ],
+     "other": [
+      "boss-gx-700",
+      "ibanez-rg560"
+     ]
+    },
+    {
+     "title": "Iowa",
+     "kind": "studio",
+     "from": 2001,
+     "to": 2001,
+     "where": "슬립낫 2집 녹음",
+     "note": "2집부터 마샬 JMP-1을 썼고, VHT Pitbull Ultra Lead와 카빈 412VA 캐비닛은 「Iowa」와 「Vol. 3」에 쓰였다. 2000년대 초에는 B.C. Rich 워록을 썼으며 JMP-1과의 연결 순서는 확인되지 않았다.",
+     "chain": [
+      "bc-rich-warlock",
+      "vht-pitbull-ultra-lead",
+      "carvin-412va"
+     ],
+     "other": [
+      "marshall-jmp-1"
+     ]
+    },
+    {
+     "title": "All Hope Is Gone",
+     "kind": "studio",
+     "from": 2008,
+     "to": 2008,
+     "where": "슬립낫 4집 녹음",
+     "note": "시그니처 MTM 기타와 마샬 JCM800 2203을 썼고, 앞단에 맥슨 오버드라이브를 걸었다(모델 미상).",
+     "chain": [
+      "ibanez-mtm",
+      "marshall-jcm800-2203"
+     ],
+     "other": []
+    },
+    {
+     "title": "Slipknot 2015 Tour",
+     "kind": "live",
+     "from": 2015,
+     "to": 2015,
+     "where": "미국 아이오와주 시더래피즈, 2015년 5월",
+     "note": "MTM을 OD-820을 거쳐 리베라 KR-7 두 대(FOH용, 격리 1x12용)로 보냈다. Bassballs와 Boss GT-Pro도 있었으며 나머지 페달 순서는 확인되지 않았다.",
+     "chain": [
+      "ibanez-mtm",
+      "maxon-od-820",
+      "rivera-kr7"
+     ],
+     "other": [
+      "mxr-carbon-copy",
+      "death-by-audio-fuzz-war",
+      "rivera-rockcrusher"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mick Thomson – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mick_Thomson"
+    },
+    {
+     "title": "Mick Thomson Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/mick-thomson"
+    },
+    {
+     "title": "Rig Rundown: Slipknot – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/slipknot"
+    }
+   ]
+  },
+  {
+   "id": "matt-heafy",
+   "name": "Matt Heafy",
+   "ko": "맷 히피",
+   "alias": [
+    "matt heafy",
+    "맷 히피",
+    "trivium",
+    "트리비움"
+   ],
+   "role": "기타 · 트리비움",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "미국 메탈 밴드 트리비움의 보컬 겸 기타리스트다.",
+   "eras": [
+    {
+     "title": "Trivium 2014 Tour",
+     "kind": "live",
+     "from": 2014,
+     "to": 2014,
+     "where": "미국 내슈빌 매러선 뮤직 웍스, 2014년 4월",
+     "note": "EMG 81/85를 단 에피폰 시그니처 레스폴 커스텀을 켐퍼에 바로 넣었다. 5150III 프로파일과 AC30 클린을 썼고 Behringer FCB1010으로 전환했다.",
+     "chain": [
+      "epiphone-heafy-lp-custom",
+      "kemper-profiler"
+     ],
+     "other": [
+      "behringer-fcb1010"
+     ]
+    },
+    {
+     "title": "Trivium 2022 Tour",
+     "kind": "live",
+     "from": 2022,
+     "to": 2022,
+     "where": "미국 내슈빌 매러선 뮤직 웍스, 2022년 10월",
+     "note": "Origins 레스폴 커스텀을 EQ·KHDK Ascendancy·Decimator를 거쳐 EVH 5150III에 넣고, 루프에 Carbon Copy Deluxe와 MXR Reverb를 걸었다. 앰프는 Captor X를 거쳐 FOH로 갔고 5150III 4x12도 함께 썼다.",
+     "chain": [
+      "epiphone-heafy-lp-custom-origins",
+      "mxr-6-band-eq",
+      "khdk-ascendancy",
+      "isp-decimator",
+      "evh-5150iii",
+      "mxr-carbon-copy-deluxe",
+      "mxr-reverb",
+      "two-notes-captor-x"
+     ],
+     "other": [
+      "evh-5150iii-412"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Matt Heafy – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Matt_Heafy"
+    },
+    {
+     "title": "Rig Rundown: Trivium – Premier Guitar",
+     "url": "https://www.premierguitar.com/rig-rundown-trivium"
+    },
+    {
+     "title": "Rig Rundown: Trivium (2022) – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/trivium-2022"
+    }
+   ]
+  },
+  {
+   "id": "joe-duplantier",
+   "name": "Joe Duplantier",
+   "ko": "조 뒤플랑티에",
+   "alias": [
+    "joe duplantier",
+    "뒤플랑티에",
+    "gojira",
+    "고지라"
+   ],
+   "role": "기타 · 고지라",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "프랑스 메탈 밴드 고지라의 보컬 겸 기타리스트다.",
+   "eras": [
+    {
+     "title": "Live in Bordeaux 2003",
+     "kind": "live",
+     "from": 2003,
+     "to": 2003,
+     "where": "프랑스 보르도",
+     "note": "2003년 보르도 공연에서 깁슨 레스폴 골드톱을 쓴 것으로 기록돼 있다.",
+     "chain": [
+      "gibson-les-paul-goldtop"
+     ],
+     "other": []
+    },
+    {
+     "title": "The Way of All Flesh Tour",
+     "kind": "live",
+     "from": 2009,
+     "to": 2009,
+     "where": "2009년 기준 투어 장비",
+     "note": "위키백과의 2009년 기준 장비로, 샤벨 시그니처 산디마스를 TU-2를 거쳐 EVH 5150III와 전용 4x12로 연주했다. 잭슨 SLS 기타와 노이즈 서프레서도 함께 쓴 것으로 적혀 있다.",
+     "chain": [
+      "charvel-duplantier-san-dimas",
+      "boss-tu-2",
+      "evh-5150iii",
+      "evh-5150iii-412"
+     ],
+     "other": []
+    },
+    {
+     "title": "Live in Sheffield 2012",
+     "kind": "live",
+     "from": 2012,
+     "to": 2012,
+     "where": "영국 셰필드",
+     "note": "2012년 셰필드 공연에서 ESP 이클립스 II를 쓴 것으로 기록돼 있다.",
+     "chain": [
+      "esp-eclipse-ii"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Joe Duplantier – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Joe_Duplantier"
+    },
+    {
+     "title": "Joe Duplantier Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/joe-duplantier"
+    }
+   ]
+  },
+  {
+   "id": "mikael-akerfeldt",
+   "name": "Mikael Åkerfeldt",
+   "ko": "미카엘 오케르펠트",
+   "alias": [
+    "mikael åkerfeldt",
+    "mikael akerfeldt",
+    "오케르펠트",
+    "opeth",
+    "오페스"
+   ],
+   "role": "기타 · 오페스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "스웨덴 밴드 오페스의 보컬·기타리스트이자 주 작곡가다.",
+   "eras": [
+    {
+     "title": "Blackwater Park",
+     "kind": "studio",
+     "from": 2001,
+     "to": 2001,
+     "where": "오페스 5집 녹음",
+     "note": "PRS CE 24를 쓴 것으로 기록돼 있다. 앰프는 확인되지 않았다.",
+     "chain": [
+      "prs-ce-24"
+     ],
+     "other": []
+    },
+    {
+     "title": "Heritage",
+     "kind": "studio",
+     "from": 2011,
+     "to": 2011,
+     "where": "오페스 10집 녹음",
+     "note": "마샬 YJM100을 가장 많이 썼고 블루스브레이커 콤보도 함께 썼다.",
+     "chain": [
+      "marshall-yjm100"
+     ],
+     "other": [
+      "marshall-1962-bluesbreaker"
+     ]
+    },
+    {
+     "title": "Opeth at Ryman Auditorium 2020",
+     "kind": "live",
+     "from": 2020,
+     "to": 2020,
+     "where": "미국 내슈빌 라이먼 오디토리엄, 2020년 3월",
+     "note": "흰색 커스텀 PRS P24를 Synergy 프리앰프(Friedman Dirty Shirley, Soldano SLO 모듈)와 Fractal AX8로 연주했다. 페달 순서는 확인되지 않았다.",
+     "chain": [
+      "prs-p24",
+      "synergy-friedman-dirty-shirley"
+     ],
+     "other": [
+      "synergy-soldano-slo",
+      "fractal-ax8",
+      "ehx-small-stone",
+      "tc-bodyrez"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mikael Åkerfeldt – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mikael_%C3%85kerfeldt"
+    },
+    {
+     "title": "Mikael Åkerfeldt Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/mikael-akerfeldt"
+    },
+    {
+     "title": "Rig Rundown: Opeth – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-opeth"
+    }
+   ]
+  },
+  {
+   "id": "devin-townsend",
+   "name": "Devin Townsend",
+   "ko": "데빈 타운센드",
+   "alias": [
+    "devin townsend",
+    "데빈 타운센드",
+    "hevy devy",
+    "strapping young lad",
+    "스트래핑 영 래드",
+    "devin townsend project",
+    "데빈 타운센드 프로젝트"
+   ],
+   "role": "기타 · 스트래핑 영 래드, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "스트래핑 영 래드와 데빈 타운센드 프로젝트를 이끈 캐나다 기타리스트·보컬·프로듀서다.",
+   "eras": [
+    {
+     "title": "City Tour",
+     "kind": "live",
+     "from": 1997,
+     "to": 1997,
+     "where": "스트래핑 영 래드 「City」 투어",
+     "note": "EMG 81을 단 ESP EXP를 피비 5150(1996~2004년 사용)으로 연주했고, 메사와 마샬 4x12를 썼다.",
+     "chain": [
+      "esp-exp",
+      "peavey-5150"
+     ],
+     "other": [
+      "mesa-412",
+      "m412"
+     ]
+    },
+    {
+     "title": "Accelerated Evolution",
+     "kind": "studio",
+     "from": 2003,
+     "to": 2003,
+     "where": "데빈 타운센드 밴드 앨범 녹음",
+     "note": "「Storm」에서 깁슨 SG 스탠더드를 썼다.",
+     "chain": [
+      "gibson-sg-standard"
+     ],
+     "other": []
+    },
+    {
+     "title": "Casualties of Cool",
+     "kind": "studio",
+     "from": 2014,
+     "to": 2014,
+     "where": "캐주얼티스 오브 쿨 앨범 녹음",
+     "note": "펜더 챔프를 쓴 것으로 기록돼 있다.",
+     "chain": [
+      "fender-champ"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Devin Townsend – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Devin_Townsend"
+    },
+    {
+     "title": "Devin Townsend Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/devin-townsend"
+    }
+   ]
+  },
+  {
+   "id": "steven-wilson",
+   "name": "Steven Wilson",
+   "ko": "스티븐 윌슨",
+   "alias": [
+    "steven wilson",
+    "스티븐 윌슨",
+    "porcupine tree",
+    "포큐파인 트리"
+   ],
+   "role": "기타 · 포큐파인 트리, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "포큐파인 트리를 이끌었고 솔로 음악가이자 프로듀서·리믹서로 활동하는 영국 음악가다.",
+   "eras": [
+    {
+     "title": "The Raven That Refused to Sing Tour",
+     "kind": "live",
+     "from": 2013,
+     "to": 2013,
+     "where": "미국 시카고, 2013년 5월",
+     "note": "PRS 싱글컷과 드롭 D용 커스텀 24를 TC G-System을 거쳐 Bad Cat Lynx 50으로 연주했다.",
+     "chain": [
+      "prs-singlecut",
+      "tc-g-system",
+      "bad-cat-lynx"
+     ],
+     "other": [
+      "prs-custom-24"
+     ]
+    },
+    {
+     "title": "To the Bone Tour",
+     "kind": "live",
+     "from": 2019,
+     "to": 2019,
+     "where": "미국 내슈빌 캐너리 볼룸, 2019년 1월",
+     "note": "보드에 Amptweaker TightRock Jr, Diamond Vibrato, 크라이베이비, MF Trem, Cali76, BigSky, TimeLine, PolyTune이 있었다. 기타와 앰프, 페달 순서는 확인되지 않아 보드 장비만 적었다.",
+     "chain": [
+      "amptweaker-tightrock-jr"
+     ],
+     "other": [
+      "diamond-vibrato",
+      "crybaby",
+      "moog-mf-trem",
+      "origin-cali76",
+      "strymon-bigsky",
+      "strymon-timeline",
+      "tc-polytune"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Steven Wilson – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Steven_Wilson"
+    },
+    {
+     "title": "Rig Rundown: Steven Wilson and Guthrie Govan – Premier Guitar",
+     "url": "https://www.premierguitar.com/rig-rundown-steven-wilson-and-guthrie-govan"
+    },
+    {
+     "title": "Rig Rundown: Steven Wilson (2019) – Premier Guitar",
+     "url": "https://www.premierguitar.com/rig-rundown-steven-wilson-2019"
+    }
+   ]
+  },
+  {
+   "id": "buckethead",
+   "name": "Buckethead",
+   "ko": "버킷헤드",
+   "alias": [
+    "buckethead",
+    "버킷헤드",
+    "brian carroll",
+    "guns n' roses",
+    "건즈 앤 로지스"
+   ],
+   "role": "기타 · 솔로, 건즈 앤 로지스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "흰 가면과 치킨 버킷을 쓰고 활동하는 미국 기타리스트로, 2000~2004년 건즈 앤 로지스 멤버였다.",
+   "eras": [
+    {
+     "title": "Buckethead 2008–2009 Tour",
+     "kind": "live",
+     "from": 2008,
+     "to": 2009,
+     "where": "2008년 배리모어 극장, 2009년 거버너스 아일랜드·벌링턴(5월 28일) 등",
+     "note": "2008년 공연에서 메사 트리플 렉티파이어를, 2009년 투어에서 깁슨 시그니처 레스폴을 주로 썼다. 복스 V847 와우와 Line 6 MM4/FM4도 기록돼 있으며 순서는 확인되지 않았다.",
+     "chain": [
+      "gibson-les-paul-buckethead",
+      "mesa-triple-rectifier"
+     ],
+     "other": [
+      "vox-v847",
+      "line6-mm4",
+      "line6-fm4"
+     ]
+    },
+    {
+     "title": "Buckethead 2016 Tour",
+     "kind": "live",
+     "from": 2016,
+     "to": 2016,
+     "where": "2016년 투어 (5월 13일 공연 등)",
+     "note": "레스폴 스튜디오를 DigiTech Bass Synth Wah를 거쳐 EVH 5150III 50W와 마샬 1960AV로 연주했다.",
+     "chain": [
+      "gibson-les-paul-studio",
+      "digitech-bass-synth-wah",
+      "evh-5150iii",
+      "marshall-1960av"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Buckethead – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Buckethead"
+    },
+    {
+     "title": "Buckethead Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/buckethead"
+    }
+   ]
+  },
+  {
+   "id": "alex-skolnick",
+   "name": "Alex Skolnick",
+   "ko": "알렉스 스콜닉",
+   "alias": [
+    "alex skolnick",
+    "스콜닉",
+    "testament",
+    "테스타먼트",
+    "savatage",
+    "새버티지",
+    "alex skolnick trio",
+    "알렉스 스콜닉 트리오"
+   ],
+   "role": "기타 · 테스타먼트, 새버티지, 알렉스 스콜닉 트리오",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "테스타먼트의 리드 기타리스트로, 재즈 트리오 활동도 해 온 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "The Legacy – The Ritual",
+     "kind": "studio",
+     "from": 1987,
+     "to": 1992,
+     "where": "테스타먼트 1~5집 시기",
+     "note": "아이바니즈 540P를 썼고 뒤에는 540S LTD(세이버)를 썼다. 앰프는 확인되지 않았다.",
+     "chain": [
+      "ibanez-540p"
+     ],
+     "other": []
+    },
+    {
+     "title": "Handful of Rain",
+     "kind": "studio",
+     "from": 1994,
+     "to": 1994,
+     "where": "새버티지 앨범 녹음",
+     "note": "아이바니즈 RV470 라디우스를 썼다.",
+     "chain": [
+      "ibanez-rv470"
+     ],
+     "other": []
+    },
+    {
+     "title": "Testament 2009 Tour",
+     "kind": "live",
+     "from": 2009,
+     "to": 2009,
+     "where": "미국 시카고 하우스 오브 블루스, 2009년",
+     "note": "헤리티지 시그니처 시제품을 마샬 Mode Four 헤드로 연주했고, EVH Phase 90·DD-20·Moollon 부스트를 썼다. 페달 순서는 확인되지 않았다.",
+     "chain": [
+      "heritage-skolnick",
+      "marshall-mode-four"
+     ],
+     "other": [
+      "mxr-evh-phase-90",
+      "boss-dd-20"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alex Skolnick – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alex_Skolnick"
+    },
+    {
+     "title": "Rig Rundown: Testament's Alex Skolnick – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-testaments-alex-skolnick"
+    }
+   ]
+  },
+  {
+   "id": "jeff-hanneman",
+   "name": "Jeff Hanneman",
+   "ko": "제프 한네만",
+   "alias": [
+    "jeff hanneman",
+    "한네만",
+    "slayer",
+    "슬레이어"
+   ],
+   "role": "기타 · 슬레이어",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "슬레이어의 공동 창립 기타리스트로 2013년 세상을 떠났다.",
+   "eras": [
+    {
+     "title": "Reign in Blood",
+     "kind": "studio",
+     "from": 1986,
+     "to": 1986,
+     "where": "슬레이어 3집 녹음",
+     "note": "디마지오 Super Distortion을 단 B.C. Rich 비치를 썼고, 1986년 뉴욕 리츠 공연에서도 검은 비치를 들었다. 앰프는 확인되지 않았다.",
+     "chain": [
+      "bc-rich-bich"
+     ],
+     "other": []
+    },
+    {
+     "title": "Slayer 2002 Tour",
+     "kind": "live",
+     "from": 2002,
+     "to": 2002,
+     "where": "2002년 투어 장비",
+     "note": "EMG 81을 단 ESP를 JCM800 2203 두 대와 1960B로 연주했다. 랙에 RGE-10, SPX90, H3500, Hush Super C, DTR-1이 있었고 Shure 무선과 Whirlwind A/B를 썼다.",
+     "chain": [
+      "esp-guitar-emg81",
+      "marshall-jcm800-2203",
+      "marshall-1960b"
+     ],
+     "other": [
+      "boss-rge-10",
+      "yamaha-spx90",
+      "eventide-h3500",
+      "rocktron-hush-super-c",
+      "korg-dtr1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Jeff Hanneman – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jeff_Hanneman"
+    },
+    {
+     "title": "Jeff Hanneman Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/jeff-hanneman"
+    }
+   ]
+  },
+  {
+   "id": "chuck-schuldiner",
+   "name": "Chuck Schuldiner",
+   "ko": "척 슐디너",
+   "alias": [
+    "chuck schuldiner",
+    "슐디너",
+    "death",
+    "데스",
+    "control denied",
+    "컨트롤 디나이드"
+   ],
+   "role": "기타 · 데스, 컨트롤 디나이드",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "밴드 데스를 이끈 미국 기타리스트·보컬로, 2001년 세상을 떠났다.",
+   "eras": [
+    {
+     "title": "Scream Bloody Gore / Leprosy",
+     "kind": "studio",
+     "from": 1987,
+     "to": 1988,
+     "where": "데스 1·2집 녹음",
+     "note": "첫 두 앨범에서 Boss DS-1을 썼다. 기타와 앰프는 확인되지 않았다.",
+     "chain": [
+      "ds1"
+     ],
+     "other": []
+    },
+    {
+     "title": "Spiritual Healing Tour",
+     "kind": "live",
+     "from": 1990,
+     "to": 1990,
+     "where": "멕시코 티후아나, 1990년 10월 6일",
+     "note": "마샬 JCM800 2210을 쓴 것으로 기록돼 있다.",
+     "chain": [
+      "marshall-jcm800-2210"
+     ],
+     "other": []
+    },
+    {
+     "title": "Human Tour",
+     "kind": "live",
+     "from": 1991,
+     "to": 1992,
+     "where": "1990년대 초 투어",
+     "note": "갤리언-크루거 250ML을 쓴 것으로 기록돼 있다.",
+     "chain": [
+      "gk-250ml"
+     ],
+     "other": []
+    }
+   ],
+   "sources": [
+    {
+     "title": "Chuck Schuldiner – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chuck_Schuldiner"
+    },
+    {
+     "title": "Chuck Schuldiner Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/chuck-schuldiner"
+    }
+   ]
+  },
+  {
+   "id": "daron-malakian",
+   "name": "Daron Malakian",
+   "ko": "대런 말라키안",
+   "alias": [
+    "daron malakian",
+    "말라키안",
+    "system of a down",
+    "soad",
+    "시스템 오브 어 다운",
+    "scars on broadway",
+    "스카스 온 브로드웨이"
+   ],
+   "role": "기타 · 시스템 오브 어 다운, 스카스 온 브로드웨이",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "시스템 오브 어 다운의 기타리스트이자 주 작곡가다.",
+   "eras": [
+    {
+     "title": "System of a Down",
+     "kind": "studio",
+     "from": 1998,
+     "to": 1998,
+     "where": "데뷔 앨범 녹음",
+     "note": "아이바니즈 TS9을 마샬 1959SLP 플렉시 앞에 걸었고, 1962년형 SG는 거의 모든 앨범에 썼다.",
+     "chain": [
+      "gibson-sg-standard-1962",
+      "ibanez-ts9",
+      "marshall"
+     ],
+     "other": []
+    },
+    {
+     "title": "Toxicity",
+     "kind": "studio",
+     "from": 2001,
+     "to": 2001,
+     "where": "2집 녹음",
+     "note": "검은 레스폴 스탠더드와 플렉시를 썼고, Line 6 MM4·DL4도 썼다. 페달 순서는 확인되지 않았다.",
+     "chain": [
+      "gibson-les-paul-standard",
+      "marshall"
+     ],
+     "other": [
+      "line6-mm4",
+      "line6-dl4"
+     ]
+    },
+    {
+     "title": "Mezmerize / Hypnotize",
+     "kind": "studio",
+     "from": 2005,
+     "to": 2005,
+     "where": "4·5집 녹음",
+     "note": "클린 톤에 펜더 재즈마스터와 Divided by 13 FTR-37을 썼고, 깁슨 SG도 썼다.",
+     "chain": [
+      "fender-jazzmaster",
+      "divided-by-13-ftr37"
+     ],
+     "other": [
+      "gibson-sg-standard-1962"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Daron Malakian – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Daron_Malakian"
+    },
+    {
+     "title": "Daron Malakian Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/daron-malakian"
+    }
+   ]
+  },
+  {
+   "id": "wes-borland",
+   "name": "Wes Borland",
+   "ko": "웨스 볼랜드",
+   "alias": [
+    "wes borland",
+    "볼랜드",
+    "limp bizkit",
+    "림프 비즈킷",
+    "black light burns",
+    "블랙 라이트 번스"
+   ],
+   "role": "기타 · 림프 비즈킷, 블랙 라이트 번스",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "림프 비즈킷의 기타리스트로, 블랙 라이트 번스를 이끌기도 했다.",
+   "eras": [
+    {
+     "title": "Significant Other",
+     "kind": "studio",
+     "from": 1999,
+     "to": 1999,
+     "where": "림프 비즈킷 2집 녹음",
+     "note": "1998년형 빨간 RG7과 메사 렉티파이어를 썼고(첫 세 앨범), 「Nookie」에서는 개조한 아이바니즈 MC150 4현 기타를 썼다.",
+     "chain": [
+      "ibanez-rg7",
+      "mesa-dual-rectifier"
+     ],
+     "other": [
+      "ibanez-mc150-4string"
+     ]
+    },
+    {
+     "title": "Chocolate Starfish and the Hot Dog Flavored Water",
+     "kind": "studio",
+     "from": 2000,
+     "to": 2000,
+     "where": "림프 비즈킷 3집 녹음과 투어",
+     "note": "녹음에는 마스터 크레모나를, 투어에는 PRS 커스텀 24를 썼고 아이바니즈 CF7도 썼다.",
+     "chain": [
+      "master-cremona"
+     ],
+     "other": [
+      "prs-custom-24",
+      "ibanez-cf7"
+     ]
+    },
+    {
+     "title": "Cruel Melody",
+     "kind": "studio",
+     "from": 2007,
+     "to": 2007,
+     "where": "블랙 라이트 번스 데뷔 앨범 녹음",
+     "note": "야마하 CV820WB와 디젤 VH4를 썼다.",
+     "chain": [
+      "yamaha-cv820wb",
+      "diezel-vh4"
+     ],
+     "other": []
+    },
+    {
+     "title": "Gold Cobra",
+     "kind": "studio",
+     "from": 2011,
+     "to": 2011,
+     "where": "림프 비즈킷 6집 녹음",
+     "note": "오렌지 썬더버브를 썼는데 본인은 200W, 위키백과는 100W로 적어 증언이 엇갈린다. 「My Way」에는 셀머 Zodiac Twin 30과 에코플렉스를 썼고 2011년부터 잭슨 기타를 썼다.",
+     "chain": [
+      "orange-thunderverb-200"
+     ],
+     "other": [
+      "selmer-zodiac-twin-30"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wes Borland – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wes_Borland"
+    },
+    {
+     "title": "Wes Borland Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/wes-borland"
+    }
+   ]
+  },
+  {
+   "id": "stephen-carpenter",
+   "name": "Stephen Carpenter",
+   "ko": "스티븐 카펜터",
+   "alias": [
+    "stephen carpenter",
+    "카펜터",
+    "deftones",
+    "데프톤즈"
+   ],
+   "role": "기타 · 데프톤즈",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "데프톤즈의 창립 멤버이자 기타리스트로, 7현·8현 기타를 써 왔다.",
+   "eras": [
+    {
+     "title": "Deftones 2013 Tour",
+     "kind": "live",
+     "from": 2013,
+     "to": 2013,
+     "where": "미국 네브래스카주 오마하, 2013년 11월",
+     "note": "ESP SC-600, STEF-T7B, SC-608B를 Axe-Fx II 한 대에 모노로 넣었다. 예전에는 마샬 JMP-1과 EL34 100/100을 썼다고 밝혔다.",
+     "chain": [
+      "esp-stef-t7b",
+      "fractal-axe-fx-ii"
+     ],
+     "other": [
+      "esp-sc-608b"
+     ]
+    },
+    {
+     "title": "Private Music Tour",
+     "kind": "live",
+     "from": 2025,
+     "to": 2025,
+     "where": "미국 밀워키, 2025년 8월",
+     "note": "키젤 Vader 8을 보그너 위버샬 헤드와 위버캡 2x12 두 대·4x12 두 대로 연주했다. Axe-Fx II와 Helix로 전환하고 H9·Fuzz Factory·스트라이먼 페달을 썼으며 순서는 확인되지 않았다.",
+     "chain": [
+      "kiesel-vader-8",
+      "bogner-uberschall",
+      [
+       "bogner-uberkab-212",
+       "bogner-uberkab-412"
+      ]
+     ],
+     "other": [
+      "fractal-axe-fx-ii",
+      "line6-helix",
+      "eventide-h9",
+      "zvex-fuzz-factory",
+      "strymon-mobius",
+      "strymon-bigsky",
+      "strymon-timeline"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Stephen Carpenter – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stephen_Carpenter"
+    },
+    {
+     "title": "Rig Rundown: Deftones' Stephen Carpenter and Sergio Vega – Premier Guitar",
+     "url": "https://www.premierguitar.com/rig-rundown-deftones-stephen-carpenter-sergio-vega"
+    },
+    {
+     "title": "Rig Rundown: Deftones – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/deftones"
+    }
+   ]
+  },
+  {
+   "id": "mark-morton",
+   "name": "Mark Morton",
+   "ko": "마크 모턴",
+   "alias": [
+    "mark morton",
+    "모턴",
+    "lamb of god",
+    "램 오브 갓"
+   ],
+   "role": "기타 · 램 오브 갓",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "1972년생으로 램 오브 갓의 창립 멤버이자 기타리스트다.",
+   "eras": [
+    {
+     "title": "Lamb of God 2012 Tour",
+     "kind": "live",
+     "from": 2012,
+     "to": 2012,
+     "where": "미국 아이오와주 디모인, 2012년 12월",
+     "note": "잭슨 도미니언을 메사 Mark IV 두 대와 Stiletto 4x12로 연주했다. NS-2, Carbon Copy, EVH Phase 90, GT-OD, 랙 크라이베이비, TU-2를 썼으며 순서는 확인되지 않았다.",
+     "chain": [
+      "jackson-dominion",
+      "mesa-mark-iv",
+      "mesa-stiletto-412"
+     ],
+     "other": [
+      "boss-ns-2",
+      "mxr-carbon-copy",
+      "mxr-evh-phase-90",
+      "mxr-gt-od",
+      "crybaby",
+      "boss-tu-2"
+     ]
+    },
+    {
+     "title": "Into Oblivion Tour",
+     "kind": "live",
+     "from": 2026,
+     "to": 2026,
+     "where": "미국 내슈빌 뮤니시펄 오디토리엄, 2026년 4월",
+     "note": "깁슨 마크 모턴 레스폴 모던과 1960년형 레스폴을 메사 Badlander와 Mark V로 동시에 보내 V30 4x12로 출력했다. 전환은 Quad Cortex로 했고 페달 순서는 확인되지 않았다.",
+     "chain": [
+      "gibson-les-paul-modern-morton",
+      [
+       "mesa-badlander",
+       "mesa-mark-v"
+      ],
+      "mesa-412"
+     ],
+     "other": [
+      "gibson-les-paul-standard",
+      "neural-quad-cortex",
+      "maxon-od808",
+      "mxr-carbon-copy-deluxe",
+      "boss-ns-2",
+      "isp-decimator",
+      "tc-polytune"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mark Morton – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mark_Morton_(guitarist)"
+    },
+    {
+     "title": "Rig Rundown: Lamb of God – Premier Guitar",
+     "url": "https://www.premierguitar.com/gear/rig-rundown-lamb-of-god"
+    },
+    {
+     "title": "Rig Rundown: Lamb of God's Mark Morton (2026) – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/lamb-of-gods-mark-morton-2026"
+    }
+   ]
+  },
+  {
+   "id": "john-5",
+   "name": "John 5",
+   "ko": "존 5",
+   "alias": [
+    "john 5",
+    "존 5",
+    "john lowery",
+    "marilyn manson",
+    "마릴린 맨슨",
+    "rob zombie",
+    "롭 좀비",
+    "mötley crüe",
+    "motley crue",
+    "머틀리 크루"
+   ],
+   "role": "기타 · 마릴린 맨슨, 롭 좀비, 머틀리 크루, 솔로",
+   "part": "guitar",
+   "country": "intl",
+   "blurb": "마릴린 맨슨과 롭 좀비 밴드를 거쳐 2022년부터 머틀리 크루에서 활동하는 미국 기타리스트다.",
+   "eras": [
+    {
+     "title": "1998 MTV Video Music Awards",
+     "kind": "live",
+     "from": 1998,
+     "to": 1998,
+     "where": "MTV 비디오 뮤직 어워드 (마릴린 맨슨)",
+     "note": "금색 스파클 아이바니즈 RG를 들었다.",
+     "chain": [
+      "ibanez-rg-gold-sparkle-j5"
+     ],
+     "other": []
+    },
+    {
+     "title": "Guns, God and Government Tour",
+     "kind": "live",
+     "from": 2000,
+     "to": 2001,
+     "where": "마릴린 맨슨 「Holy Wood」 투어",
+     "note": "레이니 VH100R을 쓴 것으로 기록돼 있다.",
+     "chain": [
+      "laney-vh100r"
+     ],
+     "other": []
+    },
+    {
+     "title": "Rob Zombie 2009 Tour",
+     "kind": "live",
+     "from": 2009,
+     "to": 2009,
+     "where": "미국 밀워키, 2009년 11월",
+     "note": "디마지오 픽업을 단 펜더 커스텀숍 텔레캐스터와 J5 시그니처를 썼고 여러 마샬 헤드를 썼다(모델 미상).",
+     "chain": [
+      "fender-j5-telecaster"
+     ],
+     "other": []
+    },
+    {
+     "title": "Ghost Tour",
+     "kind": "live",
+     "from": 2026,
+     "to": 2026,
+     "where": "미국 멤피스 밍글우드 홀, 2026년 1월",
+     "note": "고스트 텔레캐스터를 EL34 EVH 5150III S 100W와 전용 캐비닛으로 연주했다. SD-1 두 대, NS-2, RV-6, CE-5, DM-2w를 썼고 순서는 확인되지 않았다.",
+     "chain": [
+      "fender-j5-ghost-telecaster",
+      "evh-5150iii"
+     ],
+     "other": [
+      "boss-sd-1",
+      "boss-ns-2",
+      "boss-rv-6",
+      "boss-ce-5",
+      "boss-dm-2w"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "John 5 – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/John_5_(guitarist)"
+    },
+    {
+     "title": "John 5 Guitar Gear – Equipboard",
+     "url": "https://equipboard.com/pros/john-5"
+    },
+    {
+     "title": "Rig Rundown: Rob Zombie's John 5 – Premier Guitar",
+     "url": "https://www.premierguitar.com/rig-rundown-rob-zombies-john-5"
+    },
+    {
+     "title": "Rig Rundown: John 5 (2026) – Premier Guitar",
+     "url": "https://www.premierguitar.com/videos/rig-rundown/rig-rundown-john-5-2026"
+    }
+   ]
+  }
+ ],
+ "gear": {
+  "ibanez-pgm300": {
+   "name": "Ibanez PGM300",
+   "cat": "guitar",
+   "color": "#f2f2f2",
+   "maker": "아이바니즈 · 폴 길버트 시그니처",
+   "desc": "RG 계열 몸체에 F홀을 그려 넣은 폴 길버트 시그니처 기타다. 길버트는 플로이드 로즈를 떼고 고정 브리지로 바꿔 썼다."
+  },
+  "ibanez-pgm-frm2": {
+   "name": "Ibanez PGM-FRM2 Fireman \"Kikusui\"",
+   "cat": "guitar",
+   "color": "#f0ece0",
+   "maker": "아이바니즈 · 2009년 무렵",
+   "desc": "아이스맨을 뒤집은 '파이어맨' 몸체에 험버커 두 개를 단 시그니처 모델로, 일본 사케 '기쿠스이' 병에서 디자인을 따왔다."
+  },
+  "marshall-vm-2466": {
+   "name": "Marshall Vintage Modern 2466",
+   "cat": "amp",
+   "color": "#2b1d14",
+   "maker": "마샬 · 2007년~",
+   "desc": "KT66 관을 쓰는 100W 2채널 진공관 헤드로, 다이내믹 레인지 스위치로 게인 성격을 바꾼다."
+  },
+  "marshall-vm-425": {
+   "name": "Marshall Vintage Modern 425 4x12",
+   "cat": "cab",
+   "color": "#2b1d14",
+   "maker": "마샬 · 2007년~",
+   "desc": "빈티지 모던 헤드와 짝을 이루는 4x12 캐비닛이다."
+  },
+  "laney-gh100l": {
+   "name": "Laney GH100L",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "레이니 · 영국",
+   "desc": "100W 2채널 하이게인 진공관 헤드다."
+  },
+  "hurricane-ltd2": {
+   "name": "Hurricane LTD.2",
+   "cat": "guitar",
+   "color": "#f5f5f5",
+   "maker": "Hurricane · 1980년대",
+   "desc": "HSS 픽업과 플로이드 로즈를 단 슈퍼스트랫형 기타로, 베커가 'Perpetual Burn' 전곡을 녹음한 흰색 기타다."
+  },
+  "carvin-dc200": {
+   "name": "Carvin DC200",
+   "cat": "guitar",
+   "color": "#2a5d9f",
+   "maker": "카빈 · 1980년대",
+   "desc": "넥스루 구조의 카빈 슈퍼스트랫으로, 베커는 투명 블루·버건디 두 대에 케일러 트레몰로를 달아 썼다."
+  },
+  "carvin-x100b": {
+   "name": "Carvin X-100B",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "카빈 · 1980년대",
+   "desc": "카빈의 100W 진공관 기타 헤드다."
+  },
+  "schecter-blackjack-pt": {
+   "name": "Schecter Blackjack PT",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "쉑터 · 2004년",
+   "desc": "텔레캐스터형 몸체에 험버커를 단 쉑터 블랙잭 시리즈 기타다."
+  },
+  "schecter-c1-fr": {
+   "name": "Schecter C-1 FR",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "쉑터",
+   "desc": "플로이드 로즈 트레몰로를 단 쉑터의 24프렛 더블컷 모델이다."
+  },
+  "schecter-synyster-custom": {
+   "name": "Schecter Synyster Gates Custom",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "쉑터 · 시니스터 게이츠 시그니처",
+   "desc": "마호가니 넥스루 몸체에 에보니 지판을 쓴 어벤저 기반 시그니처 모델이다. 2013년 투어용은 브리지에 던컨 인베이더, 넥에 서스테이니악을 달았다."
+  },
+  "schecter-hellwin-100": {
+   "name": "Schecter Hellwin 100",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "쉑터 · 2010년대",
+   "desc": "EL34 3채널 100W 헤드로 노이즈 게이트와 액티브 픽업용 입력, MIDI 전환을 갖췄다."
+  },
+  "dunlop-dcr-2sr": {
+   "name": "Dunlop DCR-2SR Cry Baby Rack Module",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "던롭 · 커스텀숍",
+   "desc": "랙에 넣고 발 컨트롤러로 조작하는 크라이베이비 와우 모듈이다."
+  },
+  "jackson-custom-shop-7-misha": {
+   "name": "Jackson Custom Shop 7-string (Misha Mansoor \"No. 1\")",
+   "cat": "guitar",
+   "color": "#3c5a7a",
+   "maker": "잭슨 커스텀숍 · 2010년대",
+   "desc": "베이스우드 몸체에 퀼티드 메이플 탑, 베어 너클 Juggernaut 픽업을 단 미샤 맨수어의 7현 커스텀 기타다."
+  },
+  "fractal-axe-fx-ii-xl": {
+   "name": "Fractal Audio Axe-Fx II XL",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "프랙탈 오디오 · 2014년~",
+   "desc": "Axe-Fx II의 메모리와 입출력을 늘린 랙형 앰프 모델러·이펙트다."
+  },
+  "qsc-pld-4-3": {
+   "name": "QSC PLD 4.3",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "QSC",
+   "desc": "4채널 파워앰프로, 페리페리는 이를 세 기타리스트의 캐비닛에 나눠 썼다."
+  },
+  "zilla-2x12": {
+   "name": "Zilla 2x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "질라 캐비닛 · 영국",
+   "desc": "셀레스천 크림백과 빈티지 30을 섞어 넣은 2x12 캐비닛이다."
+  },
+  "jackson-juggernaut-ht6": {
+   "name": "Jackson USA Misha Mansoor Juggernaut HT6",
+   "cat": "guitar",
+   "color": "#c0c0c0",
+   "maker": "잭슨 · 2015년~",
+   "desc": "미샤 맨수어 시그니처 6현 하드테일 기타다. 2023년 투어용 은색 모델에는 에버튠 브리지와 베어 너클 Ragnarok 픽업을 달았다."
+  },
+  "peavey-invective-120": {
+   "name": "Peavey invective.120",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "피비 · 2017년~",
+   "desc": "미샤 맨수어와 함께 설계한 120W 진공관 헤드다."
+  },
+  "peavey-invective-412": {
+   "name": "Peavey invective 412",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "피비 · 2017년~",
+   "desc": "인벡티브 헤드와 짝을 이루는 4x12 캐비닛이다."
+  },
+  "lepou-amp-sims": {
+   "name": "LePou amp simulators",
+   "cat": "other",
+   "color": "#444444",
+   "maker": "LePou · 무료 플러그인",
+   "desc": "무료로 배포된 기타 앰프 시뮬레이터 플러그인이다."
+  },
+  "mesa-mark-v-35": {
+   "name": "Mesa/Boogie Mark V:35 Combo",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "메사 부기 · 2010년대",
+   "desc": "3채널 35W 진공관 콤보다."
+  },
+  "mxr-il-torino": {
+   "name": "MXR Il Torino Overdrive CSP033",
+   "cat": "pedal",
+   "color": "#7a7a7a",
+   "maker": "MXR 커스텀숍",
+   "desc": "오버드라이브 페달이다."
+  },
+  "dunlop-echoplex-ep103": {
+   "name": "Dunlop Echoplex Delay EP103",
+   "cat": "pedal",
+   "color": "#2d2d2d",
+   "maker": "던롭",
+   "desc": "에코플렉스 테이프 에코의 소리를 디지털로 옮긴 딜레이 페달이다."
+  },
+  "suhr-classic-pink": {
+   "name": "Suhr Classic (Shell Pink)",
+   "cat": "guitar",
+   "color": "#f2c4c8",
+   "maker": "서 · 미국",
+   "desc": "쉘 핑크색 서 클래식 S형 기타로, 아사토는 이 기타로 토리 켈리 밴드 오디션을 통과했다고 한다."
+  },
+  "suhr-shiba-drive-reloaded": {
+   "name": "Suhr Shiba Drive Reloaded",
+   "cat": "pedal",
+   "color": "#e8e8e8",
+   "maker": "서 · 미국",
+   "desc": "서의 오버드라이브 페달이다."
+  },
+  "suhr-badger-30": {
+   "name": "Suhr Badger 30",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "서 · 미국",
+   "desc": "30W 진공관 헤드다."
+  },
+  "suhr-212": {
+   "name": "Suhr 2x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "서 · 미국",
+   "desc": "서의 2x12 캐비닛이다."
+  },
+  "milkman-the-amp-100": {
+   "name": "Milkman Sound The Amp 100",
+   "cat": "pedal",
+   "color": "#f0f0f0",
+   "maker": "밀크맨 사운드 · 미국",
+   "desc": "페달보드에 올리는 100W 프리앰프·파워앰프 페달이다."
+  },
+  "wampler-tumnus": {
+   "name": "Wampler Tumnus",
+   "cat": "pedal",
+   "color": "#c9a646",
+   "maker": "웜플러 · 미국",
+   "desc": "클론 센타우르 계열의 소형 오버드라이브 페달이다."
+  },
+  "novation-bass-station-ii": {
+   "name": "Novation Bass Station II",
+   "cat": "synth",
+   "color": "#1a1a1a",
+   "maker": "노베이션 · 2013년~",
+   "desc": "아날로그 모노포닉 신디사이저다."
+  },
+  "ehx-nano-pog": {
+   "name": "Electro-Harmonix Nano POG",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "일렉트로하모닉스",
+   "desc": "원음 위아래로 옥타브를 더하는 폴리포닉 옥타브 페달이다."
+  },
+  "ibanez-ts-mini": {
+   "name": "Ibanez Tube Screamer Mini",
+   "cat": "pedal",
+   "color": "#3a7d44",
+   "maker": "아이바니즈",
+   "desc": "튜브 스크리머 회로를 작은 몸체에 담은 오버드라이브 페달이다."
+  },
+  "boss-rc-30": {
+   "name": "Boss RC-30 Loop Station",
+   "cat": "pedal",
+   "color": "#8a1a1a",
+   "maker": "보스",
+   "desc": "트랙 두 개를 쓰는 루퍼 페달이다."
+  },
+  "kemper-profiler-remote": {
+   "name": "Kemper Profiler Remote",
+   "cat": "other",
+   "color": "#1a1a1a",
+   "maker": "켐퍼",
+   "desc": "켐퍼 프로파일러를 발로 조작하는 컨트롤러다."
+  },
+  "krank-krankenstein": {
+   "name": "Krank Krankenstein",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "크랭크 · 미국",
+   "desc": "크랭크의 하이게인 진공관 헤드로, 원래 다임백 대럴 시그니처다."
+  },
+  "schecter-jeff-loomis-7": {
+   "name": "Schecter Jeff Loomis Signature 7-string",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "쉑터 · 2007년~",
+   "desc": "C-7 헬레이저를 바탕으로 만든 제프 루미스 7현 시그니처 모델이다."
+  },
+  "engl-savage-120": {
+   "name": "ENGL Savage 120",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "엥글 · 독일",
+   "desc": "120W 하이게인 진공관 헤드다."
+  },
+  "engl-e670": {
+   "name": "ENGL E670",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "엥글 · 독일",
+   "desc": "4채널 하이게인 진공관 헤드다."
+  },
+  "ibanez-rg550": {
+   "name": "Ibanez RG550",
+   "cat": "guitar",
+   "color": "#c8102e",
+   "maker": "아이바니즈 · 1987년~",
+   "desc": "에지 트레몰로와 얇은 위저드 넥을 단 아이바니즈 RG 대표 모델이다."
+  },
+  "peavey-5150": {
+   "name": "Peavey 5150",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "피비 · 1992년~",
+   "desc": "에디 밴 헤일런과 함께 만든 120W 하이게인 진공관 헤드로, 메탈 리듬 톤의 표준처럼 쓰였다."
+  },
+  "esp-alexi-laiho": {
+   "name": "ESP Alexi Laiho Signature",
+   "cat": "guitar",
+   "color": "#3a8d3a",
+   "maker": "ESP 커스텀숍",
+   "desc": "랜디 로즈형 몸체에 EMG 패시브 험버커 하나와 MM-04 게인 부스터를 단 시그니처 기타로, 'Greeny', 'Scythe' 같은 그래픽 모델이 있다."
+  },
+  "marshall-jvm410h": {
+   "name": "Marshall JVM410H",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 2007년~",
+   "desc": "4채널 100W 진공관 헤드다."
+  },
+  "dunlop-kh95": {
+   "name": "Dunlop KH95 Kirk Hammett Cry Baby",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "던롭",
+   "desc": "커크 해밋 시그니처 와우 페달이다."
+  },
+  "krank-revolution-one": {
+   "name": "Krank Revolution One",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "크랭크 · 미국",
+   "desc": "크랭크의 2채널 하이게인 진공관 헤드다."
+  },
+  "randall-rm100": {
+   "name": "Randall RM100",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "랜달",
+   "desc": "교체형 프리앰프 모듈을 끼워 쓰는 모듈러 진공관 헤드다."
+  },
+  "esp-ninja-v": {
+   "name": "ESP Michael Amott Ninja V",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "ESP · 2004~2008년",
+   "desc": "마이클 아모트의 플라잉 V형 시그니처 기타다."
+  },
+  "dean-time-capsule-v": {
+   "name": "Dean Time Capsule V",
+   "cat": "guitar",
+   "color": "#f5f5f5",
+   "maker": "딘",
+   "desc": "딘의 V형 기타다."
+  },
+  "marshall-jcm2000": {
+   "name": "Marshall JCM2000 (DSL/TSL)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1997년~",
+   "desc": "마샬의 다채널 진공관 헤드 시리즈로, 세부 모델(DSL·TSL)은 자료에 없다."
+  },
+  "ibanez-540s7": {
+   "name": "Ibanez 540S7",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "아이바니즈 · 1991년(일본제)",
+   "desc": "S 시리즈 얇은 몸체의 7현 기타다."
+  },
+  "ibanez-jem7bsb": {
+   "name": "Ibanez JEM7BSB",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "아이바니즈",
+   "desc": "스티브 바이의 JEM 계열 모델 가운데 하나다."
+  },
+  "rocktron-prophesy-ii": {
+   "name": "Rocktron Prophesy II",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "록트론 · 미국",
+   "desc": "진공관 프리앰프와 디지털 이펙트를 합친 랙 장비다."
+  },
+  "rocktron-patchmate": {
+   "name": "Rocktron PatchMate",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "록트론 · 미국",
+   "desc": "아날로그 페달을 루프로 넣고 빼는 랙형 스위처다."
+  },
+  "source-audio-hot-hand": {
+   "name": "Source Audio Hot Hand",
+   "cat": "other",
+   "color": "#2a2a2a",
+   "maker": "소스 오디오",
+   "desc": "손에 끼는 반지형 무선 모션 센서로, 손을 흔들어 와우·볼륨 등을 조작한다."
+  },
+  "digitech-harmony-man": {
+   "name": "DigiTech Harmony Man",
+   "cat": "pedal",
+   "color": "#7a7a7a",
+   "maker": "디지텍",
+   "desc": "입력한 음 위아래로 화음을 더하는 하모나이저 페달이다."
+  },
+  "ibanez-egen8": {
+   "name": "Ibanez EGEN8",
+   "cat": "guitar",
+   "color": "#5b2a86",
+   "maker": "아이바니즈 · 허먼 리 시그니처",
+   "desc": "허먼 리의 옛 S 시리즈를 바탕으로 한 얇은 몸체 시그니처 기타로, 코일 분할 디마지오 픽업과 고정 장치 없는 나이프에지 브리지를 쓴다."
+  },
+  "mesa-stereo-2-fifty": {
+   "name": "Mesa/Boogie Stereo 2:Fifty",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "메사 부기",
+   "desc": "채널당 50W인 스테레오 진공관 파워앰프다."
+  },
+  "boss-st-3": {
+   "name": "Boss ST-3 Power Stack",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "보스",
+   "desc": "디스토션 페달이다."
+  },
+  "boss-ac-3": {
+   "name": "Boss AC-3 Acoustic Simulator",
+   "cat": "pedal",
+   "color": "#c9a646",
+   "maker": "보스",
+   "desc": "일렉트릭 기타 소리를 어쿠스틱처럼 바꾸는 페달이다."
+  },
+  "ibanez-s5470f": {
+   "name": "Ibanez Prestige S5470F",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "아이바니즈 · 일본",
+   "desc": "얇은 S 몸체에 트레몰로를 단 프레스티지 모델이다."
+  },
+  "marshall-el34-100-100": {
+   "name": "Marshall EL34 100/100",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "마샬",
+   "desc": "채널당 100W인 랙형 스테레오 진공관 파워앰프다."
+  },
+  "tagima-kiko-t737": {
+   "name": "Tagima Kiko Loureiro T737",
+   "cat": "guitar",
+   "color": "#3a2a1a",
+   "maker": "타지마 · 브라질",
+   "desc": "브라질 타지마에서 만든 키코 루레이루 시그니처 기타다."
+  },
+  "esp-kiko-loureiro": {
+   "name": "ESP Kiko Loureiro Signature",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "ESP",
+   "desc": "키코 루레이루의 ESP 시그니처 기타다."
+  },
+  "ibanez-kiko200": {
+   "name": "Ibanez KIKO200",
+   "cat": "guitar",
+   "color": "#3b5f7a",
+   "maker": "아이바니즈 · 2018년",
+   "desc": "아프리칸 마호가니 몸체에 퀼티드 메이플 탑, 에지 트레몰로를 단 RG형 시그니처 모델이다."
+  },
+  "matrix-gt1000fx": {
+   "name": "Matrix GT1000FX",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "매트릭스 앰플리피케이션 · 영국",
+   "desc": "모델러와 함께 쓰는 랙형 솔리드스테이트 파워앰프다."
+  },
+  "gibson-les-paul-modern": {
+   "name": "Gibson Les Paul Modern",
+   "cat": "guitar",
+   "color": "#5a5a5a",
+   "maker": "깁슨 · 2019년~",
+   "desc": "가벼운 몸체와 푸시풀 코일 분할을 단 현대형 레스폴이다."
+  },
+  "yamaha-ncx3": {
+   "name": "Yamaha NCX3",
+   "cat": "acoustic",
+   "color": "#c9a060",
+   "maker": "야마하",
+   "desc": "나일론 줄 일렉트릭 어쿠스틱 기타다."
+  },
+  "fender-jim-root-telecaster": {
+   "name": "Fender Jim Root Telecaster",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "펜더 · 2007년~",
+   "desc": "마호가니 몸체에 EMG 험버커 두 개, 볼륨 노브 하나만 단 짐 루트 시그니처 텔레캐스터다."
+  },
+  "fender-jim-root-jazzmaster": {
+   "name": "Fender Jim Root Jazzmaster",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "펜더",
+   "desc": "에보니 지판과 EMG 픽업을 단 짐 루트 시그니처 재즈마스터다."
+  },
+  "mxr-auto-q": {
+   "name": "MXR Auto Q",
+   "cat": "pedal",
+   "color": "#e8e8e8",
+   "maker": "MXR",
+   "desc": "엔벌로프 필터(오토 와우) 페달이다."
+  },
+  "ehx-holy-grail": {
+   "name": "Electro-Harmonix Holy Grail",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "일렉트로하모닉스",
+   "desc": "스프링·홀 리버브 페달이다."
+  },
+  "rocktron-piranha": {
+   "name": "Rocktron Piranha",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "록트론 · 미국",
+   "desc": "랙형 기타 프리앰프다."
+  },
+  "boss-gx-700": {
+   "name": "Boss GX-700",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "보스 · 1990년대",
+   "desc": "랙형 기타 멀티 이펙트·프리앰프다."
+  },
+  "vht-pitbull-ultra-lead": {
+   "name": "VHT Pitbull Ultra Lead",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "VHT · 미국",
+   "desc": "VHT의 하이게인 진공관 헤드다."
+  },
+  "carvin-412va": {
+   "name": "Carvin 412VA",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "카빈",
+   "desc": "카빈의 4x12 경사형 캐비닛이다."
+  },
+  "ibanez-rg560": {
+   "name": "Ibanez RG560",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "아이바니즈",
+   "desc": "RG 계열 슈퍼스트랫이다."
+  },
+  "ibanez-mtm": {
+   "name": "Ibanez MTM (Mick Thomson)",
+   "cat": "guitar",
+   "color": "#f0f0f0",
+   "maker": "아이바니즈 · 2003년~",
+   "desc": "마호가니 몸체에 시모어 던컨 EMTY 블랙아웃 픽업을 단 믹 톰슨 시그니처 기타다."
+  },
+  "rivera-kr7": {
+   "name": "Rivera KR-7",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "리베라 · 미국",
+   "desc": "케리 킹과 함께 만든 하이게인 진공관 헤드다."
+  },
+  "rivera-rockcrusher": {
+   "name": "Rivera RockCrusher",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "리베라",
+   "desc": "앰프 출력을 받아 볼륨을 낮추고 라인 출력을 내는 로드박스·어테뉴에이터다."
+  },
+  "death-by-audio-fuzz-war": {
+   "name": "Death By Audio Fuzz War",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "데스 바이 오디오 · 미국",
+   "desc": "거친 퍼즈 페달이다."
+  },
+  "epiphone-heafy-lp-custom": {
+   "name": "Epiphone Matt Heafy Les Paul Custom",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "에피폰 · 2013년",
+   "desc": "EMG 81/85를 단 6현·7현 시그니처 레스폴 커스텀이다."
+  },
+  "epiphone-heafy-lp-custom-origins": {
+   "name": "Epiphone Matt Heafy Les Paul Custom Origins",
+   "cat": "guitar",
+   "color": "#f2f2f2",
+   "maker": "에피폰 · 2022년",
+   "desc": "피시먼 플루언스 픽업을 단 6현·7현 시그니처 모델로, 히피는 에버튠 브리지로 바꿔 쓴다."
+  },
+  "behringer-fcb1010": {
+   "name": "Behringer FCB1010",
+   "cat": "other",
+   "color": "#5a5a5a",
+   "maker": "베링거",
+   "desc": "익스프레션 페달 두 개가 달린 MIDI 풋 컨트롤러다."
+  },
+  "khdk-ascendancy": {
+   "name": "KHDK Ascendancy",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "KHDK · 트리비엄 시그니처",
+   "desc": "트리비엄 시그니처 오버드라이브 페달이다."
+  },
+  "two-notes-captor-x": {
+   "name": "Two Notes Torpedo Captor X",
+   "cat": "rack",
+   "color": "#c0c0c0",
+   "maker": "투노츠 · 프랑스",
+   "desc": "앰프 출력을 받아 캐비닛 시뮬레이션 신호를 내보내는 로드박스다."
+  },
+  "evh-5150iii-412": {
+   "name": "EVH 5150III 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "EVH",
+   "desc": "5150III 헤드와 짝을 이루는 4x12 캐비닛이다."
+  },
+  "mxr-carbon-copy-deluxe": {
+   "name": "MXR Carbon Copy Deluxe",
+   "cat": "pedal",
+   "color": "#2a4f2a",
+   "maker": "MXR",
+   "desc": "아날로그 딜레이 카본 카피의 기능 확장판이다."
+  },
+  "charvel-duplantier-san-dimas": {
+   "name": "Charvel Joe Duplantier Signature San Dimas Style 2",
+   "cat": "guitar",
+   "color": "#e8e8e8",
+   "maker": "샤벨",
+   "desc": "조 뒤플랑티에의 텔레캐스터형 시그니처 기타다."
+  },
+  "esp-eclipse-ii": {
+   "name": "ESP Eclipse II",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "ESP",
+   "desc": "싱글컷 몸체의 ESP 기타다."
+  },
+  "prs-ce-24": {
+   "name": "PRS CE 24",
+   "cat": "guitar",
+   "color": "#6b3a2a",
+   "maker": "PRS",
+   "desc": "볼트온 넥을 쓰는 PRS 24프렛 모델이다."
+  },
+  "prs-p24": {
+   "name": "PRS P24",
+   "cat": "guitar",
+   "color": "#f2f2f2",
+   "maker": "PRS",
+   "desc": "커스텀 24에 피에조 픽업을 더한 PRS 모델이다."
+  },
+  "synergy-friedman-dirty-shirley": {
+   "name": "Synergy Friedman Dirty Shirley module",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "시너지 앰프 · 미국",
+   "desc": "시너지 섀시에 끼워 쓰는 프리드먼 더티 셜리 진공관 프리앰프 모듈이다."
+  },
+  "synergy-soldano-slo": {
+   "name": "Synergy Soldano SLO module",
+   "cat": "rack",
+   "color": "#c0c0c0",
+   "maker": "시너지 앰프 · 미국",
+   "desc": "시너지 섀시에 끼워 쓰는 솔다노 SLO 진공관 프리앰프 모듈이다."
+  },
+  "fractal-ax8": {
+   "name": "Fractal Audio AX8",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "프랙탈 오디오",
+   "desc": "Axe-Fx II 엔진을 바닥형으로 옮긴 앰프 모델러·멀티 이펙트다."
+  },
+  "ehx-small-stone": {
+   "name": "Electro-Harmonix Small Stone",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "일렉트로하모닉스",
+   "desc": "4단 페이저 페달이다."
+  },
+  "tc-bodyrez": {
+   "name": "TC Electronic BodyRez",
+   "cat": "pedal",
+   "color": "#c8b08a",
+   "maker": "TC 일렉트로닉",
+   "desc": "피에조 픽업 소리를 보정하는 어쿠스틱 페달이다."
+  },
+  "esp-exp": {
+   "name": "ESP EXP (Explorer-style)",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "ESP",
+   "desc": "EMG 81 두 개를 단 익스플로러형 ESP 기타다."
+  },
+  "prs-singlecut": {
+   "name": "PRS Singlecut",
+   "cat": "guitar",
+   "color": "#8a5a2a",
+   "maker": "PRS",
+   "desc": "레스폴처럼 싱글컷 몸체를 쓴 PRS 모델이다."
+  },
+  "tc-g-system": {
+   "name": "TC Electronic G-System",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "TC 일렉트로닉",
+   "desc": "루프 스위처와 이펙트를 합친 바닥형 멀티 이펙트다."
+  },
+  "amptweaker-tightrock-jr": {
+   "name": "Amptweaker TightRock Jr",
+   "cat": "pedal",
+   "color": "#c8102e",
+   "maker": "앰프트위커 · 미국",
+   "desc": "하이게인 디스토션 페달이다."
+  },
+  "origin-cali76": {
+   "name": "Origin Effects Cali76",
+   "cat": "pedal",
+   "color": "#d9d0b8",
+   "maker": "오리진 이펙트 · 영국",
+   "desc": "1176 스튜디오 컴프레서를 본뜬 페달이다."
+  },
+  "moog-mf-trem": {
+   "name": "Moog MF Trem",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "무그",
+   "desc": "아날로그 트레몰로 페달이다."
+  },
+  "diamond-vibrato": {
+   "name": "Diamond Analog Vibrato",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "다이아몬드 페달 · 캐나다",
+   "desc": "아날로그 비브라토 페달이다."
+  },
+  "gibson-les-paul-buckethead": {
+   "name": "Gibson Buckethead Signature Les Paul",
+   "cat": "guitar",
+   "color": "#f2f2f2",
+   "maker": "깁슨 · 2010년",
+   "desc": "킬 스위치를 단 흰색 버킷헤드 시그니처 레스폴이다."
+  },
+  "vox-v847": {
+   "name": "Vox V847 Wah",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "복스",
+   "desc": "복스의 클래식 와우 페달이다."
+  },
+  "line6-fm4": {
+   "name": "Line 6 FM4 Filter Modeler",
+   "cat": "pedal",
+   "color": "#3a6ea5",
+   "maker": "라인 6",
+   "desc": "필터 이펙트 모델러 페달이다."
+  },
+  "digitech-bass-synth-wah": {
+   "name": "DigiTech X-Series Bass Synth Wah",
+   "cat": "pedal",
+   "color": "#1a1a1a",
+   "maker": "디지텍",
+   "desc": "신스·엔벌로프 필터 효과를 내는 페달이다."
+  },
+  "ibanez-540p": {
+   "name": "Ibanez 540P",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "아이바니즈 · 1980년대",
+   "desc": "아이바니즈 파워 시리즈 2세대 슈퍼스트랫이다."
+  },
+  "ibanez-rv470": {
+   "name": "Ibanez Radius RV470",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "아이바니즈 · 1990년대",
+   "desc": "아이바니즈 라디우스 계열 기타다."
+  },
+  "heritage-skolnick": {
+   "name": "Heritage Alex Skolnick Signature (prototype)",
+   "cat": "guitar",
+   "color": "#8a3a1a",
+   "maker": "헤리티지 · 2009년",
+   "desc": "마호가니 몸체에 메이플 탑, 시모어 던컨 '59/제프 벡 험버커를 단 스콜닉 시그니처 모델이다."
+  },
+  "marshall-mode-four": {
+   "name": "Marshall MF350 Mode Four",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 2003~2008년",
+   "desc": "진공관 프리앰프와 대출력 솔리드스테이트 파워부를 합친 하이브리드 헤드다."
+  },
+  "mxr-evh-phase-90": {
+   "name": "MXR EVH Phase 90",
+   "cat": "pedal",
+   "color": "#111111",
+   "maker": "MXR",
+   "desc": "에디 밴 헤일런 시그니처 페이저로, 빨간 줄무늬 도장이다."
+  },
+  "bc-rich-bich": {
+   "name": "B.C. Rich Bich",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "B.C. 리치",
+   "desc": "날카로운 비대칭 몸체의 B.C. 리치 기타다."
+  },
+  "esp-guitar-emg81": {
+   "name": "ESP electric guitar (EMG 81, model unspecified)",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "ESP",
+   "desc": "EMG 81 액티브 픽업을 단 ESP 기타로, 세부 모델은 확인되지 않았다."
+  },
+  "marshall-1960b": {
+   "name": "Marshall 1960B 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "마샬",
+   "desc": "일자형 마샬 4x12 캐비닛이다."
+  },
+  "boss-rge-10": {
+   "name": "Boss RGE-10",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "보스",
+   "desc": "랙형 그래픽 이퀄라이저다."
+  },
+  "eventide-h3500": {
+   "name": "Eventide H3500 Ultra-Harmonizer",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "이븐타이드",
+   "desc": "랙형 하모나이저·멀티 이펙트다."
+  },
+  "rocktron-hush-super-c": {
+   "name": "Rocktron HUSH Super C",
+   "cat": "rack",
+   "color": "#1a1a1a",
+   "maker": "록트론",
+   "desc": "랙형 노이즈 리덕션 장비다."
+  },
+  "marshall-jcm800-2210": {
+   "name": "Marshall JCM800 2210",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "마샬 · 1980년대",
+   "desc": "리버브와 채널 전환을 갖춘 100W JCM800 헤드다."
+  },
+  "gibson-sg-standard-1962": {
+   "name": "Gibson Les Paul SG Standard (1962)",
+   "cat": "guitar",
+   "color": "#8a2a1e",
+   "maker": "깁슨 · 1962년",
+   "desc": "레스폴 이름을 달고 나온 초기 SG 스탠더드다."
+  },
+  "ibanez-rg7": {
+   "name": "Ibanez RG7 (1998)",
+   "cat": "guitar",
+   "color": "#c8102e",
+   "maker": "아이바니즈 · 1998년",
+   "desc": "볼랜드가 'Significant Other' 시기에 주로 쓴 빨간 7현 RG다."
+  },
+  "ibanez-mc150-4string": {
+   "name": "Ibanez Musician MC150PW (4-string conversion)",
+   "cat": "guitar",
+   "color": "#c9a060",
+   "maker": "아이바니즈",
+   "desc": "6현 기타에 줄을 네 개만 걸도록 개조해, 가장 낮은 줄에 베이스 현을 건 F# F# B E로 낮게 조율했다."
+  },
+  "master-cremona": {
+   "name": "Master Guitars Cremona",
+   "cat": "guitar",
+   "color": "#8a5a2a",
+   "maker": "마스터 기타스",
+   "desc": "세미할로우 기타다."
+  },
+  "ibanez-cf7": {
+   "name": "Ibanez CF7 Tone-Lok Chorus/Flanger",
+   "cat": "pedal",
+   "color": "#c0c0c0",
+   "maker": "아이바니즈",
+   "desc": "코러스·플랜저 페달이다."
+  },
+  "yamaha-cv820wb": {
+   "name": "Yamaha CV820WB",
+   "cat": "guitar",
+   "color": "#1a1a1a",
+   "maker": "야마하 · 2000년대(2011년 단종)",
+   "desc": "웨스 볼랜드 시그니처 모델이다."
+  },
+  "orange-thunderverb-200": {
+   "name": "Orange Thunderverb 200",
+   "cat": "amp",
+   "color": "#f07c00",
+   "maker": "오렌지 · 영국",
+   "desc": "200W 2채널 진공관 헤드다."
+  },
+  "selmer-zodiac-twin-30": {
+   "name": "Selmer Zodiac Twin 30 (1965)",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "셀머 · 1965년",
+   "desc": "영국 셀머의 진공관 콤보 앰프다."
+  },
+  "esp-stef-t7b": {
+   "name": "ESP STEF-T7B",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "ESP",
+   "desc": "27인치 스케일 싱글컷 7현 시그니처 기타다."
+  },
+  "esp-sc-608b": {
+   "name": "ESP SC-608B",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "ESP",
+   "desc": "27인치 스케일 8현 시그니처 기타로, 브리지와 미들에 험버커를 둔다."
+  },
+  "kiesel-vader-8": {
+   "name": "Kiesel Vader 8",
+   "cat": "guitar",
+   "color": "#2a4f8a",
+   "maker": "키젤 · 미국",
+   "desc": "헤드리스 8현 기타다."
+  },
+  "bogner-uberkab-212": {
+   "name": "Bogner Überkab 2x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "보그너",
+   "desc": "V30와 G12T-75를 한 개씩 넣은 2x12 캐비닛이다."
+  },
+  "bogner-uberkab-412": {
+   "name": "Bogner Überkab 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "보그너",
+   "desc": "V30 두 개, G12T-75 두 개를 X자로 배치한 4x12 캐비닛이다."
+  },
+  "jackson-dominion": {
+   "name": "Jackson Mark Morton Dominion",
+   "cat": "guitar",
+   "color": "#f2f2f2",
+   "maker": "잭슨",
+   "desc": "24.75인치 스케일에 디마지오 Dominion 픽업을 단 마크 모턴 시그니처 기타다."
+  },
+  "mesa-stiletto-412": {
+   "name": "Mesa/Boogie Stiletto 4x12",
+   "cat": "cab",
+   "color": "#1a1a1a",
+   "maker": "메사 부기",
+   "desc": "스틸레토 시리즈 4x12 캐비닛이다."
+  },
+  "mxr-gt-od": {
+   "name": "MXR GT-OD",
+   "cat": "pedal",
+   "color": "#7a7a7a",
+   "maker": "MXR",
+   "desc": "오버드라이브 페달이다."
+  },
+  "gibson-les-paul-modern-morton": {
+   "name": "Gibson Mark Morton Les Paul Modern",
+   "cat": "guitar",
+   "color": "#7a1a2a",
+   "maker": "깁슨 · 2026년",
+   "desc": "새틴 퀼트 탑과 짐 디콜라의 맞춤 픽업을 단 마크 모턴 시그니처 레스폴이다."
+  },
+  "mesa-badlander": {
+   "name": "Mesa/Boogie Badlander",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "메사 부기 · 2020년대",
+   "desc": "EL34 2채널 진공관 헤드다."
+  },
+  "maxon-od808": {
+   "name": "Maxon OD808",
+   "cat": "pedal",
+   "color": "#3a7d44",
+   "maker": "맥슨 · 일본",
+   "desc": "TS808과 같은 계열의 오버드라이브 페달이다."
+  },
+  "ibanez-rg-gold-sparkle-j5": {
+   "name": "Ibanez RG (John 5 Gold Sparkle)",
+   "cat": "guitar",
+   "color": "#c9a646",
+   "maker": "아이바니즈 · 1998년",
+   "desc": "존 5가 1998년 MTV 시상식에서 처음 선보인 금색 스파클 RG다."
+  },
+  "laney-vh100r": {
+   "name": "Laney VH100R",
+   "cat": "amp",
+   "color": "#1a1a1a",
+   "maker": "레이니 · 영국",
+   "desc": "100W 2채널 진공관 헤드다."
+  },
+  "fender-j5-telecaster": {
+   "name": "Fender J5 Telecaster",
+   "cat": "guitar",
+   "color": "#111111",
+   "maker": "펜더 · 존 5 시그니처",
+   "desc": "디마지오 픽업을 단 존 5 시그니처 텔레캐스터다."
+  },
+  "fender-j5-ghost-telecaster": {
+   "name": "Fender John 5 Ghost Telecaster",
+   "cat": "guitar",
+   "color": "#f2f2f2",
+   "maker": "펜더 · 2020년대",
+   "desc": "넥에 디마지오 D Activator, 브리지에 슈퍼 디스토션을 단 존 5 시그니처 텔레캐스터다."
+  },
+  "boss-rv-6": {
+   "name": "Boss RV-6 Reverb",
+   "cat": "pedal",
+   "color": "#1f4f8a",
+   "maker": "보스",
+   "desc": "디지털 리버브 페달이다."
+  },
+  "boss-dm-2w": {
+   "name": "Boss DM-2W Delay",
+   "cat": "pedal",
+   "color": "#c8102e",
+   "maker": "보스 · 와자 크래프트",
+   "desc": "아날로그 딜레이 DM-2의 와자 크래프트 복각판이다."
+  }
+ }
+}

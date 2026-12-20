@@ -1,0 +1,230 @@
+{
+ "part": "mixed",
+ "country": "jp",
+ "artists": [
+  {
+   "name": "Masafumi Gotoh",
+   "ja": "後藤正文",
+   "part": "guitar",
+   "band": "ASIAN KUNG-FU GENERATION",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kensuke Kita",
+   "ja": "喜多建介",
+   "part": "guitar",
+   "band": "ASIAN KUNG-FU GENERATION",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takahiro Yamada",
+   "ja": "山田貴洋",
+   "part": "bass",
+   "band": "ASIAN KUNG-FU GENERATION",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kiyoshi Ijichi",
+   "ja": "伊地知潔",
+   "part": "drums",
+   "band": "ASIAN KUNG-FU GENERATION",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "TK",
+   "ja": "TK (北嶋徹)",
+   "part": "guitar",
+   "band": "凛として時雨",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Pierre Nakano",
+   "ja": "ピエール中野",
+   "part": "drums",
+   "band": "凛として時雨",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akira Kuwahara",
+   "ja": "桑原彰",
+   "part": "guitar",
+   "band": "RADWIMPS",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yusuke Takeda",
+   "ja": "武田祐介",
+   "part": "bass",
+   "band": "RADWIMPS",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Toru",
+   "ja": "Toru (山下亨)",
+   "part": "guitar",
+   "band": "ONE OK ROCK",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ryota",
+   "ja": "Ryota (小濱良太)",
+   "part": "bass",
+   "band": "ONE OK ROCK",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tomoya",
+   "ja": "Tomoya (神吉智也)",
+   "part": "drums",
+   "band": "ONE OK ROCK",
+   "era": "2000s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kanami Tono",
+   "ja": "遠乃歌波",
+   "part": "guitar",
+   "band": "BAND-MAID",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akane Hirose",
+   "ja": "廣瀬茜",
+   "part": "drums",
+   "band": "BAND-MAID",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takayoshi Ohmura",
+   "ja": "大村孝佳",
+   "part": "guitar",
+   "band": "BABYMETAL 神バンド",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Leda",
+   "ja": "Leda",
+   "part": "guitar",
+   "band": "BABYMETAL 神バンド",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Boh",
+   "ja": "BOH",
+   "part": "bass",
+   "band": "BABYMETAL 神バンド",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hideki Aoyama",
+   "ja": "青山英樹",
+   "part": "drums",
+   "band": "BABYMETAL 神バンド",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ichika Nito",
+   "ja": "Ichika Nito",
+   "part": "guitar",
+   "band": "ソロ / ichika",
+   "era": "2010s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Daiki Tsuneta",
+   "ja": "常田大希",
+   "part": "guitar",
+   "band": "King Gnu / millennium parade",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Kazuki Arai",
+   "ja": "新井和輝",
+   "part": "bass",
+   "band": "King Gnu",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yu Seki",
+   "ja": "勢喜遊",
+   "part": "drums",
+   "band": "King Gnu",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Daisuke Ozasa",
+   "ja": "小笹大輔",
+   "part": "guitar",
+   "band": "Official髭男dism",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Makoto Narasaki",
+   "ja": "楢﨑誠",
+   "part": "bass",
+   "band": "Official髭男dism",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hiroto Wakai",
+   "ja": "若井滉斗",
+   "part": "guitar",
+   "band": "Mrs. GREEN APPLE",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ryoka Fujisawa",
+   "ja": "藤澤涼架",
+   "part": "keys",
+   "band": "Mrs. GREEN APPLE",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "n-buna",
+   "ja": "n-buna",
+   "part": "guitar",
+   "band": "ヨルシカ",
+   "era": "2010s",
+   "source": "famous band"
+  },
+  {
+   "name": "Ayase",
+   "ja": "Ayase",
+   "part": "keys",
+   "band": "YOASOBI",
+   "era": "2020s",
+   "source": "famous band"
+  },
+  {
+   "name": "Fujii Kaze",
+   "ja": "藤井風",
+   "part": "keys",
+   "band": "ソロ",
+   "era": "2020s",
+   "source": "famous artist"
+  }
+ ]
+}

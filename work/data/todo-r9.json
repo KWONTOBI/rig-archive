@@ -1,0 +1,90 @@
+{
+ "part": "guitar",
+ "country": "kr",
+ "artists": [
+  {
+   "name": "신대철 (시나위)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "김태원 (부활)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "하현우 (국카스텐)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "전규호 (국카스텐)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "오혁 (혁오)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "임현제 (혁오)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "이병우",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "함춘호",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "정원영",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "유희열",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "정재일",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "김한주 (실리카겔)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "김춘추 (실리카겔)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "윤성현 (쏜애플)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "김도형 (잔나비)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "이상면 (크라잉넛)",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "정성하",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "최우준",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "이현석",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "강수호",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  },
+  {
+   "name": "신석철",
+   "note": "native-script name given; romanize for name, Korean for ko"
+  }
+ ]
+}

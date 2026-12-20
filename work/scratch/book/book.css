@@ -1,0 +1,83 @@
+/* ===== book layout ===== */
+html,body{height:100%}
+html{overscroll-behavior:none;-webkit-text-size-adjust:100%}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:clip;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+.top{position:relative;z-index:10;flex:none;padding:max(8px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.top .wrap{max-width:none}
+.bar1{display:flex;align-items:center;gap:8px;min-height:44px}
+.logo{font-size:23px;white-space:nowrap;margin-right:auto;color:var(--cream)}
+.logo small{font:500 13px "IBM Plex Sans KR",sans-serif;color:#a99f90;margin-left:8px}
+.top form{flex:1 1 320px;max-width:560px;margin:0}
+#q{height:40px;font-size:16px;border-radius:9px;padding:0 12px}
+.go{height:40px;padding:0 16px;border-radius:9px}
+#sug{top:46px;max-height:min(60vh,440px);overflow:auto}
+.ib{flex:none;width:40px;height:40px;border-radius:10px;border:1px solid #4a423a;background:transparent;color:var(--cream);display:grid;place-items:center;padding:0}
+.ib svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ib[aria-pressed=true] svg{fill:currentColor}
+.ib[aria-pressed=true]{color:#ffb4a8;border-color:#ffb4a8}
+.ib:disabled{opacity:.35}
+#srch{display:none}
+.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:8px 0 10px;gap:6px;overscroll-behavior-x:contain}
+.chips::-webkit-scrollbar,.modes::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;white-space:nowrap;font-size:14px;padding:4px 12px;display:inline-flex;align-items:center;gap:4px}
+.top .modes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:8px 0 0}
+.modes button{flex:none;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.modes svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#book{position:relative;flex:1 1 auto;min-height:0;overflow:hidden;overflow:clip;touch-action:pan-y pinch-zoom;background:var(--bg)}
+.flow{position:absolute;top:0;left:0;margin:0;column-fill:auto;box-sizing:border-box}
+.flow .wrap{max-width:none}
+.flow h2,.flow h3,.flow h4{break-after:avoid}
+.flow .gc,.flow .mc,.flow .era,.flow .node,.flow .qb,.flow .al button,.flow .ye,.flow .cf,.flow .kor,.flow .lti,.flow .box li,.flow .ti,.flow .mbx,.flow .vsn,.flow .kb,.flow .mph,.flow .tm,.flow .msg,.flow .vbr,.flow .gr,.flow .mcg button,.flow .pgn,.flow .lst li,.flow .rel li,.flow .tpl li,.flow .mml li,.flow .cn,.flow .mrow,.flow .fl,.flow .legend,.flow .crd{break-inside:avoid}
+.flow .stage,.flow .box,.flow .price{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.flow img{max-height:calc(var(--bh) * .62)}
+.flow .mph img{max-height:min(440px,calc(var(--bh) * .55))}
+.flow .map{max-height:calc(var(--bh) - 24px);overflow-y:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:10px}
+.flow .cd{max-height:calc(var(--bh) - 24px);overflow-y:auto;overscroll-behavior:contain}
+.flow .sec{margin-top:28px}
+#all{display:none}
+body.all #all{display:block}
+body.all #view{display:none}
+.flow .browse{margin-top:8px;border-top:0;padding-top:0}
+#bkfx{position:absolute;inset:0;display:none;z-index:4;pointer-events:none;overflow:hidden}
+.bk-leaf{position:absolute;top:0;transform-style:preserve-3d;z-index:2}
+.bk-face{position:absolute;top:0;left:0;overflow:hidden;background:var(--bg);-webkit-backface-visibility:hidden;backface-visibility:hidden;z-index:1}
+.bk-leaf .bk-face{box-shadow:0 0 22px rgba(0,0,0,.28)}
+.bk-back{transform:rotateY(180deg)}
+.bk-paper{background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 90%,#000),var(--bg))}
+.bk-sh{position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(0,0,0,.06) 30%,rgba(0,0,0,0) 70%,rgba(0,0,0,.12))}
+.bk-sh.r{background:linear-gradient(270deg,rgba(0,0,0,.42),rgba(0,0,0,.06) 30%,rgba(0,0,0,0) 70%,rgba(0,0,0,.12))}
+.bk-cast{position:absolute;top:0;bottom:0;background:#000;opacity:0;z-index:0}
+.spread #book::after{content:'';position:absolute;top:0;bottom:0;left:50%;width:28px;margin-left:-14px;pointer-events:none;z-index:3;background:linear-gradient(90deg,transparent,rgba(0,0,0,.07) 45%,rgba(0,0,0,.12) 50%,rgba(0,0,0,.07) 55%,transparent)}
+#pbar{flex:none;display:flex;align-items:center;gap:10px;padding:5px max(12px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));border-top:1px solid var(--line);background:var(--bg)}
+#pbar button{width:44px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:20px;line-height:1;padding:0}
+#pbar button:disabled{opacity:.3;cursor:default}
+#ptrk{flex:1;height:4px;border-radius:2px;background:var(--line);position:relative;overflow:hidden}
+#pfill{position:absolute;left:0;top:0;bottom:0;background:var(--red);border-radius:2px;transition:width .25s}
+#pnum{font-size:13px;color:var(--mute);min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+#tabbar{display:none;flex:none;background:var(--stage);padding:0 max(2px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(2px,env(safe-area-inset-left));border-top:1px solid #2e2924}
+#ov{z-index:20}
+#dr{padding-top:max(20px,env(safe-area-inset-top));padding-bottom:max(40px,env(safe-area-inset-bottom))}
+@media(max-width:699px){
+ #srch{display:grid}
+ .bar1{flex-wrap:wrap}
+ .logo{font-size:21px}.logo small{display:none}
+ .top form{order:9;flex-basis:100%;max-width:none;display:none;margin:2px 0 4px}
+ .top.so form{display:flex}
+ #tabbar{display:flex}
+ #pbar{padding-bottom:5px}
+ #tabbar .modes{margin:0;width:100%;gap:0;flex-wrap:nowrap}
+ #tabbar .modes button{flex:1 1 0;flex-direction:column;justify-content:center;gap:3px;min-height:54px;padding:6px 1px 4px;border:0;border-radius:0;background:none;color:#a99f90;font-size:11px;font-weight:500;letter-spacing:-.02em}
+ #tabbar .modes button[aria-pressed=true]{color:var(--cream);background:none}
+ #tabbar .modes button[aria-pressed=true] svg{stroke:#ff7a6e}
+ #tabbar .modes svg{width:23px;height:23px}
+ #tabbar .modes small,#tabbar .modes .wd{display:none}
+}
+@media(min-width:700px){.modes .tb-only{display:none}}
+.saved-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:12px}
+.svi{display:flex;align-items:stretch;border:1px solid var(--line);background:var(--card);border-radius:12px;break-inside:avoid}
+.svi>button:first-child{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:0;background:none;padding:12px 14px;color:var(--ink);min-height:56px}
+.svi b{font-size:16px;line-height:1.3}.svi small{color:var(--mute);font-size:13px}
+.svi .rm{flex:none;width:44px;border:0;border-left:1px solid var(--line);background:none;color:var(--mute);font-size:18px}
+.abt p,.abt li{max-width:68ch}.abt ul{padding-left:20px}
+.crd{border-top:1px solid var(--line);padding:8px 0;font-size:14px}
+.crd b{display:block;font-weight:500}.crd small{color:var(--mute)}

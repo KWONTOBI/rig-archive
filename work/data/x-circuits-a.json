@@ -1,0 +1,2963 @@
+{
+  "families": [
+    {
+      "id": "bassman-to-marshall",
+      "title": "Bassman에서 Marshall로",
+      "group": "amp",
+      "blurb": "Fender Bassman 5F6-A 회로가 런던에서 JTM45로 옮겨 가며 영국식 하이게인 앰프의 출발점이 되었다. 이 회로는 100와트 Super Lead(Plexi), 마스터 볼륨 2203, JCM800으로 이어졌고, 오늘날 부티크 앰프들도 그 계보를 다시 쓰고 있다.",
+      "nodes": [
+        {
+          "id": "fender-5f6a",
+          "name": "Fender Bassman 5F6-A",
+          "y": 1958,
+          "co": "fender",
+          "coName": null,
+          "by": [],
+          "t": "4×10 트위드 콤보 회로로, 트레블·미들·베이스 3밴드 톤 스택과 long-tailed pair 위상 반전단을 갖췄다. 5F6-A에서는 정류관이 GZ34로 바뀌었고 Presence 회로가 고쳐졌다.",
+          "match": [
+            "Fender Bassman"
+          ],
+          "sources": [
+            {
+              "title": "Fender Bassman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fender_Bassman"
+            }
+          ]
+        },
+        {
+          "id": "marshall-jtm45",
+          "name": "Marshall JTM45",
+          "y": 1962,
+          "co": "marshall",
+          "coName": null,
+          "by": [
+            "Dudley Craven",
+            "Ken Bran",
+            "Jim Marshall"
+          ],
+          "t": "5F6-A와 거의 같은 회로에 첫 프리앰프 관을 ECC83으로 바꾸고 4×12 밀폐형 캐비닛과 Celestion 스피커를 붙였다. 출력관은 5881에서 1964년 KT66으로, 1966년 EL34로 바뀌었다. (출시를 1963년으로 적는 자료도 있음)",
+          "match": [
+            "JTM45"
+          ],
+          "sources": [
+            {
+              "title": "Marshall JTM45 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+            },
+            {
+              "title": "Marshall Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_Amplification"
+            }
+          ]
+        },
+        {
+          "id": "marshall-1962-bluesbreaker",
+          "name": "Marshall 1962 Bluesbreaker",
+          "y": 1965,
+          "approx": true,
+          "co": "marshall",
+          "coName": null,
+          "by": [],
+          "t": "JTM45 섀시를 2×12 콤보에 넣은 모델로, 1964년 말~1965년 초 4×10·2×12 콤보와 함께 나왔다. 'Bluesbreaker'라는 별명은 John Mayall's Bluesbreakers 시절 Eric Clapton이 쓴 데서, '1962'는 Rose-Morris 카탈로그 번호에서 왔다.",
+          "match": [
+            "Bluesbreaker"
+          ],
+          "sources": [
+            {
+              "title": "Marshall JTM45 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+            },
+            {
+              "title": "Marshall Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_Amplification"
+            }
+          ]
+        },
+        {
+          "id": "marshall-jtm45-100",
+          "name": "Marshall JTM45/100",
+          "y": 1965,
+          "co": "marshall",
+          "coName": null,
+          "by": [],
+          "t": "Pete Townshend 등이 JTM45가 충분히 크지 않다고 하자 만든 100와트 판이다. 처음 쓴 변압기 두 개 구성은 1년이 안 되어 Drake 100와트 출력 트랜스로 바뀌었다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Marshall 1959 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+            }
+          ]
+        },
+        {
+          "id": "marshall-1959",
+          "name": "Marshall 1959 Super Lead (Plexi)",
+          "y": 1966,
+          "co": "marshall",
+          "coName": null,
+          "by": [],
+          "t": "유통사 Rose-Morris가 '1959' 번호를 붙인 100와트 헤드로, 곧 EL34 출력관을 쓰면서 더 크고 거친 소리를 냈다. 1968년 split-cathode 프리앰프가 들어갔고 1969년부터 전면 패널이 Plexiglas에서 알루미늄으로 바뀌었다.",
+          "match": [
+            "Marshall Super Lead"
+          ],
+          "sources": [
+            {
+              "title": "Marshall 1959 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+            },
+            {
+              "title": "Marshall Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_Amplification"
+            }
+          ]
+        },
+        {
+          "id": "marshall-jmp-2203",
+          "name": "Marshall JMP 2203 Master Volume",
+          "y": 1975,
+          "co": "marshall",
+          "coName": null,
+          "by": [],
+          "t": "1975년 말 나온 'Master Volume' 시리즈의 100와트 모델. 1970년대 기술자들이 Super Lead에 달던 마스터 볼륨 개조를 공장 설계로 들여와, 작은 음량에서도 오버드라이브를 얻게 했다.",
+          "match": [
+            "JMP 2203"
+          ],
+          "sources": [
+            {
+              "title": "Marshall Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_Amplification"
+            },
+            {
+              "title": "Marshall 1959 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+            }
+          ]
+        },
+        {
+          "id": "marshall-jcm800",
+          "name": "Marshall JCM800 (2203)",
+          "y": 1981,
+          "co": "marshall",
+          "coName": null,
+          "by": [],
+          "t": "1981년 2203을 새 패널과 상자에 담아 JCM800 시리즈로 내놓았고 내부 회로는 그대로였다. 뒤이어 채널 전환·이펙트 루프를 갖춘 2205·2210이 나왔으며, Premier Guitar는 이 시리즈가 하이게인 앰프 시장의 문을 열었다고 평한다.",
+          "match": [
+            "JCM800"
+          ],
+          "sources": [
+            {
+              "title": "Marshall JCM800 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JCM800"
+            },
+            {
+              "title": "The History of High-Gain Amps - Premier Guitar",
+              "url": "https://www.premierguitar.com/features/gear-features/history-of-high-gain-amps"
+            }
+          ]
+        },
+        {
+          "id": "marshall-jcm900",
+          "name": "Marshall JCM900",
+          "y": 1990,
+          "co": "marshall",
+          "coName": null,
+          "by": [],
+          "t": "1990년 JCM800을 대신한 후속 시리즈로, 더 많은 게인을 내도록 설계되었다.",
+          "match": [
+            "JCM900"
+          ],
+          "sources": [
+            {
+              "title": "Marshall JCM800 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JCM800"
+            }
+          ]
+        },
+        {
+          "id": "marshall-jtm45-reissue",
+          "name": "Marshall JTM45 재발매",
+          "y": 1989,
+          "co": "marshall",
+          "coName": null,
+          "by": [],
+          "t": "1989년 JTM45 Lead를 'JTM45'라는 공식 모델명으로 재발매했다. 인쇄회로기판과 6L6 출력관을 썼고, 2014년에는 핸드와이어드 2245THW가 나왔다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Marshall JTM45 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+            }
+          ]
+        },
+        {
+          "id": "marshall-1959hw",
+          "name": "Marshall 1959HW",
+          "y": 2005,
+          "co": "marshall",
+          "coName": null,
+          "by": [],
+          "t": "1967~1969년형을 바탕으로 한 핸드와이어드 재발매. 그 전에도 1959S(1988), 1959X, 1959SLP 같은 재발매가 있었다.",
+          "match": [
+            "1959HW"
+          ],
+          "sources": [
+            {
+              "title": "Marshall 1959 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+            }
+          ]
+        },
+        {
+          "id": "fender-59-bassman-reissue",
+          "name": "Fender '59 Bassman 재발매 (LTD)",
+          "y": 1990,
+          "co": "fender",
+          "coName": null,
+          "by": [],
+          "t": "1990년 5F6-A를 기타 앰프로 재발매했다. 처음에는 Corona 공장에서 솔리드스테이트 정류로 만들었고, 2004년부터는 Ensenada에서 5AR4 정류관을 쓴 '59 Bassman LTD로 이어졌다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Fender Bassman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fender_Bassman"
+            }
+          ]
+        },
+        {
+          "id": "friedman-be-100",
+          "name": "Friedman BE-100 (Brown Eye)",
+          "y": 2010,
+          "approx": true,
+          "co": "friedman",
+          "coName": null,
+          "by": [
+            "Dave Friedman"
+          ],
+          "t": "1968년형 50와트 'Plexi' Super Lead 회로를 복제하는 것에서 출발해 게인을 높인 헤드. 회사는 2008년 Marsha Amps로 시작했다가 Marshall의 경고장을 받고 이름을 바꿨다.",
+          "match": [
+            "Brown Eye",
+            "Friedman Marsha"
+          ],
+          "sources": [
+            {
+              "title": "Friedman Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Friedman_Amplification"
+            },
+            {
+              "title": "Rack Systems Brown Eye and Naked Amplifier Reviews - Premier Guitar",
+              "url": "https://www.premierguitar.com/gear/rack-systems-brown-eye-and-naked-amplifier-reviews"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "fender-5f6a",
+          "to": "marshall-jtm45",
+          "rel": "derived",
+          "y": 1962,
+          "t": "Jim Marshall 가게의 Ken Bran과 Dudley Craven이 5F6-A 회로를 거의 그대로 바탕으로 JTM45를 만들었다. 첫 프리앰프 관, 스피커·캐비닛, 결선 위상이 달랐다.",
+          "sources": [
+            {
+              "title": "Marshall JTM45 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+            },
+            {
+              "title": "Fender Bassman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fender_Bassman"
+            }
+          ]
+        },
+        {
+          "from": "marshall-jtm45",
+          "to": "marshall-1962-bluesbreaker",
+          "rel": "variant",
+          "y": 1965,
+          "t": "JTM45 섀시를 그대로 콤보 캐비닛에 넣었다. 처음엔 'JTM45 MK IV', 1966년 2차분부터 'JTM50 MK IV'로 표기했다.",
+          "sources": [
+            {
+              "title": "Marshall JTM45 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+            }
+          ]
+        },
+        {
+          "from": "marshall-jtm45",
+          "to": "marshall-jtm45-100",
+          "rel": "variant",
+          "y": 1965,
+          "t": "더 큰 음량을 원한 Pete Townshend의 요구로 100와트판을 만들었다. 초기 제품은 JTM45 전면 패널을 썼다.",
+          "sources": [
+            {
+              "title": "Marshall 1959 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+            },
+            {
+              "title": "Marshall JTM45 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+            }
+          ]
+        },
+        {
+          "from": "marshall-jtm45-100",
+          "to": "marshall-1959",
+          "rel": "variant",
+          "y": 1966,
+          "t": "JTM45/100이 1966년 모델 번호 1959의 Super Lead로 정리되어 Marshall의 주력 헤드가 되었다.",
+          "sources": [
+            {
+              "title": "Marshall 1959 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+            },
+            {
+              "title": "Marshall JTM45 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+            }
+          ]
+        },
+        {
+          "from": "marshall-1959",
+          "to": "marshall-jmp-2203",
+          "rel": "variant",
+          "y": 1975,
+          "t": "아주 큰 음량에서만 포화되던 Super Lead 대신, 기술자들의 마스터 볼륨 개조를 공장 설계로 옮겨 2203을 내놓았다.",
+          "sources": [
+            {
+              "title": "Marshall 1959 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+            },
+            {
+              "title": "Marshall Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_Amplification"
+            }
+          ]
+        },
+        {
+          "from": "marshall-jmp-2203",
+          "to": "marshall-jcm800",
+          "rel": "variant",
+          "y": 1981,
+          "t": "Rose-Morris 유통 계약이 끝난 뒤 2203·2204를 새 패널과 상자에 담아 JCM800으로 바꿔 냈다. 회로는 바꾸지 않았다.",
+          "sources": [
+            {
+              "title": "Marshall JCM800 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JCM800"
+            }
+          ]
+        },
+        {
+          "from": "marshall-jcm800",
+          "to": "marshall-jcm900",
+          "rel": "variant",
+          "y": 1990,
+          "t": "JCM800을 단종하고 게인을 늘린 JCM900으로 대체했다.",
+          "sources": [
+            {
+              "title": "Marshall JCM800 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JCM800"
+            }
+          ]
+        },
+        {
+          "from": "marshall-jtm45",
+          "to": "marshall-jtm45-reissue",
+          "rel": "reissue",
+          "y": 1989,
+          "t": "JTM45 Lead를 PCB와 6L6 관으로 재발매했다.",
+          "sources": [
+            {
+              "title": "Marshall JTM45 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+            }
+          ]
+        },
+        {
+          "from": "marshall-1959",
+          "to": "marshall-1959hw",
+          "rel": "reissue",
+          "y": 2005,
+          "t": "1967~1969년형 Super Lead를 손 배선으로 다시 만들었다.",
+          "sources": [
+            {
+              "title": "Marshall 1959 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+            }
+          ]
+        },
+        {
+          "from": "fender-5f6a",
+          "to": "fender-59-bassman-reissue",
+          "rel": "reissue",
+          "y": 1990,
+          "t": "Fender가 5F6-A를 기타 앰프로 재발매했다.",
+          "sources": [
+            {
+              "title": "Fender Bassman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fender_Bassman"
+            }
+          ]
+        },
+        {
+          "from": "marshall-1959",
+          "to": "friedman-be-100",
+          "rel": "derived",
+          "y": 2010,
+          "t": "Dave Friedman이 1968년형 50와트 Plexi Super Lead 회로를 복제하도록 설계하고, 입력단을 더 뜨겁게 다듬었다. Premier Guitar는 '개조한 60년대 말 Plexi로 착각할 만하다'고 평했다.",
+          "sources": [
+            {
+              "title": "Friedman Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Friedman_Amplification"
+            },
+            {
+              "title": "Rack Systems Brown Eye and Naked Amplifier Reviews - Premier Guitar",
+              "url": "https://www.premierguitar.com/gear/rack-systems-brown-eye-and-naked-amplifier-reviews"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marshall JTM45 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marshall_JTM45"
+        },
+        {
+          "title": "Marshall 1959 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marshall_1959"
+        },
+        {
+          "title": "Marshall Amplification - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marshall_Amplification"
+        },
+        {
+          "title": "Fender Bassman - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fender_Bassman"
+        }
+      ]
+    },
+    {
+      "id": "princeton-to-mesa-mark",
+      "title": "Princeton에서 Mesa Mark 시리즈와 하이게인 앰프로",
+      "group": "amp",
+      "blurb": "Randall Smith가 작은 Fender Princeton을 개조하며 만든 캐스케이딩 게인 구조는 Mesa/Boogie Mark 시리즈로 50년 가까이 이어졌다. 그 Mark II를 따라 만들던 Michael Soldano가 SLO-100을 내놓았고, 다시 SLO-100을 바탕으로 Peavey 5150이 나와 1980~90년대 하이게인 앰프의 한 줄기가 되었다.",
+      "nodes": [
+        {
+          "id": "fender-princeton",
+          "name": "Fender Princeton",
+          "y": 1946,
+          "co": "fender",
+          "coName": null,
+          "by": [],
+          "t": "1946년부터 1979년까지 나온 Fender의 소형 연습용 앰프. 1964년 Princeton Reverb가 함께 나왔다.",
+          "match": [
+            "Fender Princeton"
+          ],
+          "sources": [
+            {
+              "title": "Fender Princeton - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fender_Princeton"
+            }
+          ]
+        },
+        {
+          "id": "mesa-mark-i",
+          "name": "Mesa/Boogie Mark I (Boogie)",
+          "y": 1972,
+          "co": "mesa",
+          "coName": null,
+          "by": [
+            "Randall Smith"
+          ],
+          "t": "Princeton의 프리앰프를 바꾸고 Bassman 트랜스를 넣어 60와트를 내게 한 개조판에서 출발했다. Smith가 Lee Michaels의 프리앰프를 만들며 고안한 캐스케이딩 게인 단이 핵심이며, Mark II가 나온 뒤 Mark I으로 불렸다.",
+          "match": [
+            "Boogie Mark I"
+          ],
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            },
+            {
+              "title": "Mesa/Boogie - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie"
+            }
+          ]
+        },
+        {
+          "id": "mesa-mark-ii",
+          "name": "Mesa/Boogie Mark II",
+          "y": 1978,
+          "co": "mesa",
+          "coName": null,
+          "by": [
+            "Randall Smith"
+          ],
+          "t": "Rhythm·Lead 모드를 풋스위치로 바꿀 수 있게 했다(나중에 IIA로 불림). 1980년 Mark IIB는 진공관 버퍼 이펙트 루프를 처음 단 기타 앰프로 꼽힌다.",
+          "match": [
+            "Boogie Mark II",
+            "Mark IIB"
+          ],
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            },
+            {
+              "title": "Mesa/Boogie Mark IIB Combo Amp - Premier Guitar",
+              "url": "https://www.premierguitar.com/mesa-boogie-mark-iib-combo-amp"
+            }
+          ]
+        },
+        {
+          "id": "mesa-mark-iic-plus",
+          "name": "Mesa/Boogie Mark IIC+",
+          "y": 1983,
+          "co": "mesa",
+          "coName": null,
+          "by": [
+            "Randall Smith"
+          ],
+          "t": "리드 채널을 더 예민하게 고친 Mark II의 마지막 개정판으로 3,000대 미만이 만들어졌다. Metallica가 공장에서 사 간 앰프로 알려져 있다. (생산을 1984년 1월~1985년 3월로 적는 자료도 있음)",
+          "match": [
+            "Mark IIC+"
+          ],
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            },
+            {
+              "title": "Mesa/Boogie - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie"
+            },
+            {
+              "title": "The History of High-Gain Amps - Premier Guitar",
+              "url": "https://www.premierguitar.com/features/gear-features/history-of-high-gain-amps"
+            }
+          ]
+        },
+        {
+          "id": "mesa-mark-iii",
+          "name": "Mesa/Boogie Mark III",
+          "y": 1985,
+          "co": "mesa",
+          "coName": null,
+          "by": [
+            "Randall Smith"
+          ],
+          "t": "Mark II 계열을 대신해 세 번째 'crunch' 모드를 더한 3채널 구성. (단종을 1997년으로 적는 자료와 1999년으로 적는 자료가 있음)",
+          "match": [
+            "Boogie Mark III"
+          ],
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            },
+            {
+              "title": "Mesa/Boogie Mark IIB Combo Amp - Premier Guitar",
+              "url": "https://www.premierguitar.com/mesa-boogie-mark-iib-combo-amp"
+            }
+          ]
+        },
+        {
+          "id": "mesa-mark-iv",
+          "name": "Mesa/Boogie Mark IV",
+          "y": 1990,
+          "co": "mesa",
+          "coName": null,
+          "by": [
+            "Randall Smith"
+          ],
+          "t": "세 채널을 독립적으로 조절하게 만든 모델로, 2008년까지 생산되었다.",
+          "match": [
+            "Boogie Mark IV"
+          ],
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            },
+            {
+              "title": "Mesa/Boogie Mark IIB Combo Amp - Premier Guitar",
+              "url": "https://www.premierguitar.com/mesa-boogie-mark-iib-combo-amp"
+            }
+          ]
+        },
+        {
+          "id": "mesa-mark-v",
+          "name": "Mesa/Boogie Mark V",
+          "y": 2009,
+          "co": "mesa",
+          "coName": null,
+          "by": [
+            "Randall Smith"
+          ],
+          "t": "회사 40주년에 맞춰 Mark I, IIC+, IV 등의 특징을 한 대에 모은 3채널 앰프. 2014년 Mark Five:25, 2015년 Mark Five:35가 뒤따랐다.",
+          "match": [
+            "Boogie Mark V"
+          ],
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            },
+            {
+              "title": "Mesa/Boogie Mark IIB Combo Amp - Premier Guitar",
+              "url": "https://www.premierguitar.com/mesa-boogie-mark-iib-combo-amp"
+            }
+          ]
+        },
+        {
+          "id": "mesa-jp-2c",
+          "name": "Mesa/Boogie JP-2C",
+          "y": 2016,
+          "co": "mesa",
+          "coName": null,
+          "by": [
+            "John Petrucci"
+          ],
+          "t": "Dream Theater의 John Petrucci와 함께 설계한 Mark IIC+ 되살림 모델로, 3채널 100와트 헤드다.",
+          "match": [
+            "JP-2C"
+          ],
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            }
+          ]
+        },
+        {
+          "id": "mesa-mark-vii",
+          "name": "Mesa/Boogie Mark VII",
+          "y": 2023,
+          "co": "mesa",
+          "coName": null,
+          "by": [],
+          "t": "2023년 3월 발표. Mark V의 일곱 모드에 Mark IIB 모드와 새 하이게인 모드를 더해 아홉 모드가 되었고, Mark VI는 시제품 단계에서 건너뛰었다.",
+          "match": [
+            "Boogie Mark VII"
+          ],
+          "sources": [
+            {
+              "title": "Mesa/Boogie unveils the Mark VII - Guitar World",
+              "url": "https://www.guitarworld.com/news/mesa-boogie-mark-vii"
+            },
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            }
+          ]
+        },
+        {
+          "id": "soldano-slo-100",
+          "name": "Soldano SLO-100",
+          "y": 1987,
+          "co": "soldano",
+          "coName": null,
+          "by": [
+            "Michael Soldano"
+          ],
+          "t": "1987년 NAMM에서 공개된 Super Lead Overdrive 100. Overdrive 채널은 Mark II와 비슷한 캐스케이딩 게인 프리앰프 구조이며, 부티크 앰프 시장을 여는 데 기여했다.",
+          "match": [
+            "SLO-100",
+            "Synergy Soldano SLO"
+          ],
+          "sources": [
+            {
+              "title": "Soldano SLO-100 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soldano_SLO-100"
+            },
+            {
+              "title": "Soldano Custom Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soldano_Custom_Amplification"
+            }
+          ]
+        },
+        {
+          "id": "peavey-5150",
+          "name": "Peavey 5150",
+          "y": 1992,
+          "co": "peavey",
+          "coName": null,
+          "by": [
+            "James Brown",
+            "Eddie Van Halen"
+          ],
+          "t": "Eddie Van Halen의 시그니처 앰프로 1990년 설계를 시작했고, Peavey의 James Brown이 주 설계자였다. 이후 5150 II가 나왔다. (출시를 1991년으로 적는 자료도 있음)",
+          "match": [
+            "Peavey 5150"
+          ],
+          "sources": [
+            {
+              "title": "Peavey 5150 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peavey_5150"
+            },
+            {
+              "title": "In praise of: EVH 5150 III head - MusicRadar",
+              "url": "https://www.musicradar.com/news/guitars/in-praise-of-evh-5150-iii-head-542385"
+            }
+          ]
+        },
+        {
+          "id": "peavey-6505",
+          "name": "Peavey 6505 / 6505+",
+          "y": 2005,
+          "approx": true,
+          "co": "peavey",
+          "coName": null,
+          "by": [],
+          "t": "2004년 Van Halen이 Peavey를 떠나며 5150 이름을 가져가자, Peavey는 같은 앰프를 회사 40주년(1965~2005)을 기념해 6505로 이름을 바꿨다. 6505+는 5150 II에 해당한다.",
+          "match": [
+            "Peavey 6505"
+          ],
+          "sources": [
+            {
+              "title": "Peavey 5150 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peavey_5150"
+            },
+            {
+              "title": "In praise of: EVH 5150 III head - MusicRadar",
+              "url": "https://www.musicradar.com/news/guitars/in-praise-of-evh-5150-iii-head-542385"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "fender-princeton",
+          "to": "mesa-mark-i",
+          "rel": "derived",
+          "y": 1972,
+          "t": "Randall Smith가 Princeton을 크게 개조해 프리앰프를 바꾸고 Bassman 트랜스를 넣은 것이 첫 Boogie가 되었다. Santana가 '정말 부기(boogie)한다'고 한 말에서 이름이 나왔다.",
+          "sources": [
+            {
+              "title": "Fender Princeton - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fender_Princeton"
+            },
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            }
+          ]
+        },
+        {
+          "from": "mesa-mark-i",
+          "to": "mesa-mark-ii",
+          "rel": "variant",
+          "y": 1978,
+          "t": "채널 전환 기능을 더한 Mark II가 나오면서 원래 Boogie는 Mark I이 되었다.",
+          "sources": [
+            {
+              "title": "Mesa/Boogie - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie"
+            }
+          ]
+        },
+        {
+          "from": "mesa-mark-ii",
+          "to": "mesa-mark-iic-plus",
+          "rel": "variant",
+          "y": 1983,
+          "t": "IIB·IIC를 거쳐 리드 채널을 다시 손본 IIC+가 나왔다.",
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark IIB Combo Amp - Premier Guitar",
+              "url": "https://www.premierguitar.com/mesa-boogie-mark-iib-combo-amp"
+            },
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            }
+          ]
+        },
+        {
+          "from": "mesa-mark-iic-plus",
+          "to": "mesa-mark-iii",
+          "rel": "variant",
+          "y": 1985,
+          "t": "1985년 Mark II 계열 생산이 끝나고 3채널 Mark III가 뒤를 이었다.",
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark IIB Combo Amp - Premier Guitar",
+              "url": "https://www.premierguitar.com/mesa-boogie-mark-iib-combo-amp"
+            }
+          ]
+        },
+        {
+          "from": "mesa-mark-iii",
+          "to": "mesa-mark-iv",
+          "rel": "variant",
+          "y": 1990,
+          "t": "Mark III의 세 모드를 독립된 세 채널로 나눴다.",
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            }
+          ]
+        },
+        {
+          "from": "mesa-mark-iv",
+          "to": "mesa-mark-v",
+          "rel": "variant",
+          "y": 2009,
+          "t": "Mark I, IIC+, IV의 특징을 한 대에 모았다.",
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark IIB Combo Amp - Premier Guitar",
+              "url": "https://www.premierguitar.com/mesa-boogie-mark-iib-combo-amp"
+            }
+          ]
+        },
+        {
+          "from": "mesa-mark-iic-plus",
+          "to": "mesa-jp-2c",
+          "rel": "variant",
+          "y": 2016,
+          "t": "IIC+ 회로를 3채널 100와트 헤드로 되살렸다.",
+          "sources": [
+            {
+              "title": "Mesa/Boogie Mark Series - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+            }
+          ]
+        },
+        {
+          "from": "mesa-mark-v",
+          "to": "mesa-mark-vii",
+          "rel": "variant",
+          "y": 2023,
+          "t": "Mark V의 모드에 Mark IIB와 새 하이게인 모드를 더한 후속작.",
+          "sources": [
+            {
+              "title": "Mesa/Boogie unveils the Mark VII - Guitar World",
+              "url": "https://www.guitarworld.com/news/mesa-boogie-mark-vii"
+            }
+          ]
+        },
+        {
+          "from": "mesa-mark-ii",
+          "to": "soldano-slo-100",
+          "rel": "inspired",
+          "y": 1987,
+          "t": "Michael Soldano는 1980년대 초 Mark II를 직접 복제해 본 경험이 있고, SLO-100의 Overdrive 채널은 그와 비슷한 캐스케이딩 게인 구조를 쓴다. Soldano는 그 전에 Marshall 개조도 많이 했다.",
+          "sources": [
+            {
+              "title": "Soldano SLO-100 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soldano_SLO-100"
+            },
+            {
+              "title": "Soldano Custom Amplification - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soldano_Custom_Amplification"
+            },
+            {
+              "title": "The History of High-Gain Amps - Premier Guitar",
+              "url": "https://www.premierguitar.com/features/gear-features/history-of-high-gain-amps"
+            }
+          ]
+        },
+        {
+          "from": "soldano-slo-100",
+          "to": "peavey-5150",
+          "rel": "derived",
+          "y": 1992,
+          "t": "Van Halen이 당시 쓰던 SLO-100을 바탕으로 Peavey가 5150을 만들었다.",
+          "sources": [
+            {
+              "title": "Peavey 5150 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peavey_5150"
+            },
+            {
+              "title": "Soldano SLO-100 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Soldano_SLO-100"
+            }
+          ]
+        },
+        {
+          "from": "peavey-5150",
+          "to": "peavey-6505",
+          "rel": "variant",
+          "y": 2005,
+          "t": "같은 앰프를 이름만 바꿔 계속 생산했다.",
+          "sources": [
+            {
+              "title": "Peavey 5150 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Peavey_5150"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mesa/Boogie Mark Series - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_Series"
+        },
+        {
+          "title": "The History of High-Gain Amps - Premier Guitar",
+          "url": "https://www.premierguitar.com/features/gear-features/history-of-high-gain-amps"
+        },
+        {
+          "title": "Soldano SLO-100 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Soldano_SLO-100"
+        },
+        {
+          "title": "Peavey 5150 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peavey_5150"
+        }
+      ]
+    },
+    {
+      "id": "vox-ac30",
+      "title": "Vox AC30과 Top Boost",
+      "group": "amp",
+      "blurb": "Dick Denney가 설계한 AC15에서 출발한 AC30은 EL84 네 개를 쓰는 영국식 30와트 콤보의 기준이 되었다. 1961년 공장 개조로 시작한 Top Boost 회로는 Fender Bassman 톤 스택을 응용한 것이었고, 이후 AC30은 여러 차례 재발매되었으며 Matchless 같은 부티크 앰프의 출발점이 되었다.",
+      "nodes": [
+        {
+          "id": "fender-5f6",
+          "name": "Fender Bassman 5F6 (트위드 톤 스택)",
+          "y": 1957,
+          "co": "fender",
+          "coName": null,
+          "by": [],
+          "t": "1957년 7월 나온 5F6 Bassman은 트레블·미들·베이스를 따로 조절하는 3노브 톤 스택을 갖췄다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Fender Bassman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fender_Bassman"
+            }
+          ]
+        },
+        {
+          "id": "vox-ac15",
+          "name": "Vox AC15",
+          "y": 1958,
+          "co": "vox",
+          "coName": null,
+          "by": [
+            "Dick Denney"
+          ],
+          "t": "Tom Jennings의 JMI가 낸 첫 기타 앰프로, EL84 출력관을 썼다.",
+          "match": [
+            "Vox AC15"
+          ],
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "id": "vox-ac30",
+          "name": "Vox AC30",
+          "y": 1959,
+          "co": "vox",
+          "coName": null,
+          "by": [
+            "Dick Denney"
+          ],
+          "t": "AC15의 뒤를 이은 30와트 모델로, 첫 판은 EL34를 쓴 1×12 콤보였다. 이후 캐소드 바이어스 EL84 네 개 푸시풀 구성이 되었는데, 흔히 A급으로 알려졌지만 실제로는 AB급이다.",
+          "match": [
+            "Vox AC30"
+          ],
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "id": "vox-ac30-6",
+          "name": "Vox AC30/6 (2×12)",
+          "y": 1960,
+          "co": "vox",
+          "coName": null,
+          "by": [],
+          "t": "1960년 회로도가 그려진 2×12 콤보로 그해 가을 나왔다. 같은 해 8월 Celestion T.530 스피커가 정해졌으며, AC30은 흔히 Celestion 'Alnico Blue'와 함께 거론된다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "id": "vox-ac30-top-boost",
+          "name": "Vox AC30 Top Boost",
+          "y": 1961,
+          "co": "vox",
+          "coName": null,
+          "by": [],
+          "t": "더 밝은 소리를 원하는 기존 AC30 사용자를 위한 공장 개조로 1961년 시작해, 1963년 AC30/6의 기본 사양이 되었다. 미들 조절을 뺀 트레블·베이스 톤 회로다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "id": "vox-ac30cc",
+          "name": "Vox AC30CC (Custom Classic)",
+          "y": 2004,
+          "co": "vox",
+          "coName": null,
+          "by": [],
+          "t": "1992년 말 Vox를 인수한 Korg가 2004년 TBX 라인을 끝내고 내놓은 중국 생산 보급형 AC30.",
+          "match": [
+            "AC30CC"
+          ],
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "id": "vox-ac30-handwired",
+          "name": "Vox Handwired AC30",
+          "y": 2004,
+          "co": "vox",
+          "coName": null,
+          "by": [],
+          "t": "TBX 단종 뒤 보급형과 함께 나온 한정판 고급 핸드와이어드 AC30. 2025년에도 AC30 Hand-Wired가 나왔다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "id": "vox-ac30-custom",
+          "name": "Vox AC30 Custom 시리즈",
+          "y": 2010,
+          "co": "vox",
+          "coName": null,
+          "by": [],
+          "t": "Custom Classic을 고친 후속 시리즈.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "id": "matchless-dc-30",
+          "name": "Matchless DC-30",
+          "y": 1991,
+          "approx": true,
+          "co": "matchless",
+          "coName": null,
+          "by": [
+            "Mark Sampson",
+            "Rick Perrotta"
+          ],
+          "t": "1989년 Mark Sampson과 Rick Perrotta가 세운 Matchless의 초기 C-30 시리즈 모델로, 1991년 Guitar Player 앰프 비교에 나왔다. 튼튼한 핸드와이어드 구조에 AC30풍 소리와 현대적 기능을 더하는 것이 목표였다.",
+          "match": [
+            "Matchless DC-30"
+          ],
+          "sources": [
+            {
+              "title": "Matchless Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Matchless_Amplifiers"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "vox-ac15",
+          "to": "vox-ac30",
+          "rel": "variant",
+          "y": 1959,
+          "t": "Dick Denney가 AC15를 키워 30와트 AC30을 만들었다.",
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "from": "vox-ac30",
+          "to": "vox-ac30-6",
+          "rel": "variant",
+          "y": 1960,
+          "t": "2×12 구성의 AC30/4·AC30/6이 1960년 봄과 가을에 나왔다.",
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "from": "vox-ac30-6",
+          "to": "vox-ac30-top-boost",
+          "rel": "variant",
+          "y": 1961,
+          "t": "공장 개조로 시작한 Top Boost가 1963년 AC30/6에 기본으로 들어갔다.",
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "from": "fender-5f6",
+          "to": "vox-ac30-top-boost",
+          "rel": "inspired",
+          "y": 1961,
+          "t": "Top Boost 회로는 Fender Bassman 톤 스택을 응용해 미들 조절을 뺀 것이다.",
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "from": "vox-ac30-top-boost",
+          "to": "vox-ac30cc",
+          "rel": "reissue",
+          "y": 2004,
+          "t": "Korg 시절 Top Boost형 AC30을 보급형으로 다시 만들었다.",
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "from": "vox-ac30-top-boost",
+          "to": "vox-ac30-handwired",
+          "rel": "reissue",
+          "y": 2004,
+          "t": "AC30을 손 배선 한정판으로 다시 만들었다.",
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "from": "vox-ac30cc",
+          "to": "vox-ac30-custom",
+          "rel": "variant",
+          "y": 2010,
+          "t": "Custom Classic을 개정한 Custom 시리즈로 이어졌다.",
+          "sources": [
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        },
+        {
+          "from": "vox-ac30",
+          "to": "matchless-dc-30",
+          "rel": "inspired",
+          "y": 1991,
+          "t": "Mark Sampson은 '원래의 Vox AC30이 내 영감이었다'고 말했고, Matchless는 더 튼튼한 Vox식 앰프를 만들려고 세운 회사였다.",
+          "sources": [
+            {
+              "title": "Bad Cat's Mark Sampson and John Thompson interview - Guitar World",
+              "url": "https://www.guitarworld.com/gear/amps/bad-cat-mark-sampson-john-thompson-era-30-interview"
+            },
+            {
+              "title": "Matchless Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Matchless_Amplifiers"
+            },
+            {
+              "title": "Vox AC30 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vox AC30 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vox_AC30"
+        },
+        {
+          "title": "Matchless Amplifiers - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Matchless_Amplifiers"
+        },
+        {
+          "title": "Bad Cat's Mark Sampson and John Thompson interview - Guitar World",
+          "url": "https://www.guitarworld.com/gear/amps/bad-cat-mark-sampson-john-thompson-era-30-interview"
+        }
+      ]
+    },
+    {
+      "id": "dumble-ods",
+      "title": "Dumble Overdrive Special과 'D-스타일' 앰프",
+      "group": "amp",
+      "blurb": "Howard Alexander Dumble이 1972년 만든 Overdrive Special은 Fender식 회로 위에 캐스케이딩 게인 단을 얹은 주문 제작 앰프다. 적은 수량과 비싼 중고가 탓에 1990년대 말부터 이를 바탕으로 한 앰프와 페달이 여럿 나왔다.",
+      "nodes": [
+        {
+          "id": "fender-6g6a",
+          "name": "Fender Bassman 6G6-A (piggyback)",
+          "y": 1961,
+          "co": "fender",
+          "coName": null,
+          "by": [],
+          "t": "1960년 말 나온 피기백 구조 6G6 Bassman의 1961년 초 개정판으로, 정류를 솔리드스테이트로 바꾸고 12인치 스피커 두 개를 썼다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Fender Bassman - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fender_Bassman"
+            }
+          ]
+        },
+        {
+          "id": "dumble-explosion",
+          "name": "Dumble Explosion",
+          "y": 1969,
+          "co": "dumble",
+          "coName": null,
+          "by": [
+            "Howard Alexander Dumble"
+          ],
+          "t": "Dumble이 1969년 캘리포니아 Santa Cruz에서 만든 첫 모델로, Fender식 회로를 고친 것이었다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Dumble Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Amplifiers"
+            },
+            {
+              "title": "Dumble Overdrive Special - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Overdrive_Special"
+            }
+          ]
+        },
+        {
+          "id": "dumble-ods",
+          "name": "Dumble Overdrive Special",
+          "y": 1972,
+          "co": "dumble",
+          "coName": null,
+          "by": [
+            "Howard Alexander Dumble"
+          ],
+          "t": "Overdrive 채널에 프리앰프 관 하나와 트라이오드 두 단을 더해 네 단짜리 캐스케이딩 게인 프리앰프를 만들었다. 30년 넘게 손으로 소량 제작하며 톤 회로를 계속 바꿨고, 'Skyliner' 톤 스택 같은 이름 붙은 회로가 있다.",
+          "match": [
+            "Overdrive Special"
+          ],
+          "sources": [
+            {
+              "title": "Dumble Overdrive Special - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Overdrive_Special"
+            }
+          ]
+        },
+        {
+          "id": "dumble-overdrive-reverb",
+          "name": "Dumble Overdrive Reverb",
+          "y": 1980,
+          "approx": true,
+          "co": "dumble",
+          "coName": null,
+          "by": [
+            "Howard Alexander Dumble"
+          ],
+          "t": "1980년대 초 Steel String Singer, Dumbleland 등과 함께 나온 모델로, Overdrive Special에 내장 리버브를 더한 것이다.",
+          "match": [
+            "Dumble Overdrive Reverb"
+          ],
+          "sources": [
+            {
+              "title": "Dumble Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Amplifiers"
+            }
+          ]
+        },
+        {
+          "id": "two-rock-early",
+          "name": "Two-Rock 초기 모델",
+          "y": 1999,
+          "co": "two-rock",
+          "coName": null,
+          "by": [
+            "Bill Krinard",
+            "Joe Mloganoski"
+          ],
+          "t": "1999년 Bill Krinard와 Joe Mloganoski가 세운 Two-Rock의 초기 앰프들. Overdrive Special 같은 Dumble 앰프를 바탕으로 스프링 리버브와 이펙트 루프를 더했다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Two-Rock Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Two-Rock_Amplifiers"
+            },
+            {
+              "title": "Dumble Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Amplifiers"
+            }
+          ]
+        },
+        {
+          "id": "fuchs-overdrive-supreme",
+          "name": "Fuchs Overdrive Supreme",
+          "y": 2002,
+          "approx": true,
+          "co": null,
+          "coName": "Fuchs Audio Technology",
+          "by": [
+            "Andy Fuchs"
+          ],
+          "t": "뉴저지의 Andy Fuchs가 만든 앰프로, 모델 이름 약자부터 Dumble ODS를 떠올리게 한다. 2017년 기준 15년째 생산 중이었다는 서술로 보아 2000년대 초에 나왔다.",
+          "match": [
+            "Overdrive Supreme"
+          ],
+          "sources": [
+            {
+              "title": "Fuchs Overdrive Supreme 50-watt 2x12 combo review - MusicRadar",
+              "url": "https://www.musicradar.com/reviews/guitars/fuchs-overdrive-supreme-50-watt-2-x-12-combo-240208"
+            },
+            {
+              "title": "Fuchs ODS Classic Review - Premier Guitar",
+              "url": "https://www.premierguitar.com/articles/25678-fuchs-ods-classic-review"
+            }
+          ]
+        },
+        {
+          "id": "fuchs-ods-classic",
+          "name": "Fuchs ODS Classic",
+          "y": 2017,
+          "co": null,
+          "coName": "Fuchs Audio Technology",
+          "by": [
+            "Andy Fuchs"
+          ],
+          "t": "Overdrive Supreme의 최신 개정판. 톤 조절을 다시 다듬고 게인 단 선택, 리버브, 이펙트 루프를 더해 Dumble 설계에서 갈라져 나왔다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Fuchs ODS Classic Review - Premier Guitar",
+              "url": "https://www.premierguitar.com/articles/25678-fuchs-ods-classic-review"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "fender-6g6a",
+          "to": "dumble-ods",
+          "rel": "inspired",
+          "y": 1972,
+          "t": "Robben Ford가 피기백 Bassman(6G6-A)을 2×12 캐비닛에 물려 연주하는 것을 보고 Dumble이 Explosion을 고쳐 Overdrive Special 시제품을 만들었다는 이야기가 전한다.",
+          "sources": [
+            {
+              "title": "Dumble Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Amplifiers"
+            },
+            {
+              "title": "Dumble Overdrive Special - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Overdrive_Special"
+            }
+          ]
+        },
+        {
+          "from": "dumble-explosion",
+          "to": "dumble-ods",
+          "rel": "variant",
+          "y": 1972,
+          "t": "Explosion을 고쳐 Overdrive Special 시제품을 만들었다.",
+          "sources": [
+            {
+              "title": "Dumble Overdrive Special - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Overdrive_Special"
+            }
+          ]
+        },
+        {
+          "from": "dumble-ods",
+          "to": "dumble-overdrive-reverb",
+          "rel": "variant",
+          "y": 1980,
+          "t": "ODS에 내장 리버브를 넣은 판이다.",
+          "sources": [
+            {
+              "title": "Dumble Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Amplifiers"
+            }
+          ]
+        },
+        {
+          "from": "dumble-ods",
+          "to": "two-rock-early",
+          "rel": "derived",
+          "y": 1999,
+          "t": "Wikipedia는 Two-Rock을 Dumble 앰프를 처음 복제한 회사 중 하나로 꼽고, 초기 모델이 Overdrive Special 등을 바탕으로 했다고 적는다.",
+          "sources": [
+            {
+              "title": "Two-Rock Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Two-Rock_Amplifiers"
+            },
+            {
+              "title": "Dumble Amplifiers - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Dumble_Amplifiers"
+            }
+          ]
+        },
+        {
+          "from": "dumble-ods",
+          "to": "fuchs-overdrive-supreme",
+          "rel": "derived",
+          "y": 2002,
+          "t": "MusicRadar는 Overdrive Supreme이 Dumble Overdrive Special을 바탕으로 했다고 적었고, Andy Fuchs도 Dumble 앰프의 영향을 인정하며 처음엔 Dumble 복제품을 만들었다.",
+          "sources": [
+            {
+              "title": "Fuchs Overdrive Supreme 50-watt 2x12 combo review - MusicRadar",
+              "url": "https://www.musicradar.com/reviews/guitars/fuchs-overdrive-supreme-50-watt-2-x-12-combo-240208"
+            },
+            {
+              "title": "Fuchs ODS Classic Review - Premier Guitar",
+              "url": "https://www.premierguitar.com/articles/25678-fuchs-ods-classic-review"
+            }
+          ]
+        },
+        {
+          "from": "fuchs-overdrive-supreme",
+          "to": "fuchs-ods-classic",
+          "rel": "variant",
+          "y": 2017,
+          "t": "오래 만든 Overdrive Supreme을 개정한 모델.",
+          "sources": [
+            {
+              "title": "Fuchs ODS Classic Review - Premier Guitar",
+              "url": "https://www.premierguitar.com/articles/25678-fuchs-ods-classic-review"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dumble Amplifiers - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dumble_Amplifiers"
+        },
+        {
+          "title": "Dumble Overdrive Special - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dumble_Overdrive_Special"
+        },
+        {
+          "title": "Two-Rock Amplifiers - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Two-Rock_Amplifiers"
+        }
+      ]
+    },
+    {
+      "id": "echoplex",
+      "title": "EchoSonic에서 Echoplex로",
+      "group": "echo",
+      "blurb": "Ray Butts가 앰프 안에 넣은 테이프 에코를 Mike Battle이 따로 떼어 휴대용 장치로 만든 것이 Echoplex다. 진공관 EP-1·EP-2에서 솔리드스테이트 EP-3·EP-4로 이어진 이 계열은 1991년까지 생산되었고, 지금은 Dunlop이 EP-3의 프리앰프와 소리를 재현한 페달을 만든다.",
+      "nodes": [
+        {
+          "id": "ray-butts-echosonic",
+          "name": "Ray Butts EchoSonic",
+          "y": 1952,
+          "approx": true,
+          "co": "ray-butts",
+          "coName": null,
+          "by": [
+            "Ray Butts"
+          ],
+          "t": "테이프 에코를 내장한 기타 앰프로, 1952년 실험 뒤 만들어졌다. 1954년 Chet Atkins가 두 번째 제품을 샀고 이어 Scotty Moore가 Elvis Presley 녹음에 썼다.",
+          "match": [
+            "EchoSonic"
+          ],
+          "sources": [
+            {
+              "title": "Ray Butts - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ray_Butts"
+            }
+          ]
+        },
+        {
+          "id": "echoplex-ep1",
+          "name": "Echoplex (EP-1)",
+          "y": 1959,
+          "co": "echoplex",
+          "coName": null,
+          "by": [
+            "Mike Battle",
+            "Don Dixon"
+          ],
+          "t": "독립된 상자에 밀폐형 테이프 카트리지와 진공관 증폭부를 넣은 휴대용 테이프 에코. 첫 500대는 Chicago Musical Instruments에 팔렸다고 Battle이 말했다. 처음엔 모델 번호가 없었다. (첫 생산을 1961년으로 적는 자료도 있음)",
+          "match": [],
+          "sources": [
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            },
+            {
+              "title": "Blast from the past: Maestro Echoplex - MusicRadar",
+              "url": "https://www.musicradar.com/news/tech/blast-from-the-past-maestro-echoplex-613696"
+            }
+          ]
+        },
+        {
+          "id": "echoplex-ep2",
+          "name": "Maestro Echoplex EP-2",
+          "y": 1962,
+          "co": "echoplex",
+          "coName": null,
+          "by": [
+            "Mike Battle"
+          ],
+          "t": "1962년 Cleveland의 Market Electronics가 특허를 사들이고 Maestro 이름으로 유통한 진공관 모델로, 고전적인 Echoplex로 꼽힌다.",
+          "match": [
+            "Echoplex EP-2"
+          ],
+          "sources": [
+            {
+              "title": "Blast from the past: Maestro Echoplex - MusicRadar",
+              "url": "https://www.musicradar.com/news/tech/blast-from-the-past-maestro-echoplex-613696"
+            },
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            }
+          ]
+        },
+        {
+          "id": "echoplex-ep3",
+          "name": "Maestro Echoplex EP-3",
+          "y": 1970,
+          "co": "echoplex",
+          "coName": null,
+          "by": [],
+          "t": "1970년 나온 솔리드스테이트 모델로, FET 프리앰프를 썼고 1991년까지 가장 오래 생산되었다. 진공관을 좋아한 Battle은 이 소리를 싫어해 회사 지분을 팔았다.",
+          "match": [
+            "Echoplex EP-3"
+          ],
+          "sources": [
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            },
+            {
+              "title": "NAMM 2014: Jim Dunlop Introduces EP101 Echoplex Preamp - Guitar World",
+              "url": "https://www.guitarworld.com/gear/namm-2014-jim-dunlop-introduces-ep101-echoplex-preamp-demo-video"
+            }
+          ]
+        },
+        {
+          "id": "echoplex-ep4",
+          "name": "Maestro Echoplex EP-4",
+          "y": 1975,
+          "approx": true,
+          "co": "echoplex",
+          "coName": null,
+          "by": [],
+          "t": "1970년대 중반 Market이 낸 모델로 LED 입력 미터, 출력 버퍼, 톤 조절을 더하고 사운드 온 사운드 기능을 뺐다.",
+          "match": [
+            "Echoplex EP-4"
+          ],
+          "sources": [
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            },
+            {
+              "title": "Blast from the past: Maestro Echoplex - MusicRadar",
+              "url": "https://www.musicradar.com/news/tech/blast-from-the-past-maestro-echoplex-613696"
+            }
+          ]
+        },
+        {
+          "id": "echoplex-ep6t",
+          "name": "Echoplex EP-6T",
+          "y": 1984,
+          "co": null,
+          "coName": "Harris-Teller",
+          "by": [],
+          "t": "1984년 Echoplex 이름과 남은 부품을 사들인 시카고의 Harris-Teller가 EP-2를 EP-6T라는 이름으로 다시 냈다. 같은 시기 EP-3·EP-4도 재생산했다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            }
+          ]
+        },
+        {
+          "id": "dunlop-ep101",
+          "name": "Dunlop EP101 Echoplex Preamp",
+          "y": 2014,
+          "co": "dunlop",
+          "coName": null,
+          "by": [],
+          "t": "EP-3의 입력단을 페달로 옮긴 프리앰프. 원본처럼 FET를 쓰고 같은 신호 경로를 따르며 최대 +11dB를 올린다.",
+          "match": [
+            "Echoplex Preamp"
+          ],
+          "sources": [
+            {
+              "title": "NAMM 2014: Jim Dunlop Introduces EP101 Echoplex Preamp - Guitar World",
+              "url": "https://www.guitarworld.com/gear/namm-2014-jim-dunlop-introduces-ep101-echoplex-preamp-demo-video"
+            }
+          ]
+        },
+        {
+          "id": "dunlop-ep103",
+          "name": "Dunlop EP103 Echoplex Delay",
+          "y": 2016,
+          "co": "dunlop",
+          "coName": null,
+          "by": [],
+          "t": "2016년 NAMM에서 공개된 딜레이 페달. EP-3의 소리를 재현하도록 만들었고, 반복음에는 EP101과 같은 톤 처리를 하고 원음 경로는 아날로그로 두었다.",
+          "match": [
+            "Echoplex Delay"
+          ],
+          "sources": [
+            {
+              "title": "NAMM 2016: Dunlop showcases ... - MusicRadar",
+              "url": "https://www.musicradar.com/news/guitars/namm-2016-dunlop-showcases-cry-baby-petrucci-bonamassa-overdrive-special-and-more-633796"
+            },
+            {
+              "title": "Echoplex Delay - Dunlop",
+              "url": "https://www.jimdunlop.com/echoplex-delay/"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "ray-butts-echosonic",
+          "to": "echoplex-ep1",
+          "rel": "inspired",
+          "y": 1959,
+          "t": "Butts의 테이프 루프 기술이 Echoplex의 바탕이 되었고, Battle과 Dixon이 그 설계를 휴대용 장치로 옮겼다. Butts는 제조사로부터 명목상의 돈을 받았다.",
+          "sources": [
+            {
+              "title": "Ray Butts - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ray_Butts"
+            },
+            {
+              "title": "Blast from the past: Maestro Echoplex - MusicRadar",
+              "url": "https://www.musicradar.com/news/tech/blast-from-the-past-maestro-echoplex-613696"
+            }
+          ]
+        },
+        {
+          "from": "echoplex-ep1",
+          "to": "echoplex-ep2",
+          "rel": "variant",
+          "y": 1962,
+          "t": "Market Electronics가 특허를 사고 Battle·Dixon을 고문으로 둔 채 Maestro 유통으로 생산을 이어 갔다.",
+          "sources": [
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            },
+            {
+              "title": "Blast from the past: Maestro Echoplex - MusicRadar",
+              "url": "https://www.musicradar.com/news/tech/blast-from-the-past-maestro-echoplex-613696"
+            }
+          ]
+        },
+        {
+          "from": "echoplex-ep2",
+          "to": "echoplex-ep3",
+          "rel": "variant",
+          "y": 1970,
+          "t": "진공관을 트랜지스터로 바꾼 솔리드스테이트판.",
+          "sources": [
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            }
+          ]
+        },
+        {
+          "from": "echoplex-ep3",
+          "to": "echoplex-ep4",
+          "rel": "variant",
+          "y": 1975,
+          "t": "미터·버퍼·톤 조절을 더하고 사운드 온 사운드를 뺀 개정판.",
+          "sources": [
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            }
+          ]
+        },
+        {
+          "from": "echoplex-ep2",
+          "to": "echoplex-ep6t",
+          "rel": "reissue",
+          "y": 1984,
+          "t": "Harris-Teller가 EP-2를 EP-6T로 재발매했다.",
+          "sources": [
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            }
+          ]
+        },
+        {
+          "from": "echoplex-ep3",
+          "to": "dunlop-ep101",
+          "rel": "derived",
+          "y": 2014,
+          "t": "Echoplex 상표를 가진 Dunlop이 EP-3 프리앰프 회로를 같은 신호 경로로 다시 만들었다.",
+          "sources": [
+            {
+              "title": "NAMM 2014: Jim Dunlop Introduces EP101 Echoplex Preamp - Guitar World",
+              "url": "https://www.guitarworld.com/gear/namm-2014-jim-dunlop-introduces-ep101-echoplex-preamp-demo-video"
+            },
+            {
+              "title": "Echoplex - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Echoplex"
+            }
+          ]
+        },
+        {
+          "from": "echoplex-ep3",
+          "to": "dunlop-ep103",
+          "rel": "inspired",
+          "y": 2016,
+          "t": "EP-3 테이프 에코의 소리를 테이프 없이 재현하도록 만든 페달.",
+          "sources": [
+            {
+              "title": "Echoplex Delay - Dunlop",
+              "url": "https://www.jimdunlop.com/echoplex-delay/"
+            },
+            {
+              "title": "NAMM 2016: Dunlop showcases ... - MusicRadar",
+              "url": "https://www.musicradar.com/news/guitars/namm-2016-dunlop-showcases-cry-baby-petrucci-bonamassa-overdrive-special-and-more-633796"
+            }
+          ]
+        },
+        {
+          "from": "dunlop-ep101",
+          "to": "dunlop-ep103",
+          "rel": "variant",
+          "y": 2016,
+          "t": "EP103의 반복음에는 EP101과 같은 톤 처리가 들어간다.",
+          "sources": [
+            {
+              "title": "Echoplex Delay - Dunlop",
+              "url": "https://www.jimdunlop.com/echoplex-delay/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Echoplex - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Echoplex"
+        },
+        {
+          "title": "Blast from the past: Maestro Echoplex - MusicRadar",
+          "url": "https://www.musicradar.com/news/tech/blast-from-the-past-maestro-echoplex-613696"
+        },
+        {
+          "title": "Ray Butts - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ray_Butts"
+        }
+      ]
+    },
+    {
+      "id": "roland-space-echo-boss-delay",
+      "title": "Roland Space Echo와 BOSS 딜레이",
+      "group": "echo",
+      "blurb": "Roland는 1974년 테이프 에코 RE-201 Space Echo로 여러 재생 헤드와 스프링 리버브를 한 상자에 담았다. BOSS는 그 테이프 장치를 대신할 더 싸고 튼튼한 장치로 DM 시리즈를 만들었고, 2000년대 이후에는 RE-201과 DM-2를 디지털 모델링과 Waza Craft 재발매로 되살렸다.",
+      "nodes": [
+        {
+          "id": "roland-re-100",
+          "name": "Roland RE-100 / RE-200",
+          "y": 1973,
+          "co": "roland",
+          "coName": null,
+          "by": [],
+          "t": "1972년 창업한 Roland가 이듬해 낸 테이프 에코로, 짧은 1/4인치 테이프 루프를 썼다. Ikutaro Kakehashi는 앞서 Ace Tone 시절에도 EC-1 같은 테이프 에코를 팔았다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            }
+          ]
+        },
+        {
+          "id": "roland-re-201",
+          "name": "Roland RE-201 Space Echo",
+          "y": 1974,
+          "co": "roland",
+          "coName": null,
+          "by": [],
+          "t": "녹음 헤드 하나와 재생 헤드 셋을 로터리 스위치로 골라 쓰는 테이프 에코에 스프링 리버브를 더했다. 1990년까지 생산되었다.",
+          "match": [
+            "RE-201"
+          ],
+          "sources": [
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            },
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            }
+          ]
+        },
+        {
+          "id": "roland-re-301",
+          "name": "Roland RE-301 Chorus Echo",
+          "y": 1977,
+          "co": "roland",
+          "coName": null,
+          "by": [],
+          "t": "Space Echo 계열에서 처음으로 코러스 효과를 넣은 모델.",
+          "match": [
+            "RE-301"
+          ],
+          "sources": [
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            }
+          ]
+        },
+        {
+          "id": "roland-re-501",
+          "name": "Roland RE-501 / RE-555 Chorus Echo",
+          "y": 1980,
+          "co": "roland",
+          "coName": null,
+          "by": [],
+          "t": "1980년 나온 랙 장착형 테이프 에코. 1988년에는 디지털 RE-3·RE-5가 뒤를 이었다.",
+          "match": [
+            "RE-501",
+            "SRE-555"
+          ],
+          "sources": [
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            }
+          ]
+        },
+        {
+          "id": "boss-re-20",
+          "name": "BOSS RE-20 Space Echo",
+          "y": 2007,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "BOSS의 COSM 모델링으로 RE-201의 소리를 재현한 트윈 페달.",
+          "match": [
+            "RE-20"
+          ],
+          "sources": [
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            },
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            }
+          ]
+        },
+        {
+          "id": "boss-re-202",
+          "name": "BOSS RE-202 / RE-2 Space Echo",
+          "y": 2022,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "여러 대의 RE-201을 분석해 테이프 경로, 모터 흔들림, 프리앰프 색채, 스프링 리버브를 새 알고리즘으로 재현한 페달. RE-2는 같은 소리를 컴팩트 페달에 담았다. (Wikipedia는 2023년으로 적지만 BOSS 보도자료는 2022년 3월 24일)",
+          "match": [
+            "RE-202"
+          ],
+          "sources": [
+            {
+              "title": "BOSS Introduces RE-202 and RE-2 Space Echo Pedals - Roland",
+              "url": "https://www.roland.com/us/company/press_releases/2022/BOSS-Introduces-RE-202-and-RE-2-Space-Echo-Pedals/"
+            },
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            }
+          ]
+        },
+        {
+          "id": "boss-dm-1",
+          "name": "BOSS DM-1 Delay Machine",
+          "y": 1978,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "BOSS의 첫 딜레이 장치. 이후 DM 모델과 달리 CCD 소자를 썼고 최대 500ms였으며, 2년이 안 되게 생산되었다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            }
+          ]
+        },
+        {
+          "id": "boss-dm-2",
+          "name": "BOSS DM-2 Delay",
+          "y": 1981,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "BBD(버킷 브리게이드) 소자를 쓴 컴팩트 아날로그 딜레이로 지연 시간은 20~300ms. 디지털 딜레이에 밀려 1984년 단종된 뒤 중고값이 올랐다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Classic gear: Boss DM-2 - Guitar World",
+              "url": "https://www.guitarworld.com/features/classic-gear-boss-dm-2"
+            },
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            }
+          ]
+        },
+        {
+          "id": "boss-dm-3",
+          "name": "BOSS DM-3 Delay",
+          "y": 1984,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "DM-2의 후속 아날로그 딜레이로, 비슷하지만 조금 더 맑은 소리를 냈고 Direct Out 단자를 달았다. 1988년 중반 단종.",
+          "match": [
+            "Boss DM-3"
+          ],
+          "sources": [
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            },
+            {
+              "title": "5 reasons to add the BOSS DM-2W analog delay to your pedalboard - Roland",
+              "url": "https://www.roland.com/uk/blog/5-reasons-to-add-the-boss-dm-2w-analog-delay-to-your-pedalboard"
+            }
+          ]
+        },
+        {
+          "id": "boss-dm-2w",
+          "name": "BOSS DM-2W Waza Craft",
+          "y": 2014,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "BBD 아날로그 회로를 새로 설계한 DM-2 재발매. Standard 모드는 원본의 20~300ms를, Custom 모드는 최대 800ms를 내며 익스프레션 입력과 Direct 출력을 더했다. (Guitar World 소개 기사는 2015년 3월)",
+          "match": [
+            "DM-2W"
+          ],
+          "sources": [
+            {
+              "title": "DM-2W - BOSS",
+              "url": "https://www.boss.info/products/dm-2w/"
+            },
+            {
+              "title": "Boss Waza Craft DM-2W Delay Pedal - Guitar World",
+              "url": "https://guitarworld.com/gear/boss-waza-craft-dm-2w-delay-pedal-analog-delay-back-modern-edge"
+            },
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "roland-re-100",
+          "to": "roland-re-201",
+          "rel": "variant",
+          "y": 1974,
+          "t": "RE-100·RE-200에 이어 첫 Space Echo인 RE-101·RE-201이 나왔다.",
+          "sources": [
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            }
+          ]
+        },
+        {
+          "from": "roland-re-201",
+          "to": "roland-re-301",
+          "rel": "variant",
+          "y": 1977,
+          "t": "Space Echo에 코러스를 더한 Chorus Echo.",
+          "sources": [
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            }
+          ]
+        },
+        {
+          "from": "roland-re-301",
+          "to": "roland-re-501",
+          "rel": "variant",
+          "y": 1980,
+          "t": "Chorus Echo를 랙 장착형으로 이어 갔다.",
+          "sources": [
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            }
+          ]
+        },
+        {
+          "from": "roland-re-201",
+          "to": "boss-re-20",
+          "rel": "inspired",
+          "y": 2007,
+          "t": "Roland 자회사 BOSS가 RE-201의 소리를 디지털 모델링으로 재현했다.",
+          "sources": [
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            },
+            {
+              "title": "Roland RE-201 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+            }
+          ]
+        },
+        {
+          "from": "roland-re-201",
+          "to": "boss-re-202",
+          "rel": "inspired",
+          "y": 2022,
+          "t": "빈티지 RE-201 여러 대를 분석해 비선형 동작까지 새 알고리즘으로 재현했다.",
+          "sources": [
+            {
+              "title": "BOSS Introduces RE-202 and RE-2 Space Echo Pedals - Roland",
+              "url": "https://www.roland.com/us/company/press_releases/2022/BOSS-Introduces-RE-202-and-RE-2-Space-Echo-Pedals/"
+            }
+          ]
+        },
+        {
+          "from": "roland-re-201",
+          "to": "boss-dm-1",
+          "rel": "inspired",
+          "y": 1978,
+          "t": "DM-1은 RE 시리즈 테이프 에코보다 싸고 믿을 만한 대안으로 기획되었다. 회로를 물려받은 것이 아니라 테이프 장치를 대신하려는 관계다.",
+          "sources": [
+            {
+              "title": "Classic gear: Boss DM-2 - Guitar World",
+              "url": "https://www.guitarworld.com/features/classic-gear-boss-dm-2"
+            },
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            }
+          ]
+        },
+        {
+          "from": "boss-dm-1",
+          "to": "boss-dm-2",
+          "rel": "variant",
+          "y": 1981,
+          "t": "DM-1의 CCD 대신 BBD 소자를 쓰고 컴팩트 페달로 줄였다.",
+          "sources": [
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            }
+          ]
+        },
+        {
+          "from": "boss-dm-2",
+          "to": "boss-dm-3",
+          "rel": "variant",
+          "y": 1984,
+          "t": "DM-2의 뒤를 이은 아날로그 딜레이.",
+          "sources": [
+            {
+              "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+              "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+            },
+            {
+              "title": "5 reasons to add the BOSS DM-2W analog delay to your pedalboard - Roland",
+              "url": "https://www.roland.com/uk/blog/5-reasons-to-add-the-boss-dm-2w-analog-delay-to-your-pedalboard"
+            }
+          ]
+        },
+        {
+          "from": "boss-dm-2",
+          "to": "boss-dm-2w",
+          "rel": "reissue",
+          "y": 2014,
+          "t": "BOSS가 고전 페달을 재발매하며 가장 먼저 고른 것이 DM-2였다.",
+          "sources": [
+            {
+              "title": "Classic gear: Boss DM-2 - Guitar World",
+              "url": "https://www.guitarworld.com/features/classic-gear-boss-dm-2"
+            },
+            {
+              "title": "DM-2W - BOSS",
+              "url": "https://www.boss.info/products/dm-2w/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Roland RE-201 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roland_RE-201"
+        },
+        {
+          "title": "Echoes in Time: The History of BOSS Delay Pedals - BOSS",
+          "url": "https://articles.boss.info/echoes-in-time-the-history-of-boss-delay-pedals/"
+        },
+        {
+          "title": "Classic gear: Boss DM-2 - Guitar World",
+          "url": "https://www.guitarworld.com/features/classic-gear-boss-dm-2"
+        }
+      ]
+    },
+    {
+      "id": "jc120-boss-chorus",
+      "title": "Jazz Chorus에서 BOSS 코러스 페달로",
+      "group": "mod",
+      "blurb": "Roland가 1975년 JC-120 앰프에 넣은 스테레오 코러스 회로는 이듬해 BOSS의 첫 페달 CE-1으로 옮겨졌다. CE-1은 BBD 소자를 쓴 코러스 페달의 출발점으로 꼽히며, CE-2·CE-3·CE-5를 거쳐 Waza Craft CE-2W로 다시 이어졌다.",
+      "nodes": [
+        {
+          "id": "roland-jc-120",
+          "name": "Roland JC-120 Jazz Chorus",
+          "y": 1975,
+          "co": "roland",
+          "coName": null,
+          "by": [],
+          "t": "1975년부터 나온 120와트 2×12 솔리드스테이트 앰프로, 스테레오 코러스와 비브라토를 내장해 'Jazz Chorus'라는 이름을 얻었다. 같은 해 JC-60도 나왔다.",
+          "match": [
+            "JC-120"
+          ],
+          "sources": [
+            {
+              "title": "Roland JC-120 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roland_JC-120"
+            },
+            {
+              "title": "Pioneering Chorus: Roland JC-120 and Boss CE-1 - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/pioneering-chorus-how-the-roland-jc-120-jazz-chorus-amp-and-boss-ce-1-chorus-ensemble-pedal-set-industry-standards"
+            }
+          ]
+        },
+        {
+          "id": "boss-ce-1",
+          "name": "BOSS CE-1 Chorus Ensemble",
+          "y": 1976,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "BOSS의 첫 페달. BBD 소자를 쓴 아날로그 회로를 큰 다이캐스트 상자에 넣고 AC 전원, 스테레오 출력, 코러스·비브라토 전환 스위치를 달았다. 1984년 무렵까지 생산되었다. (BOSS 첫 페달 출시를 1975년으로 적은 자료도 있음)",
+          "match": [
+            "Boss CE-1"
+          ],
+          "sources": [
+            {
+              "title": "Classic Gear: Boss CE-1 Chorus Ensemble - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/classic-gear-boss-ce-1-chorus-ensemble"
+            },
+            {
+              "title": "BOSS Announces Waza Craft CE-2W Chorus Pedal - Roland",
+              "url": "https://www.roland.com/us/company/press_releases/30480/"
+            }
+          ]
+        },
+        {
+          "id": "boss-ce-2",
+          "name": "BOSS CE-2 Chorus",
+          "y": 1979,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "CE-1의 코러스를 컴팩트 페달로 줄이면서 비브라토와 스테레오 출력을 뺐다. Rate와 Depth 두 손잡이뿐이며, 1988년까지 일본에서 만들다 대만으로 생산지를 옮겼다.",
+          "match": [
+            "Boss CE-2"
+          ],
+          "sources": [
+            {
+              "title": "Classic Gear: Boss CE-1 Chorus Ensemble - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/classic-gear-boss-ce-1-chorus-ensemble"
+            },
+            {
+              "title": "Boss CE-2 chorus pedal history - Guitar World",
+              "url": "https://www.guitarworld.com/gear/guitar-pedals/boss-ce-2-chorus-pedal-history"
+            }
+          ]
+        },
+        {
+          "id": "boss-ce-3",
+          "name": "BOSS CE-3 Chorus",
+          "y": 1982,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "컴팩트 페달에 스테레오 출력과 Mode 조절을 더한 후속 모델.",
+          "match": [
+            "Boss CE-3"
+          ],
+          "sources": [
+            {
+              "title": "Pioneering Chorus: Roland JC-120 and Boss CE-1 - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/pioneering-chorus-how-the-roland-jc-120-jazz-chorus-amp-and-boss-ce-1-chorus-ensemble-pedal-set-industry-standards"
+            },
+            {
+              "title": "BOSS CE-5 Chorus Ensemble - MusicRadar",
+              "url": "https://www.musicradar.com/guitarist/boss-ce-5-chorus-ensemble-270166"
+            }
+          ]
+        },
+        {
+          "id": "boss-ce-5",
+          "name": "BOSS CE-5 Chorus Ensemble",
+          "y": 1992,
+          "approx": true,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "Rate·Depth에 Effect 조절과 2단 톤 조절을 더한 컴팩트 코러스. BOSS는 CE-1의 따뜻한 성격을 이어받았다고 설명한다. 1990년대 초 리뷰로 처음 소개되었다.",
+          "match": [
+            "CE-5"
+          ],
+          "sources": [
+            {
+              "title": "BOSS CE-5 Chorus Ensemble - MusicRadar",
+              "url": "https://www.musicradar.com/guitarist/boss-ce-5-chorus-ensemble-270166"
+            },
+            {
+              "title": "CE-5 Chorus Ensemble - BOSS",
+              "url": "https://www.boss.info/id/products/ce-5/"
+            }
+          ]
+        },
+        {
+          "id": "boss-ce-2w",
+          "name": "BOSS CE-2W Waza Craft",
+          "y": 2016,
+          "co": "boss",
+          "coName": null,
+          "by": [],
+          "t": "2016년 Summer NAMM에서 발표된 일본 생산 아날로그 BBD 페달. Standard 모드는 CE-2를, CE-1 모드는 CE-1의 코러스와 비브라토를 재현하며 스테레오 출력을 더했다.",
+          "match": [
+            "CE-2W"
+          ],
+          "sources": [
+            {
+              "title": "BOSS Announces Waza Craft CE-2W Chorus Pedal - Roland",
+              "url": "https://www.roland.com/us/company/press_releases/30480/"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "roland-jc-120",
+          "to": "boss-ce-1",
+          "rel": "derived",
+          "y": 1976,
+          "t": "JC-120·JC-60의 스테레오 코러스·비브라토 회로를 이듬해 페달로 옮긴 것이 CE-1이다.",
+          "sources": [
+            {
+              "title": "Classic Gear: Boss CE-1 Chorus Ensemble - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/classic-gear-boss-ce-1-chorus-ensemble"
+            },
+            {
+              "title": "Pioneering Chorus: Roland JC-120 and Boss CE-1 - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/pioneering-chorus-how-the-roland-jc-120-jazz-chorus-amp-and-boss-ce-1-chorus-ensemble-pedal-set-industry-standards"
+            }
+          ]
+        },
+        {
+          "from": "boss-ce-1",
+          "to": "boss-ce-2",
+          "rel": "variant",
+          "y": 1979,
+          "t": "같은 코러스를 컴팩트 페달로 옮기며 비브라토와 스테레오를 뺐다.",
+          "sources": [
+            {
+              "title": "Classic Gear: Boss CE-1 Chorus Ensemble - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/classic-gear-boss-ce-1-chorus-ensemble"
+            }
+          ]
+        },
+        {
+          "from": "boss-ce-2",
+          "to": "boss-ce-3",
+          "rel": "variant",
+          "y": 1982,
+          "t": "CE-2에 Mode 조절과 두 출력을 더했다.",
+          "sources": [
+            {
+              "title": "BOSS CE-5 Chorus Ensemble - MusicRadar",
+              "url": "https://www.musicradar.com/guitarist/boss-ce-5-chorus-ensemble-270166"
+            }
+          ]
+        },
+        {
+          "from": "boss-ce-3",
+          "to": "boss-ce-5",
+          "rel": "variant",
+          "y": 1992,
+          "t": "같은 크기의 상자에 더 많은 조절을 넣은 후속 모델.",
+          "sources": [
+            {
+              "title": "BOSS CE-5 Chorus Ensemble - MusicRadar",
+              "url": "https://www.musicradar.com/guitarist/boss-ce-5-chorus-ensemble-270166"
+            }
+          ]
+        },
+        {
+          "from": "boss-ce-1",
+          "to": "boss-ce-5",
+          "rel": "inspired",
+          "y": 1992,
+          "t": "BOSS는 CE-5가 1976년 CE-1의 따뜻한 성격을 이어받았다고 설명한다.",
+          "sources": [
+            {
+              "title": "CE-5 Chorus Ensemble - BOSS",
+              "url": "https://www.boss.info/id/products/ce-5/"
+            }
+          ]
+        },
+        {
+          "from": "boss-ce-2",
+          "to": "boss-ce-2w",
+          "rel": "reissue",
+          "y": 2016,
+          "t": "Standard 모드에서 원래 CE-2 소리를 그대로 재현한다.",
+          "sources": [
+            {
+              "title": "BOSS Announces Waza Craft CE-2W Chorus Pedal - Roland",
+              "url": "https://www.roland.com/us/company/press_releases/30480/"
+            }
+          ]
+        },
+        {
+          "from": "boss-ce-1",
+          "to": "boss-ce-2w",
+          "rel": "reissue",
+          "y": 2016,
+          "t": "CE-1 모드로 CE-1의 코러스와 비브라토를 재현하고, 원본에 없던 Depth 조절을 더했다.",
+          "sources": [
+            {
+              "title": "BOSS Announces Waza Craft CE-2W Chorus Pedal - Roland",
+              "url": "https://www.roland.com/us/company/press_releases/30480/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pioneering Chorus: Roland JC-120 and Boss CE-1 - Guitar Player",
+          "url": "https://www.guitarplayer.com/gear/pioneering-chorus-how-the-roland-jc-120-jazz-chorus-amp-and-boss-ce-1-chorus-ensemble-pedal-set-industry-standards"
+        },
+        {
+          "title": "Classic Gear: Boss CE-1 Chorus Ensemble - Guitar Player",
+          "url": "https://www.guitarplayer.com/gear/classic-gear-boss-ce-1-chorus-ensemble"
+        },
+        {
+          "title": "BOSS Announces Waza Craft CE-2W Chorus Pedal - Roland",
+          "url": "https://www.roland.com/us/company/press_releases/30480/"
+        }
+      ]
+    },
+    {
+      "id": "leslie-uni-vibe",
+      "title": "Leslie와 Uni-Vibe",
+      "group": "mod",
+      "blurb": "회전 스피커 Leslie의 소용돌이 소리는 기타 모듈레이션 효과가 흉내 내려 한 대표적인 목표였다. 일본의 Fumio Mieda가 설계한 Uni-Vibe는 전구와 광저항을 쓴 4단 위상 회로로 이를 값싸게 대신하려 했고, Jimi Hendrix 이후 여러 재현 페달을 낳았다.",
+      "nodes": [
+        {
+          "id": "leslie-speaker",
+          "name": "Leslie 회전 스피커",
+          "y": 1941,
+          "co": "leslie",
+          "coName": null,
+          "by": [
+            "Don Leslie"
+          ],
+          "t": "Hammond 오르간이 파이프 오르간처럼 들리게 하려고 Don Leslie가 1930년대 말부터 만든 회전 스피커로, 1941년 생산을 시작했다. 회사 Electro Music은 1965년 CBS에, 1980년 Hammond에, 1992년 Suzuki에 넘어갔다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Leslie speaker - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Leslie_speaker"
+            }
+          ]
+        },
+        {
+          "id": "honey-vibra-chorus",
+          "name": "Honey Vibra Chorus",
+          "y": 1967,
+          "approx": true,
+          "co": null,
+          "coName": "Honey",
+          "by": [
+            "Fumio Mieda"
+          ],
+          "t": "Fumio Mieda가 1960년대 중후반 설계해 일본에서 처음 Honey 상표로 판 장치. Jax Vibra-Chorus로도 팔렸다. Mieda는 이것이 자신이 설계한 Shin-ei Psychedelic Machine에서 퍼즈 기능을 뺀 후속작이라고 말했다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "The Univox Uni-Vibe was the Final Stompbox to Land in Jimi Hendrix's Effects Chain - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/the-univox-uni-vibe-was-the-final-stompbox-to-land-in-jimi-hendrixs-effects-chain"
+            },
+            {
+              "title": "Uni-Vibe - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Uni-Vibe"
+            },
+            {
+              "title": "Fumio Mieda interview - Attack Magazine",
+              "url": "https://www.attackmagazine.com/features/interview/fumio-mieda-the-father-of-the-korg-ms-20/"
+            }
+          ]
+        },
+        {
+          "id": "shin-ei-uni-vibe",
+          "name": "Shin-ei / Univox Uni-Vibe",
+          "y": 1968,
+          "co": "shin-ei",
+          "coName": null,
+          "by": [
+            "Fumio Mieda"
+          ],
+          "t": "각 단에 전구와 광저항을 짝지어 조금씩 다르게 맞춘 4단 위상 회로. 퓨즈를 바꾸기 쉽게 하고 속도 조절 페달을 더해 Uni-Vibe로 이름을 바꿨고, 1968년부터 Univox가 북미에 팔았다. Hendrix는 1969년에 손에 넣었다.",
+          "match": [
+            "Shin-ei Uni-Vibe",
+            "Univox Uni-Vibe"
+          ],
+          "sources": [
+            {
+              "title": "Uni-Vibe - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Uni-Vibe"
+            },
+            {
+              "title": "The Univox Uni-Vibe was the Final Stompbox to Land in Jimi Hendrix's Effects Chain - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/the-univox-uni-vibe-was-the-final-stompbox-to-land-in-jimi-hendrixs-effects-chain"
+            },
+            {
+              "title": "The FX files: Uni-Vibe - MusicRadar",
+              "url": "https://musicradar.com/how-to/the-fx-files-uni-vibe"
+            }
+          ]
+        },
+        {
+          "id": "mxr-m68-uni-vibe",
+          "name": "MXR M68 Uni-Vibe",
+          "y": 2014,
+          "approx": true,
+          "co": "mxr",
+          "coName": null,
+          "by": [],
+          "t": "Uni-Vibe 상표를 가진 Dunlop의 MXR 페달. 원본을 충실히 재현했다고 내세우지만, Premier Guitar 리뷰는 원본 같은 광학 회로가 아니라 FET로 움직이는 아날로그 코러스·비브라토라고 적었다.",
+          "match": [
+            "MXR M68"
+          ],
+          "sources": [
+            {
+              "title": "MXR M68 Uni-Vibe Review - Premier Guitar",
+              "url": "https://www.premierguitar.com/gear/mxr-m68-uni-vibe-review"
+            },
+            {
+              "title": "The FX files: Uni-Vibe - MusicRadar",
+              "url": "https://musicradar.com/how-to/the-fx-files-uni-vibe"
+            }
+          ]
+        },
+        {
+          "id": "hammond-suzuki-leslie-pedal",
+          "name": "Hammond-Suzuki Leslie 시뮬레이터 페달",
+          "y": 2013,
+          "co": null,
+          "coName": "Hammond-Suzuki",
+          "by": [],
+          "t": "Leslie 상표를 가진 Hammond-Suzuki가 2013년부터 직접 만든 Leslie 소리 흉내 스톰프박스.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Leslie speaker - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Leslie_speaker"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "leslie-speaker",
+          "to": "honey-vibra-chorus",
+          "rel": "inspired",
+          "y": 1967,
+          "t": "Guitar Player는 Mieda가 Leslie의 소용돌이 소리를 재현하려 했다고 쓰고, Leslie 문서도 Uni-Vibe가 값싼 Leslie 대용품으로 팔렸다고 적는다. 다만 Mieda 본인은 한 인터뷰에서 대기 변조를 겪는 라디오 신호에서 착안했다고 말했다.",
+          "sources": [
+            {
+              "title": "The Univox Uni-Vibe was the Final Stompbox to Land in Jimi Hendrix's Effects Chain - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/the-univox-uni-vibe-was-the-final-stompbox-to-land-in-jimi-hendrixs-effects-chain"
+            },
+            {
+              "title": "Leslie speaker - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Leslie_speaker"
+            },
+            {
+              "title": "Uni-Vibe - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Uni-Vibe"
+            }
+          ]
+        },
+        {
+          "from": "honey-vibra-chorus",
+          "to": "shin-ei-uni-vibe",
+          "rel": "variant",
+          "y": 1968,
+          "t": "Honey가 무너진 뒤 Shin-ei가 설계를 이어받아 외장 속도 페달을 달고 Uni-Vibe로 냈다.",
+          "sources": [
+            {
+              "title": "The Univox Uni-Vibe was the Final Stompbox to Land in Jimi Hendrix's Effects Chain - Guitar Player",
+              "url": "https://www.guitarplayer.com/gear/the-univox-uni-vibe-was-the-final-stompbox-to-land-in-jimi-hendrixs-effects-chain"
+            },
+            {
+              "title": "Uni-Vibe - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Uni-Vibe"
+            }
+          ]
+        },
+        {
+          "from": "shin-ei-uni-vibe",
+          "to": "mxr-m68-uni-vibe",
+          "rel": "inspired",
+          "y": 2014,
+          "t": "Dunlop이 Uni-Vibe 이름의 권리를 사들인 뒤 원본 재현을 내세워 만든 소형 페달. 회로 방식은 원본과 다르다.",
+          "sources": [
+            {
+              "title": "The FX files: Uni-Vibe - MusicRadar",
+              "url": "https://musicradar.com/how-to/the-fx-files-uni-vibe"
+            },
+            {
+              "title": "MXR M68 Uni-Vibe Review - Premier Guitar",
+              "url": "https://www.premierguitar.com/gear/mxr-m68-uni-vibe-review"
+            }
+          ]
+        },
+        {
+          "from": "leslie-speaker",
+          "to": "hammond-suzuki-leslie-pedal",
+          "rel": "inspired",
+          "y": 2013,
+          "t": "Leslie 상표 소유사가 회전 스피커 소리를 페달로 흉내 냈다.",
+          "sources": [
+            {
+              "title": "Leslie speaker - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Leslie_speaker"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Uni-Vibe - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Uni-Vibe"
+        },
+        {
+          "title": "The Univox Uni-Vibe was the Final Stompbox to Land in Jimi Hendrix's Effects Chain - Guitar Player",
+          "url": "https://www.guitarplayer.com/gear/the-univox-uni-vibe-was-the-final-stompbox-to-land-in-jimi-hendrixs-effects-chain"
+        },
+        {
+          "title": "Leslie speaker - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leslie_speaker"
+        }
+      ]
+    },
+    {
+      "id": "moog-ladder-filter",
+      "title": "Moog 래더 필터와 그 후손",
+      "group": "synth",
+      "blurb": "Robert Moog가 1966년 특허를 출원한 트랜지스터 래더 필터는 그가 특허를 낸 유일한 신디사이저 회로였고, Minimoog를 거쳐 '무그 소리'의 핵심이 되었다. ARP는 초기 2600에 이를 흉내 낸 필터를 썼다가 바꾸었고, 다른 설계자들은 다이오드 래더로 특허를 피해 갔다.",
+      "nodes": [
+        {
+          "id": "moog-904a-ladder",
+          "name": "Moog 트랜지스터 래더 필터 (904A)",
+          "y": 1966,
+          "co": "moog",
+          "coName": null,
+          "by": [
+            "Robert Moog"
+          ],
+          "t": "트랜지스터 쌍을 사다리 모양으로 쌓은 4폴 24dB/oct 로우패스 필터. 1966년 10월 특허를 출원해 1969년 10월 28일 받았으며, Moog가 받은 유일한 특허다. 모듈러 신디사이저의 904A 모듈로 쓰였다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "The Classic Sound of the Moog Ladder Filter - ProSoundWeb",
+              "url": "https://www.prosoundweb.com/the-classic-sound-of-the-moog-ladder-filter/"
+            },
+            {
+              "title": "Moog synthesizer - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Moog_synthesizer"
+            }
+          ]
+        },
+        {
+          "id": "minimoog-model-d",
+          "name": "Minimoog Model D",
+          "y": 1970,
+          "co": "moog",
+          "coName": null,
+          "by": [
+            "Bill Hemsath"
+          ],
+          "t": "모듈러를 한 상자에 담은 휴대형 신디사이저로, 필터는 모듈러의 것을 그대로 옮겼다. Bill Hemsath가 초기 시제품을 만들었고, 1981년 7월 생산을 멈췄다. (Model D가 1971년 6월 NAMM에서 처음 공개되었다는 자료도 있음)",
+          "match": [
+            "Minimoog Model D"
+          ],
+          "sources": [
+            {
+              "title": "Minimoog - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Minimoog"
+            },
+            {
+              "title": "The Classic Sound of the Moog Ladder Filter - ProSoundWeb",
+              "url": "https://www.prosoundweb.com/the-classic-sound-of-the-moog-ladder-filter/"
+            }
+          ]
+        },
+        {
+          "id": "minimoog-voyager",
+          "name": "Moog Minimoog Voyager",
+          "y": 2002,
+          "co": "moog",
+          "coName": null,
+          "by": [],
+          "t": "2001년 공개되고 2002년 출하된 Minimoog의 새 모델.",
+          "match": [
+            "Minimoog Voyager"
+          ],
+          "sources": [
+            {
+              "title": "The Classic Sound of the Moog Ladder Filter - ProSoundWeb",
+              "url": "https://www.prosoundweb.com/the-classic-sound-of-the-moog-ladder-filter/"
+            },
+            {
+              "title": "Minimoog - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Minimoog"
+            }
+          ]
+        },
+        {
+          "id": "minimoog-model-d-2016",
+          "name": "Minimoog Model D 재발매",
+          "y": 2016,
+          "co": "moog",
+          "coName": null,
+          "by": [],
+          "t": "Moog가 2016년 다시 생산한 Model D로, 2017년 8월 무렵 생산을 마쳤다. 2022년에 다시 재발매되었다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Minimoog - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Minimoog"
+            }
+          ]
+        },
+        {
+          "id": "roland-se-02",
+          "name": "Roland SE-02",
+          "y": 2017,
+          "co": "roland",
+          "coName": null,
+          "by": [],
+          "t": "Minimoog를 본떠 만든 소형 아날로그 신디사이저.",
+          "match": [
+            "SE-02"
+          ],
+          "sources": [
+            {
+              "title": "Minimoog - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Minimoog"
+            }
+          ]
+        },
+        {
+          "id": "arp-2600",
+          "name": "ARP 2600 (4012 필터)",
+          "y": 1971,
+          "co": "arp",
+          "coName": null,
+          "by": [
+            "Alan R. Pearlman",
+            "Dennis Colin"
+          ],
+          "t": "Alan R. Pearlman과 Dennis Colin이 만든 세미모듈러 신디사이저. 1976년까지 만든 2600은 Moog 트랜지스터 래더를 흉내 낸 4012 필터를 썼다.",
+          "match": [
+            "ARP 2600"
+          ],
+          "sources": [
+            {
+              "title": "ARP 2600 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARP_2600"
+            }
+          ]
+        },
+        {
+          "id": "arp-2601-4072",
+          "name": "ARP 2601 V2.0 (4072 필터)",
+          "y": 1977,
+          "co": "arp",
+          "coName": null,
+          "by": [],
+          "t": "1977년 4072 필터를 넣어 나온 판.",
+          "match": [],
+          "sources": [
+            {
+              "title": "ARP 2600 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARP_2600"
+            }
+          ]
+        },
+        {
+          "id": "korg-arp-2600-fs",
+          "name": "Korg ARP 2600 FS",
+          "y": 2020,
+          "co": "korg",
+          "coName": null,
+          "by": [],
+          "t": "1972년 회색 판 ARP 2600을 충실히 재현했다고 밝힌 Korg의 재발매.",
+          "match": [],
+          "sources": [
+            {
+              "title": "ARP 2600 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARP_2600"
+            }
+          ]
+        },
+        {
+          "id": "behringer-2600",
+          "name": "Behringer 2600",
+          "y": 2020,
+          "co": "behringer",
+          "coName": null,
+          "by": [],
+          "t": "Behringer가 ARP 2600을 바탕으로 손본 자체 판.",
+          "match": [
+            "Behringer 2600"
+          ],
+          "sources": [
+            {
+              "title": "ARP 2600 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARP_2600"
+            }
+          ]
+        },
+        {
+          "id": "musonics-sonic-v",
+          "name": "muSonics Sonic V",
+          "y": 1970,
+          "co": null,
+          "coName": "muSonics",
+          "by": [
+            "Gene Zumcheck"
+          ],
+          "t": "Gene Zumcheck가 설계한 일체형 신디사이저로, 트랜지스터 래더 대신 다이오드 래더 로우패스 필터를 써서 Moog 특허를 피했다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Moog Sonic 6 (Retrozone) - Sound On Sound",
+              "url": "https://www.soundonsound.com/reviews/moog-sonic-6"
+            }
+          ]
+        },
+        {
+          "id": "moog-sonic-6",
+          "name": "Moog Sonic 6",
+          "y": 1972,
+          "co": "moog",
+          "coName": null,
+          "by": [
+            "Gene Zumcheck"
+          ],
+          "t": "Sonic V를 고쳐 다시 내놓은 모델. 초기 제품은 다이오드 래더를 그대로 썼으나 일련번호 1264 이후로는 Moog 트랜지스터 래더를 넣었다.",
+          "match": [],
+          "sources": [
+            {
+              "title": "Moog Sonic 6 (Retrozone) - Sound On Sound",
+              "url": "https://www.soundonsound.com/reviews/moog-sonic-6"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "moog-904a-ladder",
+          "to": "minimoog-model-d",
+          "rel": "derived",
+          "y": 1970,
+          "t": "Minimoog 필터는 모듈러 신디사이저의 필터를 직접 옮겨 온 것이다.",
+          "sources": [
+            {
+              "title": "The Classic Sound of the Moog Ladder Filter - ProSoundWeb",
+              "url": "https://www.prosoundweb.com/the-classic-sound-of-the-moog-ladder-filter/"
+            }
+          ]
+        },
+        {
+          "from": "minimoog-model-d",
+          "to": "minimoog-voyager",
+          "rel": "variant",
+          "y": 2002,
+          "t": "Minimoog를 새로 설계해 이은 모델.",
+          "sources": [
+            {
+              "title": "Minimoog - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Minimoog"
+            },
+            {
+              "title": "The Classic Sound of the Moog Ladder Filter - ProSoundWeb",
+              "url": "https://www.prosoundweb.com/the-classic-sound-of-the-moog-ladder-filter/"
+            }
+          ]
+        },
+        {
+          "from": "minimoog-model-d",
+          "to": "minimoog-model-d-2016",
+          "rel": "reissue",
+          "y": 2016,
+          "t": "Moog가 Model D를 기능을 더해 재발매했다.",
+          "sources": [
+            {
+              "title": "Minimoog - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Minimoog"
+            }
+          ]
+        },
+        {
+          "from": "minimoog-model-d",
+          "to": "roland-se-02",
+          "rel": "inspired",
+          "y": 2017,
+          "t": "Minimoog를 본떠 만든 신디사이저로 소개된다.",
+          "sources": [
+            {
+              "title": "Minimoog - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Minimoog"
+            }
+          ]
+        },
+        {
+          "from": "moog-904a-ladder",
+          "to": "arp-2600",
+          "rel": "derived",
+          "y": 1971,
+          "t": "2600의 4012 필터는 Moog 트랜지스터 래더 필터를 흉내 낸 것이었고, 특허 분쟁 끝에 법정 밖에서 합의되었다.",
+          "sources": [
+            {
+              "title": "ARP 2600 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARP_2600"
+            }
+          ]
+        },
+        {
+          "from": "arp-2600",
+          "to": "arp-2601-4072",
+          "rel": "variant",
+          "y": 1977,
+          "t": "필터를 4012에서 4072로 바꾼 판.",
+          "sources": [
+            {
+              "title": "ARP 2600 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARP_2600"
+            }
+          ]
+        },
+        {
+          "from": "arp-2600",
+          "to": "korg-arp-2600-fs",
+          "rel": "reissue",
+          "y": 2020,
+          "t": "Korg가 1972년형 2600을 재현해 다시 내놓았다.",
+          "sources": [
+            {
+              "title": "ARP 2600 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARP_2600"
+            }
+          ]
+        },
+        {
+          "from": "arp-2600",
+          "to": "behringer-2600",
+          "rel": "clone",
+          "y": 2020,
+          "t": "Behringer가 ARP 2600의 자체 변형판을 냈다.",
+          "sources": [
+            {
+              "title": "ARP 2600 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARP_2600"
+            }
+          ]
+        },
+        {
+          "from": "moog-904a-ladder",
+          "to": "musonics-sonic-v",
+          "rel": "inspired",
+          "y": 1970,
+          "t": "트랜지스터 래더 특허를 피하려고 다이오드로 사다리를 꾸민 필터를 썼다.",
+          "sources": [
+            {
+              "title": "Moog Sonic 6 (Retrozone) - Sound On Sound",
+              "url": "https://www.soundonsound.com/reviews/moog-sonic-6"
+            }
+          ]
+        },
+        {
+          "from": "musonics-sonic-v",
+          "to": "moog-sonic-6",
+          "rel": "variant",
+          "y": 1972,
+          "t": "Sonic V를 Sonic 6로 다시 내놓았고, 후기 생산분부터 Moog 래더 필터로 바꿨다.",
+          "sources": [
+            {
+              "title": "Moog Sonic 6 (Retrozone) - Sound On Sound",
+              "url": "https://www.soundonsound.com/reviews/moog-sonic-6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Classic Sound of the Moog Ladder Filter - ProSoundWeb",
+          "url": "https://www.prosoundweb.com/the-classic-sound-of-the-moog-ladder-filter/"
+        },
+        {
+          "title": "Moog synthesizer - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Moog_synthesizer"
+        },
+        {
+          "title": "ARP 2600 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/ARP_2600"
+        },
+        {
+          "title": "Minimoog - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Minimoog"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+ "part": "guitar",
+ "country": "intl",
+ "artists": [
+  {
+   "name": "Joe Pass"
+  },
+  {
+   "name": "Jim Hall"
+  },
+  {
+   "name": "Kenny Burrell"
+  },
+  {
+   "name": "Pat Martino"
+  },
+  {
+   "name": "John Abercrombie"
+  },
+  {
+   "name": "Kurt Rosenwinkel"
+  },
+  {
+   "name": "Julian Lage"
+  },
+  {
+   "name": "Lionel Loueke"
+  },
+  {
+   "name": "Emily Remler"
+  },
+  {
+   "name": "Barney Kessel"
+  },
+  {
+   "name": "Jimmy Herring"
+  },
+  {
+   "name": "Scott Henderson"
+  },
+  {
+   "name": "Frank Gambale"
+  },
+  {
+   "name": "Tommy Emmanuel"
+  },
+  {
+   "name": "Andy McKee"
+  },
+  {
+   "name": "Paco de Lucía"
+  },
+  {
+   "name": "Doc Watson"
+  },
+  {
+   "name": "Tony Rice"
+  },
+  {
+   "name": "Albert Lee"
+  },
+  {
+   "name": "Danny Gatton"
+  },
+  {
+   "name": "Glen Campbell"
+  },
+  {
+   "name": "Kenny Wayne Shepherd"
+  },
+  {
+   "name": "Eric Gales"
+  },
+  {
+   "name": "Jimmie Vaughan"
+  },
+  {
+   "name": "Sonny Landreth"
+  },
+  {
+   "name": "Keb' Mo'"
+  },
+  {
+   "name": "Taj Mahal"
+  },
+  {
+   "name": "Jeff Buckley"
+  },
+  {
+   "name": "Elliott Smith"
+  },
+  {
+   "name": "Tom Petty"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "part": "keys",
+ "country": "intl",
+ "artists": [
+  {
+   "name": "Ray Charles",
+   "rank": "MusicRadar27 #9"
+  },
+  {
+   "name": "Richard Barbieri",
+   "rank": "MusicRadar27 #12"
+  },
+  {
+   "name": "Steve Winwood",
+   "rank": "MusicRadar27 #17"
+  },
+  {
+   "name": "George Duke",
+   "rank": "MusicRadar27 #19"
+  },
+  {
+   "name": "Nicky Hopkins",
+   "rank": "MusicRadar27 #21"
+  },
+  {
+   "name": "Vadim Pruzhanov",
+   "rank": "MusicRadar27 #23"
+  },
+  {
+   "name": "Billy Currie",
+   "rank": "MusicRadar27 #24"
+  },
+  {
+   "name": "Ramsey Lewis",
+   "rank": "MusicRadar27 #25"
+  },
+  {
+   "name": "Lonnie Liston Smith",
+   "rank": "MusicRadar27 #26"
+  },
+  {
+   "name": "Frank McComb",
+   "rank": "MusicRadar27 #27"
+  },
+  {
+   "name": "Derek Sherinian",
+   "rank": "MusicRadar21stC #1"
+  },
+  {
+   "name": "Jacob Collier",
+   "rank": "MusicRadar21stC #3"
+  },
+  {
+   "name": "Woody Goss",
+   "rank": "MusicRadar21stC #4"
+  },
+  {
+   "name": "Shaun Martin",
+   "rank": "MusicRadar21stC #8"
+  },
+  {
+   "name": "Ben Folds",
+   "rank": "MusicRadar21stC #9"
+  },
+  {
+   "name": "Alicia Keys",
+   "rank": "MusicRadar21stC #10"
+  },
+  {
+   "name": "Mark Kelly",
+   "rank": "MusicRadar80s90s #3"
+  },
+  {
+   "name": "Vince Clarke",
+   "rank": "MusicRadar80s90s #4"
+  },
+  {
+   "name": "Nick Rhodes",
+   "rank": "MusicRadar80s90s #5"
+  },
+  {
+   "name": "Howard Jones",
+   "rank": "MusicRadar80s90s #7"
+  },
+  {
+   "name": "David Paich",
+   "rank": "MusicRadar80s90s #8"
+  },
+  {
+   "name": "Thomas Dolby",
+   "rank": "MusicRadar80s90s #9"
+  },
+  {
+   "name": "Martin Gore",
+   "rank": "MusicRadar80s90s #10"
+  },
+  {
+   "name": "Dave Greenfield",
+   "rank": "supplement"
+  },
+  {
+   "name": "Al Kooper",
+   "rank": "supplement"
+  },
+  {
+   "name": "Dr. John",
+   "rank": "supplement"
+  },
+  {
+   "name": "Jens Johansson",
+   "rank": "supplement"
+  },
+  {
+   "name": "Patrick Moraz",
+   "rank": "supplement"
+  },
+  {
+   "name": "Geoff Downes",
+   "rank": "supplement"
+  }
+ ]
+}

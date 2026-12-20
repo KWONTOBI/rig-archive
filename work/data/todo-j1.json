@@ -1,0 +1,246 @@
+{
+ "part": "mixed",
+ "country": "jp",
+ "artists": [
+  {
+   "name": "Takeshi Terauchi",
+   "ja": "寺内タケシ",
+   "part": "guitar",
+   "band": "寺内タケシとブルージーンズ",
+   "era": "1960s",
+   "source": "famous artist (エレキの神様)"
+  },
+  {
+   "name": "Hiroshi Kamayatsu",
+   "ja": "かまやつひろし",
+   "part": "guitar",
+   "band": "ザ・スパイダース",
+   "era": "1960s",
+   "source": "famous band (GS)"
+  },
+  {
+   "name": "Takayuki Inoue",
+   "ja": "井上堯之",
+   "part": "guitar",
+   "band": "ザ・スパイダース / PYG",
+   "era": "1960s",
+   "source": "famous band (GS)"
+  },
+  {
+   "name": "Katsuo Ohno",
+   "ja": "大野克夫",
+   "part": "keys",
+   "band": "ザ・スパイダース / PYG",
+   "era": "1960s",
+   "source": "famous band (GS)"
+  },
+  {
+   "name": "Shigeru Narumo",
+   "ja": "成毛滋",
+   "part": "guitar",
+   "band": "フライド・エッグ",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Hideki Ishima",
+   "ja": "石間秀機",
+   "part": "guitar",
+   "band": "フラワー・トラベリン・バンド",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takashi Mizutani",
+   "ja": "水谷孝",
+   "part": "guitar",
+   "band": "裸のラリーズ",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Keiji Haino",
+   "ja": "灰野敬二",
+   "part": "guitar",
+   "band": "不失者",
+   "era": "1970s",
+   "source": "Rolling Stone 250 Greatest Guitarists #214"
+  },
+  {
+   "name": "Haruomi Hosono",
+   "ja": "細野晴臣",
+   "part": "bass",
+   "band": "はっぴいえんど / YMO",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Shigeru Suzuki",
+   "ja": "鈴木茂",
+   "part": "guitar",
+   "band": "はっぴいえんど / ティン・パン・アレー",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Takashi Matsumoto",
+   "ja": "松本隆",
+   "part": "drums",
+   "band": "はっぴいえんど",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yukihiro Takahashi",
+   "ja": "高橋幸宏",
+   "part": "drums",
+   "band": "サディスティック・ミカ・バンド / YMO",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Masayoshi Takanaka",
+   "ja": "高中正義",
+   "part": "guitar",
+   "band": "サディスティック・ミカ・バンド / ソロ",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Char",
+   "ja": "Char (竹中尚人)",
+   "part": "guitar",
+   "band": "ソロ / Pink Cloud",
+   "era": "1970s",
+   "source": "famous artist (ギター・マガジン「ニッポンの偉大なギタリスト100」上位常連)"
+  },
+  {
+   "name": "Kazumi Watanabe",
+   "ja": "渡辺香津美",
+   "part": "guitar",
+   "band": "ソロ / KYLYN",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Kenji Omura",
+   "ja": "大村憲司",
+   "part": "guitar",
+   "band": "ソロ / YMOサポート",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Ryo Kawasaki",
+   "ja": "川崎燎",
+   "part": "guitar",
+   "band": "ソロ",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Tatsuro Yamashita",
+   "ja": "山下達郎",
+   "part": "guitar",
+   "band": "シュガー・ベイブ / ソロ",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Shuichi \"Ponta\" Murakami",
+   "ja": "村上\"ポンタ\"秀一",
+   "part": "drums",
+   "band": "セッション",
+   "era": "1970s",
+   "source": "famous session player"
+  },
+  {
+   "name": "Tsugutoshi Goto",
+   "ja": "後藤次利",
+   "part": "bass",
+   "band": "サディスティックス / セッション",
+   "era": "1970s",
+   "source": "famous session player"
+  },
+  {
+   "name": "Yoshihiro Naruse",
+   "ja": "鳴瀬喜博",
+   "part": "bass",
+   "band": "カシオペア / 金子マリ&バックスバニー",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Yuji Ohno",
+   "ja": "大野雄二",
+   "part": "keys",
+   "band": "ソロ (ルパン三世)",
+   "era": "1970s",
+   "source": "famous artist"
+  },
+  {
+   "name": "Issei Noro",
+   "ja": "野呂一生",
+   "part": "guitar",
+   "band": "カシオペア",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Tetsuo Sakurai",
+   "ja": "櫻井哲夫",
+   "part": "bass",
+   "band": "カシオペア",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Minoru Mukaiya",
+   "ja": "向谷実",
+   "part": "keys",
+   "band": "カシオペア",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Masahiro Andoh",
+   "ja": "安藤正容",
+   "part": "guitar",
+   "band": "T-SQUARE",
+   "era": "1970s",
+   "source": "famous band"
+  },
+  {
+   "name": "Akira Jimbo",
+   "ja": "神保彰",
+   "part": "drums",
+   "band": "カシオペア",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hirotaka Izumi",
+   "ja": "和泉宏隆",
+   "part": "keys",
+   "band": "T-SQUARE",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Mitsuru Sutoh",
+   "ja": "須藤満",
+   "part": "bass",
+   "band": "T-SQUARE",
+   "era": "1980s",
+   "source": "famous band"
+  },
+  {
+   "name": "Hiroyuki Noritake",
+   "ja": "則竹裕之",
+   "part": "drums",
+   "band": "T-SQUARE",
+   "era": "1980s",
+   "source": "famous band"
+  }
+ ]
+}
