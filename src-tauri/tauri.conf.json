@@ -1,9 +1,9 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "Rig Archive",
-  "mainBinaryName": "rig-archive",
+  "productName": "Rig n Roll",
+  "mainBinaryName": "rig-n-roll",
   "version": "1.0.0",
-  "identifier": "com.rigarchive.app",
+  "identifier": "com.rignroll.app",
   "build": {
     "frontendDist": "../web"
   },
@@ -12,7 +12,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "rig 아카이브",
+        "title": "Rig n' Roll",
         "width": 1280,
         "height": 820,
         "minWidth": 360,
@@ -32,7 +32,7 @@
     "category": "Music",
     "shortDescription": "뮤지션의 장비를 시기별로, 시그널 순서대로",
     "longDescription": "유명 뮤지션이 녹음과 공연에서 쓴 장비를 시기별로, 소리가 지나가는 순서대로 정리한 장비 도감입니다. 책처럼 옆으로 넘겨 봅니다.",
-    "copyright": "© 2026 Rig Archive",
+    "copyright": "© 2026 Rig n' Roll",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

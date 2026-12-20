@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>rig 아카이브</title>
+<title>Rig n' Roll</title>
 <meta name="claude:search" content="뮤지션 이름을 검색하면 시기별로 녹음과 라이브에서 쓴 기타, 이펙터, 앰프를 타임라인으로 보여주는 장비 아카이브 앱. 각 시기의 시그널 체인을 기타에서 앰프까지 그림 다이어그램으로 그리고, 장비를 누르면 국내외 중고 거래 시세를 찾아준다. 제조사 계보 화면에서는 첫 전기기타·첫 앰프·첫 신디사이저 같은 최초의 장비, 펜더·깁슨·마샬·롤랜드 등 제조사의 창업부터 현재까지 연표와 인수·분사 관계 지도, 장비를 설계한 엔지니어와 그 장비를 쓴 뮤지션의 연결을 보여준다. 어두운 앰프 토렉스 무대 위에 크림색 일러스트로 장비를 그린 화면.">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -450,7 +450,7 @@ body.all #view{display:none}
 <body>
 <header class="top" id="top">
  <div class="wrap">
-  <div class="bar1"><h1 class="logo" id="logo">rig 아카이브<small>뮤지션의 장비를 시기별로, 시그널 순서대로</small></h1>
+  <div class="bar1"><h1 class="logo" id="logo">Rig n' Roll<small>뮤지션의 장비를 시기별로, 시그널 순서대로</small></h1>
   <form id="f" role="search">
    <input id="q" name="q" type="search" placeholder="뮤지션·제조사·엔지니어 (예: 존 메이어, 김도균, 펜더)" autocomplete="off" aria-label="뮤지션, 제조사, 엔지니어 이름">
    <button class="go" type="submit">찾기</button>
@@ -1535,7 +1535,7 @@ function savedPage(){const l=BMK(),hs=(store.get('rig:hist')||[]).filter(x=>!l.s
  view.innerHTML=`<div class="head"><div><h2>책갈피</h2><div class="role">꽂아 둔 페이지 ${l.length}곳</div><p>뮤지션, 제조사, 개조 악기 페이지를 보다가 위쪽 책갈피 단추를 누르면 여기에 모입니다. 책갈피와 최근 기록은 이 기기 안에만 저장되고 어디로도 보내지지 않습니다.</p></div></div>
  <section class="sec"><h3>꽂아 둔 페이지</h3>${l.length?`<div class="saved-l">${l.map(x=>item(x,1)).join('')}</div>`:'<p class="lead">아직 꽂아 둔 페이지가 없어요.</p>'}</section>
  <section class="sec"><h3>최근 본 페이지</h3>${hs.length?`<div class="saved-l">${hs.map(x=>item(x,0)).join('')}</div><p style="margin-top:14px"><button class="btn2" data-histclr="1">최근 기록 지우기</button></p>`:'<p class="lead">아직 기록이 없어요.</p>'}</section>`}
-const APP_VER='1.0.0',CONTACT='';
+const APP_VER='1.0.0',CONTACT='yourrignroll@gmail.com';
 function aboutPage(){const nPh=Object.keys(PH).length,nMp=MODS.filter(m=>m.photo).length;
  view.innerHTML=`<div class="head"><div><h2>앱 정보</h2><div class="role">버전 ${APP_VER}</div><p>유명 뮤지션이 녹음과 공연에서 쓴 장비를 시기별로, 소리가 지나가는 순서대로 정리한 장비 도감입니다. 뮤지션 ${ALL.filter(a=>!a.ai).length}명, 제조사 ${CO.length}곳, 개조 악기 기록 ${MODS.length}건을 담았습니다.</p></div></div>
  <section class="sec abt"><h3>넘겨 보는 법</h3><ul><li>화면을 왼쪽으로 밀면 다음 쪽, 오른쪽으로 밀면 앞 쪽으로 넘어갑니다.</li><li>키보드의 ←, → 키나 트랙패드를 옆으로 쓸어도 넘어갑니다.</li><li>아래쪽 막대는 지금 몇 쪽을 보고 있는지 알려 줍니다.</li><li>마음에 드는 페이지는 위쪽 책갈피 단추로 꽂아 두세요.</li></ul></section>

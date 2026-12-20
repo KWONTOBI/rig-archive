@@ -1,8 +1,8 @@
 [package]
 name = "rig-archive"
 version = "1.0.0"
-description = "rig 아카이브 - 뮤지션 장비 도감"
-authors = ["Rig Archive"]
+description = "Rig n' Roll - 뮤지션 장비 도감"
+authors = ["Rig n' Roll"]
 license = "UNLICENSED"
 edition = "2021"
 rust-version = "1.77.2"

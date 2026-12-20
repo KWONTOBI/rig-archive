@@ -21,8 +21,8 @@
 1. `src-tauri/tauri.conf.json`의 `"version"`을 올립니다(예: `1.0.0` → `1.0.1`).
 2. GitHub 저장소 → **Releases** → **Draft a new release** → **Choose a tag**에 `v1.0.1` 입력 → Create new tag → **Publish release**.
 3. 10~30분 뒤 그 릴리스 아래에 파일이 붙습니다.
-   - `RigArchive-1.0.1-android.apk` : 안드로이드
-   - `Rig Archive_1.0.1_x64-setup.exe` : 윈도우
+   - `RignRoll-1.0.1-android.apk` : 안드로이드
+   - `Rig n Roll_1.0.1_x64-setup.exe` : 윈도우
 
 진행 상황은 저장소의 **Actions** 탭에서 볼 수 있습니다. 빨간 X가 뜨면 Claude에게 그 화면 주소를 알려 주세요.
 

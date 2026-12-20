@@ -3,8 +3,8 @@
 아이폰과 맥 앱은 **Mac 컴퓨터와 Xcode**(애플의 무료 개발 프로그램)가 있어야 만들 수 있습니다.
 아래 순서를 한 번만 따라 하면 되고, 다음 업데이트부터는 3단계와 5단계만 반복합니다.
 
-> 앱 이름이 정해지면 `src-tauri/tauri.conf.json`의 `productName`과 `identifier`를 먼저 바꿔야 합니다.
-> `identifier`(예: `com.rigarchive.app`)는 애플에 한 번 등록하면 **영영 바꿀 수 없습니다.**
+> 앱 이름은 **Rig n' Roll**, 번들 ID(identifier)는 **`com.rignroll.app`** 입니다.
+> 번들 ID는 애플에 한 번 등록하면 **영영 바꿀 수 없으니** 아래 모든 곳에 똑같이 적습니다.
 
 ---
 
@@ -49,7 +49,7 @@ cd 저장소이름 && npm ci
 2. 오른쪽 위 **App ID Prefix**(10자리 영문·숫자)가 팀 ID입니다. 적어 둡니다.
 3. https://appstoreconnect.apple.com → 나의 앱 → `+` → 새로운 앱
    - 플랫폼: iOS와 macOS 둘 다 체크
-   - 기본 언어: 한국어, 번들 ID: 위에서 만든 것, SKU: 아무 영문(예: `rigarchive1`)
+   - 이름: `Rig n' Roll`, 기본 언어: 한국어, 번들 ID: `com.rignroll.app`, SKU: 아무 영문(예: `rignroll1`)
 4. 가격: **무료**(가격 및 사용 가능 여부 → 0원).
 
 ## 3단계. 아이폰 앱 만들기
@@ -83,12 +83,12 @@ npx tauri build --bundles app --target universal-apple-darwin --config src-tauri
 ```
 
 ```bash
-xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (팀ID)" --component "src-tauri/target/universal-apple-darwin/release/bundle/macos/Rig Archive.app" /Applications RigArchive.pkg
+xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (팀ID)" --component "src-tauri/target/universal-apple-darwin/release/bundle/macos/Rig n Roll.app" /Applications RignRoll.pkg
 ```
 
-(앱 이름을 바꾸면 `Rig Archive.app` 부분도 새 이름으로 바뀝니다. 인증서 정확한 이름은 키체인 접근 앱에서 확인합니다.)
+(인증서의 정확한 이름은 키체인 접근 앱에서 확인합니다.)
 
-5. 만들어진 `RigArchive.pkg`를 Transporter로 올립니다.
+5. 만들어진 `RignRoll.pkg`를 Transporter로 올립니다.
 
 ## 5단계. 심사 제출 (App Store Connect)
 
@@ -96,17 +96,17 @@ xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (팀ID)" --
 |---|---|
 | 카테고리 | 음악 (보조: 참고) |
 | 연령 등급 | 모든 질문 "없음" → 4+ |
-| 개인정보 처리방침 URL | GitHub Pages 주소/privacy.html |
-| 지원 URL | GitHub Pages 주소 |
+| 개인정보 처리방침 URL | https://kwontobi.github.io/rig-archive/privacy.html |
+| 지원 URL | https://kwontobi.github.io/rig-archive/ |
 | 앱이 수집하는 데이터 | **데이터를 수집하지 않음** |
 | 수출 규정(암호화) | 이미 앱에 "사용 안 함"으로 넣어 두어 다시 묻지 않습니다 |
-| 저작권 | 2026 본인 이름 |
+| 저작권 | 2026 Rig n' Roll |
 | 스크린샷 | 아이폰 6.9인치(1320×2868) 3장 이상, 맥(2880×1800 등) 1장 이상 |
 
 **심사 메모(App Review Information → Notes)에 붙여 넣을 글(영어):**
 
 ```
-Rig Archive is an offline, illustrated reference book of the instruments, amps and effects that well-known musicians used, organized by era and signal chain. All text, photos and fonts are bundled in the app; it makes no network requests and collects no data. Pages are turned like a book (swipe left/right, or arrow keys on Mac). Photos are from Wikimedia Commons under free licenses, credited per photo in About > Photo & font credits. Product names and trademarks belong to their owners; the app is not affiliated with any manufacturer, musician or marketplace. External links (sources, marketplace searches) open in the system browser.
+Rig n' Roll is an offline, illustrated reference book of the instruments, amps and effects that well-known musicians used, organized by era and signal chain. All text, photos and fonts are bundled in the app; it makes no network requests and collects no data. Pages are turned like a book (swipe left/right, or arrow keys on Mac). Photos are from Wikimedia Commons under free licenses, credited per photo in About > Photo & font credits. Product names and trademarks belong to their owners; the app is not affiliated with any manufacturer, musician or marketplace. External links (sources, marketplace searches) open in the system browser.
 ```
 
 ## 자주 거절되는 이유와 대비해 둔 것
