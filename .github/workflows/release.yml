@@ -98,18 +98,38 @@ jobs:
             echo "::error::서명 열쇠가 없습니다. 저장소 Settings > Secrets 에 ANDROID_KEY_BASE64, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD 를 넣어 주세요."
             exit 1
           fi
+          # 붙여 넣을 때 딸려 들어간 앞뒤 공백·줄바꿈은 지웁니다.
+          KEY_ALIAS=$(printf '%s' "$KEY_ALIAS" | tr -d '\r\n' | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')
+          KEY_PASS=$(printf '%s' "$KEY_PASS" | tr -d '\r\n' | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')
+          export KEY_PASS
+          KS="$RUNNER_TEMP/release.jks"
+          if ! printf '%s' "$KEY_B64" | tr -d '[:space:]' | base64 -d > "$KS" 2>/dev/null; then
+            echo "::error::ANDROID_KEY_BASE64 값이 잘못됐습니다. ANDROID-SECRETS.txt 의 ANDROID_KEY_BASE64 아래 긴 글자만 처음부터 끝까지 그대로 넣어 주세요."
+            exit 1
+          fi
+          if ! OUT=$(keytool -list -keystore "$KS" -storepass:env KEY_PASS 2>&1); then
+            if printf '%s' "$OUT" | grep -qi 'password was incorrect'; then
+              echo "::error::ANDROID_KEY_PASSWORD 값이 맞지 않습니다. ANDROID-SECRETS.txt 의 ANDROID_KEY_PASSWORD 아래 줄을 그대로 넣어 주세요."
+            else
+              echo "::error::ANDROID_KEY_BASE64 값이 잘렸거나 다른 값입니다. ANDROID-SECRETS.txt 의 ANDROID_KEY_BASE64 아래 긴 글자 전체를 빠짐없이 넣어 주세요."
+            fi
+            exit 1
+          fi
+          if ! keytool -list -keystore "$KS" -storepass:env KEY_PASS -alias "$KEY_ALIAS" > /dev/null 2>&1; then
+            echo "::error::ANDROID_KEY_ALIAS 값이 맞지 않습니다. rigrelease 라고만 넣어 주세요."
+            exit 1
+          fi
           BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           APK=$(find src-tauri/gen/android/app/build/outputs/apk -name '*release-unsigned.apk' | head -1)
           echo "unsigned: $APK"
-          printf '%s' "$KEY_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
           VER=$(node -p "require('./src-tauri/tauri.conf.json').version")
           mkdir -p dist
           "$BT/zipalign" -f -p 4 "$APK" "$RUNNER_TEMP/aligned.apk"
-          "$BT/apksigner" sign --ks "$RUNNER_TEMP/release.jks" --ks-key-alias "$KEY_ALIAS" \
+          "$BT/apksigner" sign --ks "$KS" --ks-key-alias "$KEY_ALIAS" \
             --ks-pass env:KEY_PASS --key-pass env:KEY_PASS \
             --out "dist/RignRoll-${VER}-android.apk" "$RUNNER_TEMP/aligned.apk"
           "$BT/apksigner" verify "dist/RignRoll-${VER}-android.apk"
-          rm -f "$RUNNER_TEMP/release.jks"
+          rm -f "$KS"
           ls -la dist
       - uses: actions/upload-artifact@v4
         with:
