@@ -22,6 +22,12 @@ xcode-select --install
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 
+(중간에 `1) Proceed with standard installation` 을 묻으면 그냥 **Enter**를 누릅니다. 끝나면 아래 한 줄을 붙여 넣거나 터미널을 껐다 켭니다.)
+
+```bash
+source "$HOME/.cargo/env"
+```
+
 ```bash
 rustup target add aarch64-apple-ios x86_64-apple-darwin aarch64-apple-darwin
 ```
