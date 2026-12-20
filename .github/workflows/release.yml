@@ -83,6 +83,9 @@ jobs:
         run: |
           npx tauri android init --ci
           npx tauri icon art/app-icon.png
+          # 홈 화면 이름에 아포스트로피 넣기 (Rig n' Roll)
+          sed -i "s/\"Rig n Roll\"/\"Rig n' Roll\"/g" src-tauri/gen/android/app/src/main/res/values/strings.xml
+          cat src-tauri/gen/android/app/src/main/res/values/strings.xml
       - name: Build APK
         run: npx tauri android build --apk
       - name: Sign APK
