@@ -71,6 +71,7 @@ jobs:
           yes | "$SDKM" --licenses > /dev/null || true
           "$SDKM" --install "ndk;${NDK_VERSION}" > /dev/null
           ls "$ANDROID_HOME/ndk"
+          echo "NDK_HOME=$ANDROID_HOME/ndk/${NDK_VERSION}" >> "$GITHUB_ENV"
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: aarch64-linux-android,armv7-linux-androideabi,i686-linux-android,x86_64-linux-android
@@ -79,14 +80,10 @@ jobs:
           workspaces: src-tauri
       - run: npm ci
       - name: Prepare Android project
-        env:
-          NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/${{ env.NDK_VERSION }}
         run: |
           npx tauri android init --ci
           npx tauri icon art/app-icon.png
       - name: Build APK
-        env:
-          NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/${{ env.NDK_VERSION }}
         run: npx tauri android build --apk
       - name: Sign APK
         env:
