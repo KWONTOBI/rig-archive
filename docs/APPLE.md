@@ -32,15 +32,17 @@ brew install node cocoapods
 
 (`brew`가 없다고 나오면 https://brew.sh 첫 화면의 한 줄을 먼저 붙여 넣습니다.)
 
-4. 이 저장소를 받습니다(GitHub Desktop 앱으로 Clone 해도 됩니다).
+4. 이 저장소를 홈 폴더에 받습니다.
 
 ```bash
-git clone https://github.com/계정이름/저장소이름.git
+cd ~ && git clone https://github.com/KWONTOBI/rig-archive.git
 ```
 
 ```bash
-cd 저장소이름 && npm ci
+cd ~/rig-archive && npm ci
 ```
+
+다음부터 터미널을 새로 열면 `cd ~/rig-archive` 를 먼저 입력하고, 최신 내용은 `git pull` 로 받습니다.
 
 ## 2단계. 애플 웹사이트에서 등록 (처음 한 번)
 
