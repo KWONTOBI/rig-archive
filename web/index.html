@@ -376,6 +376,7 @@ body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:clip
 .go{height:40px;padding:0 16px;border-radius:9px}
 #sug{top:46px;max-height:min(60vh,440px);overflow:auto}
 .ib{flex:none;width:40px;height:40px;border-radius:10px;border:1px solid #4a423a;background:transparent;color:var(--cream);display:grid;place-items:center;padding:0}
+.ib[hidden]{display:none}.bkb{margin-right:2px}
 .ib svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .ib[aria-pressed=true] svg{fill:currentColor}
 .ib[aria-pressed=true]{color:#ffb4a8;border-color:#ffb4a8}
@@ -457,7 +458,7 @@ body.all #view{display:none}
 <body>
 <header class="top" id="top">
  <div class="wrap">
-  <div class="bar1"><h1 class="logo" id="logo">Rig n' Roll<small>뮤지션의 장비를 시기별로, 시그널 순서대로</small></h1>
+  <div class="bar1"><button type="button" class="ib bkb" id="back" aria-label="뒤로" title="뒤로" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h1 class="logo" id="logo">Rig n' Roll<small>뮤지션의 장비를 시기별로, 시그널 순서대로</small></h1>
   <form id="f" role="search">
    <input id="q" name="q" type="search" placeholder="뮤지션·제조사·엔지니어 (예: 존 메이어, 김도균, 펜더)" autocomplete="off" aria-label="뮤지션, 제조사, 엔지니어 이름">
    <button class="go" type="submit">찾기</button>
@@ -768,7 +769,7 @@ function drawChips(){
  if(nk==='year'){chips.innerHTML=`<button class="chip" id="yrand" style="background:var(--red,#d63a2f);color:#fff;border-color:transparent">아무 해나 ↻</button>`+[1954,1965,1969,1977,1984,1991,2003].map(y=>`<button class="chip" data-go="year/${y}">${y}</button>`).join('');return}
  if(nk==='play'){chips.innerHTML=[['quiz','누구의 rig일까'],...(MODS.length?[['quiz/mod','누구의 개조 악기일까']]:[]),['vs','두 뮤지션 rig 비교']].map(([k,t])=>`<button class="chip" data-go="${k}" aria-pressed="${k==='vs'?/^vs/.test(coCur):coCur===k}">${t}</button>`).join('');return}
  if(nk==='mod'){chips.innerHTML=`<button class="chip" data-mr="1" style="background:var(--red,#d63a2f);color:#fff;border-color:transparent">아무 개조나 ↻</button><button class="chip" data-go="mod/all" aria-pressed="${coCur==='mod/all'}">전체 목록</button>`+(TECH.length?`<button class="chip" data-go="mod/tech" aria-pressed="${/^mod\/tech/.test(coCur)}">손본 사람들</button>`:'')+(M2P.length?`<button class="chip" data-go="mod/line" aria-pressed="${coCur==='mod/line'}">개조에서 제품으로</button>`:'')+Object.entries(MGRP).filter(([k])=>MODS.some(m=>mgOf(m)===k)).map(([k,t])=>`<button class="chip" data-go="mod/cat/${k}" aria-pressed="${coCur==='mod/cat/'+k}">${t}</button>`).join('');return}
- if(mode==='co'){chips.innerHTML=`<button class="chip" id="corand" style="background:var(--red,#d63a2f);color:#fff;border-color:transparent">아무 회사나 ↻</button>`+coTabs().map(([k,t])=>`<button class="chip" data-jump2="${k}" aria-pressed="${coCur==='co'&&CS===k}">${t}</button>`).join('')+(KOREA?`<button class="chip" data-go="kr">한국 악기 산업사</button>`:'');return}
+ if(mode==='co'&&nk!=='artist'){chips.innerHTML=`<button class="chip" id="corand" style="background:var(--red,#d63a2f);color:#fff;border-color:transparent">아무 회사나 ↻</button>`+coTabs().map(([k,t])=>`<button class="chip" data-jump2="${k}" aria-pressed="${coCur==='co'&&CS===k}">${t}</button>`).join('')+(KOREA?`<button class="chip" data-go="kr">한국 악기 산업사</button>`:'');return}
  const r=recent().filter(n=>!ALL.some(a=>a.name===n));
  chips.innerHTML=picks.map(a=>`<button class="chip" data-a="${esc(a.id)}" aria-pressed="${cur&&cur.id===a.id}">${esc(nm(a))} <small>${esc(PART[a.part]||'')}</small></button>`).join('')
   + r.slice(0,4).map(n=>`<button class="chip" data-r="${esc(n)}" aria-pressed="${cur&&cur.name===n}">${esc(n)}</button>`).join('')
@@ -809,17 +810,20 @@ async function loadData(){
  pickSome();drawChips();drawBrowse();if(CO.length&&cur&&mode==='artist')draw();route();
 }
 function route(){const id=decodeURIComponent(location.hash.slice(1));
- if(/^(co|eng|year|quiz|vs|circ|grp|kr|mod|saved|about|credits)(\/|$)/.test(id)){if(CO.length)openCo(id);else if(!view.querySelector('.head'))show(cur||ARTISTS[1],true);return}
+ if(/^(co|eng|year|quiz|vs|circ|grp|kr|mod|saved|about|credits|g)(\/|$)/.test(id)){if(CO.length)openCo(id);else if(!view.querySelector('.head'))show(cur||ARTISTS[1],true);return}
  if(id==='all'){if(mode==='co')setMode('artist');document.body.classList.add('all');drawChips();Book.top();return}
  if(!id){const w=document.body.classList.contains('all');document.body.classList.remove('all');if(mode==='co'){setMode('artist');draw()}if(w||mode!=='co')Book.top();return}
  const a=ALL.find(x=>x.id===id);if(a&&(a!==cur||mode!=='artist'||document.body.classList.contains('all')))show(a,true)}
 const flat=ch=>ch.flatMap(x=>Array.isArray(x)?x:[x]);
 const gearOf=(a,id)=>a.gear[id]||{name:id,cat:'other',desc:''};
 
-function show(a,fromHash){if(!a)return;const was=mode;cur=a;ei=0;setMode('artist');draw();$('#sug').innerHTML='';
+function saveHere(){try{history.replaceState({...(history.state||{}),y:Book.page(),ei:mode==='artist'&&!document.body.classList.contains('all')?ei:null},'',location.href)}catch(e){}}
+function hpush(url){history.pushState({d:((history.state&&history.state.d)||0)+1},'',url);bkSync()}
+function bkSync(){const b=$('#back');if(b)b.hidden=!(history.state&&history.state.d>0)}
+function show(a,fromHash){if(!a)return;if(!fromHash)saveHere();const was=mode;cur=a;ei=0;setMode('artist');draw();$('#sug').innerHTML='';
  document.body.classList.remove('all');if(fromHash){Book.top();return}
- if(!a.ai&&/^[a-z0-9-]+$/.test(a.id)){if(location.hash!=='#'+a.id)history[was==='co'?'pushState':'replaceState'](null,'','#'+a.id)}
- else if(was==='co')history.pushState(null,'',location.pathname+location.search);
+ if(!a.ai&&/^[a-z0-9-]+$/.test(a.id)){if(location.hash!=='#'+a.id)hpush('#'+a.id)}
+ else if(was==='co')hpush(location.pathname+location.search);
  Book.top()}
 function setMode(m){if(mode==='co'&&m!=='co'&&coCur)SCR[coCur]=Book.page();mode=m;const al=$('#all');if(al)al.style.display=m==='co'?'none':'';drawChips()}
 function draw(){
@@ -880,6 +884,33 @@ function openGear(id){
  <div class="price" id="price"></div>`;
  ov.classList.add('on');drawPrice(g);$('#close').focus();
 }
+function gearPage(id,aid){labIdx();
+ const ctx=aid&&AMAP[aid]&&AMAP[aid].eras?AMAP[aid]:null,own=ctx&&ctx.gear&&ctx.gear[id];
+ const base=GEAR[id]||own||((ALL.find(o=>o.gear&&o.gear[id])||{}).gear||{})[id];
+ if(!base){coHome();return}
+ const g=own?{...base,...own}:base;
+ const eras=ERAS.filter(x=>x.gs.includes(id)).sort((p,q)=>p.f-q.f||nm(p.a).localeCompare(nm(q.a),'ko'));
+ const mine=ctx?eras.filter(x=>x.a===ctx):[],rest=ctx?eras.filter(x=>x.a!==ctx):eras;
+ const cid=GCO[id],co=cid&&COM[cid],mods=MODG[id]||[];
+ const pair=new Map();for(const x of eras)for(const o of x.gs)if(o!==id&&GEAR[o])pair.set(o,(pair.get(o)||0)+1);
+ const along=[...pair].sort((p,q)=>q[1]-p[1]).slice(0,12).map(([o])=>o);
+ const sib=co?(COG[co.id]||[]).filter(o=>o!==id&&GEAR[o]&&!along.includes(o)).sort((p,q)=>(USE[q]?USE[q].size:0)-(USE[p]?USE[p].size:0)).slice(0,12):[];
+ const nA=new Set(eras.map(x=>x.a.id)).size;
+ const eraB=x=>`<button class="ye" data-ae="${esc(x.a.id)}:${x.a.eras.indexOf(x.e)}"><b>${esc(nm(x.a))}</b><span>${esc(x.e.title||'')}</span><small>${x.e.kind==='live'?'라이브':'녹음'} · ${x.f}${x.t>x.f?'–'+x.t:''}</small></button>`;
+ const P=PH[id];
+ view.innerHTML=`${ctx?`<div class="crumb"><button class="lk" data-a="${esc(ctx.id)}">← ${esc(nm(ctx))}의 rig</button></div>`:''}
+ <div class="head"><div><div class="small">${esc(CAT[g.cat]||'')}</div><h2>${esc(g.name)}</h2>${g.maker?`<div class="role">${esc(g.maker)}</div>`:''}</div></div>
+ ${P?`<figure class="hero ph"><img src="${esc(P.f)}" alt="${esc(P.t)} 사진"><figcaption>모델 예시 사진 · ${esc(P.t)} — 같은 모델의 예시이며, 뮤지션이 쓴 실물은 아닙니다.<br>사진: ${esc(P.a)} · ${esc(P.l)} · ${/^https:\/\//.test(P.u)?`<a href="${esc(P.u)}" target="_blank" rel="noopener">위키미디어 커먼즈</a>`:'위키미디어 커먼즈'}</figcaption></figure>`:`<div class="hero">${art(g.cat,g.color)}</div>`}
+ ${g.desc?`<p>${esc(g.desc)}</p>`:''}
+ <div class="tmn"><span><b>${nA}</b>명의 뮤지션</span><span><b>${eras.length}</b>번의 녹음·공연</span>${mods.length?`<span><b>${mods.length}</b>건의 개조</span>`:''}</div>
+ ${co?`<div class="cps" style="margin-top:14px">${coChip(co,' 연표 보기 →')}</div>`:''}
+ ${mine.length?`<section class="sec"><h3>${esc(nm(ctx))}${jo(nm(ctx),'이','가')} 쓴 시기</h3><div class="yl">${mine.map(eraB).join('')}</div></section>`:''}
+ ${rest.length?`<section class="sec"><h3>이 장비가 쓰인 ${ctx?'다른 ':''}녹음과 공연 · ${rest.length}</h3><div class="yl">${rest.map(eraB).join('')}</div></section>`:''}
+ ${mods.length?`<section class="sec"><h3>이 장비를 개조한 기록 · ${mods.length}건</h3><div class="mgrid">${mods.map(modCard).join('')}</div></section>`:''}
+ ${along.length?`<section class="sec"><h3>같은 시그널 체인에 자주 함께 쓰인 장비</h3>${gridG(along)}</section>`:''}
+ ${sib.length?`<section class="sec"><h3>${esc(coName(co))}의 다른 장비</h3>${gridG(sib)}</section>`:''}
+ <section class="sec"><h3>더 찾아보기</h3><div class="links">${links(g.name)}</div><div class="price" id="price"></div></section>`;
+ drawPrice(g)}
 function closeGear(){ov.classList.remove('on');if(busy){busy.abort();busy=null}}
 const won=n=>Number.isFinite(+n)&&+n>0?Math.round(+n).toLocaleString('ko-KR')+'원':'–';
 const usd=n=>Number.isFinite(+n)&&+n>0?'$'+Math.round(+n).toLocaleString('en-US'):'–';
@@ -1012,7 +1043,7 @@ function coMatch(q){q=vq(q).trim().toLowerCase();if(!q||!CO.length)return[];cons
 function pMatch(q){q=vq(q).trim().toLowerCase();if(!q||q.length<2)return[];const ex=[],pre=[],inc=[];
  for(const p of Object.values(PEOPLE)){const k=[p.name,p.ko].filter(Boolean).map(x=>String(x).toLowerCase());if(k.includes(q))ex.push(p);else if(k.some(x=>x.startsWith(q)||x.split(/\s+/).some(w=>w.startsWith(q))))pre.push(p);else if(q.length>2&&k.some(x=>x.includes(q)))inc.push(p)}
  return[...ex,...pre,...inc].slice(0,3)}
-function go(h){$('#sug').innerHTML='';if(ov.classList.contains('on'))closeGear();if(location.hash!=='#'+h)history.pushState(null,'','#'+h);openCo(h,true)}
+function go(h){$('#sug').innerHTML='';if(ov.classList.contains('on'))closeGear();if(location.hash!=='#'+h){saveHere();hpush('#'+h)}openCo(h,true)}
 function openCo(h,click){if(!CO.length)return;document.body.classList.remove('all');if(mode==='co'&&coCur===h){if(click)Book.top();return}
  if(mode==='co'&&coCur)SCR[coCur]=Book.page();coCur=h;setMode('co');delete view.dataset.cs;
  if(h.startsWith('co/')&&COM[h.slice(3)])coPage(COM[h.slice(3)]);
@@ -1027,6 +1058,7 @@ function openCo(h,click){if(!CO.length)return;document.body.classList.remove('al
  else if(h==='mod/line')lineHome();
  else if(h==='mod'||h.startsWith('mod/')){const r=h.slice(4);if(MODM[r])modPage(MODM[r]);else if(r==='all')modListPage('all');else if(r.startsWith('cat/')&&MGRP[r.slice(4)])modListPage('cat',r.slice(4));else if(r.startsWith('r/')&&MREG[r.slice(2)])modListPage('r',r.slice(2));else modHome()}
  else if(h==='vs'||h.startsWith('vs/'))vsPage(h);
+ else if(h.startsWith('g/'))gearPage(...h.slice(2).split('/'));
  else if(h==='saved')savedPage();
  else if(h==='about')aboutPage();
  else if(h==='credits')creditsPage();
@@ -1384,7 +1416,7 @@ function modSec(a){const l=(MODA[a.id]||[]);return l.length?`<section class="sec
 /* ---------- lab: time machine, quiz, compare ---------- */
 let ERAS=null,COEV=null,TY=1969,tyRaf=0,QZ=null,VSA='',VSB='';
 const Y0=1920,Y1=2026;
-const navKey=()=>mode!=='co'?'artist':/^saved/.test(coCur)?'saved':/^(about|credits)/.test(coCur)?'none':/^year/.test(coCur)?'year':/^(quiz|vs)/.test(coCur)?'play':/^mod/.test(coCur)?'mod':'co';
+const navKey=()=>mode!=='co'||/^g\//.test(coCur)?'artist':/^saved/.test(coCur)?'saved':/^(about|credits)/.test(coCur)?'none':/^year/.test(coCur)?'year':/^(quiz|vs)/.test(coCur)?'play':/^mod/.test(coCur)?'mod':'co';
 function labIdx(){if(ERAS)return;ERAS=[];for(const a of ALL){if(a.ai||!a.eras)continue;for(const e of a.eras){const f=+e.from;if(!Number.isFinite(f))continue;const t=Number.isFinite(+e.to)&&+e.to>=f?+e.to:f;ERAS.push({a,e,f,t,gs:[...new Set([...flat(e.chain||[]),...(e.other||[])])]})}}
  COEV=[];for(const c of CO)for(const t of c.timeline)if(t.y)COEV.push({c,t})}
 const aliveIn=(c,y)=>c.founded&&c.founded<=y&&(c.status==='active'||!c.ended||c.ended>=y);
@@ -1419,7 +1451,7 @@ function yearBody(){const y=TY,b=$('#tyb');if(!b)return;
  ${debut.length?`<section class="sec"><h3>${y}년 아카이브에 처음 등장한 장비</h3><p class="lead">이 아카이브의 기록에서 이 해에 처음 쓰인 장비입니다. 실제 출시 연도와는 다를 수 있어요.</p><div class="cps">${gChips(debut,40)}</div></section>`:''}
  ${arts.length?`<section class="sec"><h3>${y}년에 활동 중인 뮤지션 · ${arts.length}명</h3>${aChips(arts.sort((p,q)=>nm(p).localeCompare(nm(q),'ko')),40)}</section>`:''}`}
 const USE_N=a=>a.eras?a.eras.length:0;
-function setYear(y,push){TY=Math.min(Y1,Math.max(Y0,y));coCur='year/'+TY;history.replaceState(null,'','#'+coCur);cancelAnimationFrame(tyRaf);tyRaf=requestAnimationFrame(yearBody)}
+function setYear(y,push){TY=Math.min(Y1,Math.max(Y0,y));coCur='year/'+TY;history.replaceState(history.state,'','#'+coCur);cancelAnimationFrame(tyRaf);tyRaf=requestAnimationFrame(yearBody)}
 
 /* quiz */
 function maskFor(a){const ts=new Set();for(const s of [a.name,a.ko,...(a.alias||[])].filter(Boolean))for(const w of String(s).split(/[\s.,'’()\-]+/)){if(/[가-힣]/.test(w)?w.length>=2:w.length>=3)ts.add(w)}
@@ -1551,14 +1583,14 @@ function here(){if(document.body.classList.contains('all'))return{h:'all',t:'모
  const h=coCur;if(!h||/^(saved|about|credits|quiz)/.test(h))return null;
  const h2=view.querySelector('h2');let t=(h2&&h2.textContent||'').trim();
  if(h.startsWith('year'))t=TY+'년';if(h.startsWith('vs/')){const p=h.split('/');t=[AMAP[p[1]],AMAP[p[2]]].filter(Boolean).map(nm).join(' 대 ')||t}
- const k=h.startsWith('co/')?'제조사':h.startsWith('eng/')?'만든 사람':h.startsWith('mod/tech/')?'개조한 사람':h==='mod/tech'?'개조 악기':h.startsWith('mod')?'개조 악기':h.startsWith('circ/')?'회로 족보':h.startsWith('grp/')?'소유 그룹':h==='kr'?'특집':h.startsWith('year')?'연도 타임머신':h.startsWith('vs')?'rig 비교':h==='co'?'제조사 계보':'페이지';
+ const k=h.startsWith('g/')?'장비':h.startsWith('co/')?'제조사':h.startsWith('eng/')?'만든 사람':h.startsWith('mod/tech/')?'개조한 사람':h==='mod/tech'?'개조 악기':h.startsWith('mod')?'개조 악기':h.startsWith('circ/')?'회로 족보':h.startsWith('grp/')?'소유 그룹':h==='kr'?'특집':h.startsWith('year')?'연도 타임머신':h.startsWith('vs')?'rig 비교':h==='co'?'제조사 계보':'페이지';
  return t?{h,t,k}:null}
 let lastH='';
 function bmSync(){const x=here(),b=$('#bmk');b.disabled=!x;const on=!!x&&BMK().some(o=>o.h===x.h);b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',on?'책갈피 빼기':'이 페이지에 책갈피 꽂기');
  if(x&&x.h!==lastH){lastH=x.h;const l=(store.get('rig:hist')||[]).filter(o=>o.h!==x.h);l.unshift({h:x.h,t:x.t,k:x.k});store.set('rig:hist',l.slice(0,30))}}
 Book.onPage(bmSync);
 $('#bmk').addEventListener('click',()=>{const x=here();if(!x)return;let l=BMK();if(l.some(o=>o.h===x.h))l=l.filter(o=>o.h!==x.h);else l.unshift({...x,at:Date.now()});store.set('rig:bm',l.slice(0,300));bmSync()});
-function nav(h){if(h==='all'){if(location.hash!=='#all')location.hash='all';else route();return}const a=ALL.find(o=>o.id===h);if(a){show(a);return}go(h)}
+function nav(h){if(h==='all'){if(location.hash!=='#all'){saveHere();hpush('#all')}route();return}const a=ALL.find(o=>o.id===h);if(a){show(a);return}go(h)}
 function savedPage(){const l=BMK(),hs=(store.get('rig:hist')||[]).filter(x=>!l.some(b=>b.h===x.h)).slice(0,24);
  const item=(x,rm)=>`<div class="svi"><button data-nav="${esc(x.h)}"><b>${esc(x.t)}</b><small>${esc(x.k)}</small></button>${rm?`<button class="rm" data-bmrm="${esc(x.h)}" aria-label="${esc(x.t)} 책갈피 빼기">×</button>`:''}</div>`;
  view.innerHTML=`<div class="head"><div><h2>책갈피</h2><div class="role">꽂아 둔 페이지 ${l.length}곳</div><p>뮤지션, 제조사, 개조 악기 페이지를 보다가 위쪽 책갈피 단추를 누르면 여기에 모입니다. 책갈피와 최근 기록은 이 기기 안에만 저장되고 어디로도 보내지지 않습니다.</p></div></div>
@@ -1567,7 +1599,7 @@ function savedPage(){const l=BMK(),hs=(store.get('rig:hist')||[]).filter(x=>!l.s
 const APP_VER='1.0.0',CONTACT='yourrignroll@gmail.com';
 function aboutPage(){const nPh=Object.keys(PH).length,nMp=MODS.filter(m=>m.photo).length;
  view.innerHTML=`<div class="head"><div><h2>앱 정보</h2><div class="role">버전 ${APP_VER}</div><p>유명 뮤지션이 녹음과 공연에서 쓴 장비를 시기별로, 소리가 지나가는 순서대로 정리한 장비 도감입니다. 뮤지션 ${ALL.filter(a=>!a.ai).length}명, 제조사 ${CO.length}곳, 개조 악기 기록 ${MODS.length}건을 담았습니다.</p></div></div>
- <section class="sec abt"><h3>읽는 방식</h3><div class="chips rdm" role="group" aria-label="읽는 방식"><button type="button" class="chip" data-rd="scroll" aria-pressed="${Book.scroll()}">위아래로 스크롤</button><button type="button" class="chip" data-rd="book" aria-pressed="${!Book.scroll()}">책장 넘기기</button></div>${Book.scroll()?`<ul><li>화면을 위아래로 밀어 내려 봅니다.</li><li>아래쪽 단추로 뮤지션, 제조사, 타임머신, 퀴즈·비교, 개조, 책갈피 화면을 오갑니다.</li><li>마음에 드는 페이지는 위쪽 책갈피 단추로 꽂아 두세요.</li></ul>`:`<ul><li>화면을 왼쪽으로 밀면 다음 쪽, 오른쪽으로 밀면 앞 쪽으로 넘어갑니다.</li><li>키보드의 ←, → 키나 트랙패드를 옆으로 쓸어도 넘어갑니다.</li><li>아래쪽 막대는 지금 몇 쪽을 보고 있는지 알려 줍니다.</li><li>마음에 드는 페이지는 위쪽 책갈피 단추로 꽂아 두세요.</li></ul>`}</section>
+ <section class="sec abt"><h3>읽는 방식</h3><div class="chips rdm" role="group" aria-label="읽는 방식"><button type="button" class="chip" data-rd="scroll" aria-pressed="${Book.scroll()}">위아래로 스크롤</button><button type="button" class="chip" data-rd="book" aria-pressed="${!Book.scroll()}">책장 넘기기</button></div>${Book.scroll()?`<ul><li>화면을 위아래로 밀어 내려 봅니다.</li><li>장비, 뮤지션, 회사, 개조 악기를 누르면 그 페이지가 열리고, 거기서 또 관련된 것을 눌러 이어 볼 수 있습니다.</li><li>왼쪽 위 ‹ 단추를 누르거나 화면 왼쪽 끝에서 오른쪽으로 밀면 보던 자리로 돌아갑니다.</li><li>아래쪽 단추로 뮤지션, 제조사, 타임머신, 퀴즈·비교, 개조, 책갈피 화면을 오갑니다.</li><li>마음에 드는 페이지는 위쪽 책갈피 단추로 꽂아 두세요.</li></ul>`:`<ul><li>화면을 왼쪽으로 밀면 다음 쪽, 오른쪽으로 밀면 앞 쪽으로 넘어갑니다.</li><li>키보드의 ←, → 키나 트랙패드를 옆으로 쓸어도 넘어갑니다.</li><li>아래쪽 막대는 지금 몇 쪽을 보고 있는지 알려 줍니다.</li><li>마음에 드는 페이지는 위쪽 책갈피 단추로 꽂아 두세요.</li></ul>`}</section>
  <section class="sec abt"><h3>자료에 대해</h3><p>장비 기록은 인터뷰, 장비 매체, 공연 기록처럼 공개된 자료를 확인해 정리한 편집 요약입니다. 같은 장비라도 증언이 엇갈리는 경우가 많아, 자료가 서로 다르면 다르다고 적었습니다. 각 페이지의 출처 링크에서 원문을 확인할 수 있습니다.</p><p>제품명, 회사명, 상표는 각 권리자의 것입니다. 이 앱은 어떤 제조사, 뮤지션, 거래 사이트와도 관계가 없고 후원을 받지 않습니다.</p></section>
  <section class="sec abt"><h3>중고 시세 링크</h3><p>장비 상세의 링크는 Reverb, 번개장터의 검색 결과와 구글 검색으로 이어집니다. 앱이 가격을 정하거나 보증하지 않으며, 링크를 누르면 기기의 브라우저에서 해당 사이트가 열립니다.</p></section>
  <section class="sec abt"><h3>개인정보</h3><p>이 앱은 이름, 연락처, 위치, 사용 기록 같은 어떤 정보도 모으지 않고 어디로도 보내지 않습니다. 광고와 분석 도구도 넣지 않았습니다. 책갈피, 최근 본 페이지, 퀴즈 점수는 이 기기 안에만 저장되고, 앱을 지우면 함께 지워집니다.</p></section>
@@ -1586,7 +1618,17 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-nav],[data
  if(t.dataset.bmrm){store.set('rig:bm',BMK().filter(o=>o.h!==t.dataset.bmrm));savedPage();bmSync();return}
  if(t.dataset.histclr){store.set('rig:hist',[]);lastH='';savedPage()}});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="http"]');if(!a)return;const T=window.__TAURI__;if(T&&T.opener&&T.opener.openUrl){e.preventDefault();T.opener.openUrl(a.href).catch(()=>{})}},true);
-addEventListener('hashchange',route);addEventListener('popstate',route);
+addEventListener('hashchange',route);
+addEventListener('popstate',e=>{const st=e.state||{};if(ov.classList.contains('on'))closeGear();route();
+ if(st.ei!=null&&mode==='artist'&&cur&&cur.eras&&st.ei<cur.eras.length&&st.ei!==ei){ei=st.ei;draw()}
+ if(st.y!=null){const y=st.y;Book.go(y,{anim:false});requestAnimationFrame(()=>Book.go(y,{anim:false}))}bkSync()});
+$('#back').addEventListener('click',()=>history.back());
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();nav(decodeURIComponent(a.getAttribute('href').slice(1)))});
+{let eg=null;const bk=document.getElementById('book');
+ bk.addEventListener('pointerdown',e=>{eg=Book.scroll()&&e.clientX<=28&&history.state&&history.state.d>0?{x:e.clientX,y:e.clientY,id:e.pointerId}:null});
+ addEventListener('pointerup',e=>{if(!eg||e.pointerId!==eg.id)return;const dx=e.clientX-eg.x,dy=Math.abs(e.clientY-eg.y);eg=null;if(dx>70&&dx>dy*1.5)history.back()});
+ addEventListener('pointercancel',()=>{eg=null})}
+bkSync();
 document.addEventListener('input',e=>{if(e.target.id==='mq'){mq=e.target.value;drawMap()}else if(e.target.id==='ty')setYear(+e.target.value)});
 document.addEventListener('submit',e=>{if(e.target.id==='vsf'){e.preventDefault();vsSubmit()}});
 document.addEventListener('click',e=>{
@@ -1595,7 +1637,7 @@ document.addEventListener('click',e=>{
  if(f){if(f.dataset.ai){search($('#q').value);return}if(f.dataset.fp)fpart=f.dataset.fp;if(f.dataset.fc)fctry=f.dataset.fc;drawBrowse();return}
  const m=e.target.closest('[data-mode],[data-co],[data-p],[data-go],[data-jump],[data-jump2],[data-cj],[data-fj],[data-fgp],[data-mk],[data-mcn],[data-ms],[data-minf],#corand,#yrand,[data-ty],[data-tyd],[data-qa],[data-qh],[data-qs],[data-qn],[data-vr],[data-mf],[data-mr],[data-mcat],[data-m2k],[data-pg],[data-mpk],[data-tk],[data-rd]');
  if(m){handleCo(m);return}
- const t=e.target.closest('[data-a],[data-r],[data-e],[data-g],#close,#redo,#rand');
+ const t=e.target.closest('[data-ae],[data-a],[data-r],[data-e],[data-g],#close,#redo,#rand');
  if(e.target===ov){closeGear();return}
  if(!t)return;
  if(t.id==='close')closeGear();
@@ -1604,7 +1646,8 @@ document.addEventListener('click',e=>{
  else if(t.dataset.a){if(ov.classList.contains('on'))closeGear();show(ALL.find(a=>a.id===t.dataset.a))}
  else if(t.dataset.r){const c=store.get('rig:a:'+t.dataset.r.toLowerCase());c?show(c):lookup(t.dataset.r)}
  else if(t.dataset.e){ei=+t.dataset.e;if(t.dataset.close)closeGear();draw();Book.reveal($('.stage'),{anim:!t.dataset.close})}
- else if(t.dataset.g)openGear(t.dataset.g);
+ else if(t.dataset.ae){const [aid,i]=t.dataset.ae.split(':'),a=AMAP[aid];if(a){show(a);ei=Math.min(a.eras.length-1,Math.max(0,+i||0));draw();Book.reveal($('.stage'),{anim:false})}}
+ else if(t.dataset.g){const c=mode==='artist'&&cur&&!cur.ai&&cur.eras&&!document.body.classList.contains('all')?'/'+cur.id:'';go('g/'+t.dataset.g+c)}
 });
 addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('on'))closeGear()});
 addEventListener('claude:export',e=>{if(mode==='co'){const c=COM[coCur.slice(3)];if(c&&coCur.startsWith('co/'))e.detail.setRows('#view',c.timeline.map(t=>({'연도':t.y,'구분':t.kind==='first'?'최초':t.kind==='product'?'제품':'회사','내용':t.t,'설계':t.by||''})));return}if(!cur)return;e.detail.setRows('#view',cur.eras.flatMap(x=>flat(x.chain).map((id,i)=>({'시기':`${x.from}–${x.to}`,'작품/공연':x.title,'구분':x.kind==='live'?'라이브':'녹음','순서':i+1,'장비':gearOf(cur,id).name}))))});
