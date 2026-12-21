@@ -32,6 +32,12 @@ source "$HOME/.cargo/env"
 rustup target add aarch64-apple-ios x86_64-apple-darwin aarch64-apple-darwin
 ```
 
+잘 깔렸는지 확인합니다. `cargo 1.xx.x` 처럼 숫자가 나오면 됩니다. `command not found` 가 나오면 위 Rust 설치부터 다시 합니다.
+
+```bash
+cargo --version
+```
+
 ```bash
 brew install node cocoapods
 ```
@@ -73,6 +79,9 @@ npx tauri icon art/app-icon.png
 ```bash
 APPLE_DEVELOPMENT_TEAM=팀ID npx tauri ios build --export-method app-store-connect
 ```
+
+`팀ID` 글자는 **본인 팀 ID 10자리로 바꿔서** 넣습니다(띄어쓰기 없이). 예: `APPLE_DEVELOPMENT_TEAM=AB12CD34EF npx tauri ios build ...`
+팀 ID는 https://developer.apple.com/account → **멤버십 세부사항(Membership details)** → 팀 ID 에 있습니다.
 
 끝나면 `src-tauri/gen/apple/build/arm64/` 안에 `.ipa` 파일이 생깁니다.
 Mac App Store에서 **Transporter** 앱(애플이 만든 무료 앱)을 받아 이 `.ipa`를 끌어다 놓고 "전달"을 누릅니다.
