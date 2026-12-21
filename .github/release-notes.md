@@ -7,7 +7,7 @@
 | 기기 | 파일 |
 |---|---|
 | 안드로이드 (8.0 이상) | `RignRoll-…-android.apk` |
-| 윈도우 (64비트) | `Rig n Roll_…_x64-setup.exe` |
+| 윈도우 (64비트) | `Rig.n.Roll_…_x64-setup.exe` |
 
 아이폰·아이패드·맥은 App Store에서 받을 수 있습니다(심사 통과 후).
 
