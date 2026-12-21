@@ -19,7 +19,7 @@
 ## 새 버전 내기
 
 1. `src-tauri/tauri.conf.json`의 `"version"`을 올립니다(예: `1.0.0` → `1.0.1`).
-2. GitHub 저장소 → **Releases** → **Draft a new release** → **Choose a tag**에 `v1.0.1` 입력 → Create new tag → **Publish release**.
+2. GitHub 저장소 → **Releases** → **Draft a new release** → **Choose a tag**에 `v1.0.1`(또는 `1.0.1`) 입력 → Create new tag → **Publish release**.
 3. 10~30분 뒤 그 릴리스 아래에 파일이 붙습니다.
    - `RignRoll-1.0.1-android.apk` : 안드로이드
    - `Rig n Roll_1.0.1_x64-setup.exe` : 윈도우
