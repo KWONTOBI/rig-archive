@@ -49,6 +49,8 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: dist/*
+          name: Rig n' Roll ${{ github.ref_name }}
+          body_path: .github/release-notes.md
 
   android:
     runs-on: ubuntu-latest
@@ -140,3 +142,5 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: dist/*.apk
+          name: Rig n' Roll ${{ github.ref_name }}
+          body_path: .github/release-notes.md
