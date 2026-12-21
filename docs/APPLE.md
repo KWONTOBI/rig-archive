@@ -19,6 +19,18 @@ xcode-select --install
 ```
 
 ```bash
+sudo xcode-select --switch /Applications/Xcode.app
+```
+
+(맥 로그인 비밀번호를 물으면 입력하고 Enter. 입력하는 글자는 화면에 안 보이는 게 정상입니다.)
+아래를 넣었을 때 `/Applications/Xcode.app/...iPhoneOS...sdk` 같은 경로가 나오면 준비된 것입니다.
+`cannot be located` 가 나오면 Xcode → Settings → **Components**에서 **iOS** 옆 **Get**을 눌러 받습니다.
+
+```bash
+xcrun --sdk iphoneos --show-sdk-path
+```
+
+```bash
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 
