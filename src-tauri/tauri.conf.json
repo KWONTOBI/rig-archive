@@ -42,7 +42,10 @@
     ],
     "windows": {
       "nsis": {
-        "languages": ["Korean", "English"],
+        "languages": [
+          "Korean",
+          "English"
+        ],
         "displayLanguageSelector": false,
         "installMode": "currentUser"
       }
@@ -51,7 +54,8 @@
       "minimumSystemVersion": "11.0"
     },
     "iOS": {
-      "minimumSystemVersion": "15.0"
+      "minimumSystemVersion": "15.0",
+      "developmentTeam": "M858Q67JFR"
     },
     "android": {
       "minSdkVersion": 26

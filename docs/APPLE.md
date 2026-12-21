@@ -77,11 +77,10 @@ npx tauri icon art/app-icon.png
 ```
 
 ```bash
-APPLE_DEVELOPMENT_TEAM=팀ID npx tauri ios build --export-method app-store-connect
+npx tauri ios build --export-method app-store-connect
 ```
 
-`팀ID` 글자는 **본인 팀 ID 10자리로 바꿔서** 넣습니다(띄어쓰기 없이). 예: `APPLE_DEVELOPMENT_TEAM=AB12CD34EF npx tauri ios build ...`
-팀 ID는 https://developer.apple.com/account → **멤버십 세부사항(Membership details)** → 팀 ID 에 있습니다.
+팀 ID(`M858Q67JFR`)는 앱 설정에 미리 넣어 두었습니다.
 
 끝나면 `src-tauri/gen/apple/build/arm64/` 안에 `.ipa` 파일이 생깁니다.
 Mac App Store에서 **Transporter** 앱(애플이 만든 무료 앱)을 받아 이 `.ipa`를 끌어다 놓고 "전달"을 누릅니다.
@@ -92,7 +91,7 @@ Mac App Store에서 **Transporter** 앱(애플이 만든 무료 앱)을 받아 �
 
 1. developer.apple.com → Certificates → `+` → **Mac App Distribution**과 **Mac Installer Distribution** 인증서를 하나씩 만들어 내려받고 더블클릭(키체인에 들어감).
 2. Profiles → `+` → **Mac App Store Connect** → 위 App ID 선택 → 내려받은 파일 이름을 `mac.provisionprofile`로 바꿔 `src-tauri/appstore/` 폴더에 넣습니다(이 폴더는 GitHub에 올라가지 않게 막아 두었습니다).
-3. `src-tauri/Entitlements.plist`에서 `TEAMID` 두 군데를 팀 ID로 바꿉니다.
+3. `src-tauri/Entitlements.plist`의 팀 ID는 미리 넣어 두었습니다(할 일 없음).
 4. 터미널:
 
 ```bash
@@ -100,7 +99,7 @@ npx tauri build --bundles app --target universal-apple-darwin --config src-tauri
 ```
 
 ```bash
-xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (팀ID)" --component "src-tauri/target/universal-apple-darwin/release/bundle/macos/Rig n Roll.app" /Applications RignRoll.pkg
+xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (M858Q67JFR)" --component "src-tauri/target/universal-apple-darwin/release/bundle/macos/Rig n Roll.app" /Applications RignRoll.pkg
 ```
 
 (인증서의 정확한 이름은 키체인 접근 앱에서 확인합니다.)
