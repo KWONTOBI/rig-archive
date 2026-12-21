@@ -105,22 +105,35 @@ Mac App Store에서 **Transporter** 앱(애플이 만든 무료 앱)을 받아 �
 
 ## 4단계. 맥 앱 만들기
 
-1. developer.apple.com → Certificates → `+` → **Mac App Distribution**과 **Mac Installer Distribution** 인증서를 하나씩 만들어 내려받고 더블클릭(키체인에 들어감).
-2. Profiles → `+` → **Mac App Store Connect** → 위 App ID 선택 → 내려받은 파일 이름을 `mac.provisionprofile`로 바꿔 `src-tauri/appstore/` 폴더에 넣습니다(이 폴더는 GitHub에 올라가지 않게 막아 두었습니다).
-3. `src-tauri/Entitlements.plist`의 팀 ID는 미리 넣어 두었습니다(할 일 없음).
-4. 터미널:
+1. **인증서**: Xcode → Settings → Accounts → 내 계정 → **Manage Certificates…** → 왼쪽 아래 `+`
+   - **Apple Distribution** (아이폰 빌드 때 이미 생겼으면 건너뜀)
+   - **Mac Installer Distribution**
+2. **프로비저닝 프로파일**: https://developer.apple.com/account/resources/profiles/list → `+`
+   → Distribution의 **Mac App Store Connect** → App ID `com.rignroll.app` → 인증서(Apple Distribution) 선택 → 이름 아무거나 → Generate → Download.
+   받은 파일을 아래 명령으로 제자리에 넣습니다(이 폴더는 GitHub에 올라가지 않게 막아 두었습니다).
 
 ```bash
-npx tauri build --bundles app --target universal-apple-darwin --config src-tauri/tauri.appstore.conf.json
+mkdir -p ~/rig-archive/src-tauri/appstore && mv ~/Downloads/*.provisionprofile ~/rig-archive/src-tauri/appstore/mac.provisionprofile
+```
+
+3. **인증서 이름 확인**: 아래를 넣으면 `"Apple Distribution: 이름 (팀ID)"` 와 `"3rd Party Mac Developer Installer: 이름 (팀ID)"` 가 보입니다. 아래 명령의 `이름` 자리에 그대로 씁니다.
+
+```bash
+security find-identity -v
+```
+
+4. **만들기** (`이름`을 본인 것으로 바꿔서):
+
+```bash
+cd ~/rig-archive && APPLE_SIGNING_IDENTITY="Apple Distribution: 이름 (M858Q67JFR)" npx tauri build --bundles app --target universal-apple-darwin --config src-tauri/tauri.appstore.conf.json
 ```
 
 ```bash
 xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (M858Q67JFR)" --component "src-tauri/target/universal-apple-darwin/release/bundle/macos/Rig n Roll.app" /Applications RignRoll.pkg
 ```
 
-(인증서의 정확한 이름은 키체인 접근 앱에서 확인합니다.)
-
-5. 만들어진 `RignRoll.pkg`를 Transporter로 올립니다.
+5. `~/rig-archive/RignRoll.pkg` 를 Transporter에 끌어다 놓고 **전달**.
+   다시 올릴 때는 `src-tauri/tauri.conf.json` 의 macOS 쪽 `"bundleVersion"` 을 올려야 합니다(Claude에게 부탁).
 
 ## 5단계. 심사 제출 (App Store Connect)
 
