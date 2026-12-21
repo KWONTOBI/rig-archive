@@ -169,7 +169,7 @@ App Store Connect에서 앱을 열면 왼쪽에 **iOS 앱**과 **macOS 앱**이 
 **심사 메모(App Review Information → Notes)에 붙여 넣을 글(영어):**
 
 ```
-Rig n' Roll is an offline, illustrated reference book of the instruments, amps and effects that well-known musicians used, organized by era and signal chain. All text, photos and fonts are bundled in the app; it makes no network requests and collects no data. Pages are turned like a book (swipe left/right, or arrow keys on Mac). Photos are from Wikimedia Commons under free licenses, credited per photo in About > Photo & font credits. Product names and trademarks belong to their owners; the app is not affiliated with any manufacturer, musician or marketplace. External links (sources, marketplace searches) open in the system browser.
+Rig n' Roll is an offline, illustrated reference book of the instruments, amps and effects that well-known musicians used, organized by era and signal chain. All text, photos and fonts are bundled in the app; it makes no network requests and collects no data. Pages scroll vertically; an optional book-style page-turning mode can be turned on in About. Photos are from Wikimedia Commons under free licenses, credited per photo in About > Photo & font credits. Product names and trademarks belong to their owners; the app is not affiliated with any manufacturer, musician or marketplace. External links (sources, marketplace searches) open in the system browser.
 ```
 
 ## 자주 거절되는 이유와 대비해 둔 것

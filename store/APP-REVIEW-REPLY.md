@@ -17,7 +17,7 @@ Rig n' Roll is an illustrated reference book (Korean-language) about the gear th
 
 3. How to use the main features
 No login, setup or sample files are needed. Launch the app and its content is available immediately.
-- Swipe left or right (or tap the < and > buttons at the bottom) to turn pages like a book.
+- Scroll up and down to read each page. Optionally, About > Reading mode switches to book-style page turning (swipe left or right).
 - The bottom tab bar, from left to right: Musicians, Manufacturers, Time machine (by year), Quiz & Compare, Mods (modified instruments), Bookmarks.
 - The top bar has Search (magnifier), Bookmarks and About (i). About lists the photo and font credits.
 - Links to cited sources and to used-price searches open in Safari.
