@@ -124,12 +124,20 @@ security find-identity -v
 
 4. **만들기** (`이름`을 본인 것으로 바꿔서):
 
+같은 이름의 인증서가 여러 개 있으면 엉뚱한 것으로 도장이 찍혀 Transporter에서 `Invalid Code Signing (90284)` 로 거절됩니다.
+그래서 프로파일 안에 든 인증서를 직접 골라 씁니다. 아래 두 줄을 **같은 터미널 창에서** 차례로 넣습니다.
+첫 줄 결과에 인증서 한 줄이 같이 나와야 합니다(안 나오면 프로파일을 Apple Distribution 인증서로 다시 만들기).
+
 ```bash
-cd ~/rig-archive && APPLE_SIGNING_IDENTITY="Apple Distribution: 이름 (M858Q67JFR)" npx tauri build --bundles app --target universal-apple-darwin --config src-tauri/tauri.appstore.conf.json
+cd ~/rig-archive && H=$(security cms -D -i src-tauri/appstore/mac.provisionprofile | python3 -c "import plistlib,sys,hashlib;print(hashlib.sha1(plistlib.loads(sys.stdin.buffer.read())['DeveloperCertificates'][0]).hexdigest().upper())") && echo "프로파일 인증서: $H" && security find-identity -v | grep "$H"
 ```
 
 ```bash
-xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (M858Q67JFR)" --component "src-tauri/target/universal-apple-darwin/release/bundle/macos/Rig n Roll.app" /Applications RignRoll.pkg
+APPLE_SIGNING_IDENTITY="$H" npx tauri build --bundles app --target universal-apple-darwin --config src-tauri/tauri.appstore.conf.json
+```
+
+```bash
+rm -f RignRoll.pkg && xcrun productbuild --sign "3rd Party Mac Developer Installer: 이름 (M858Q67JFR)" --component "src-tauri/target/universal-apple-darwin/release/bundle/macos/Rig n Roll.app" /Applications RignRoll.pkg
 ```
 
 5. `~/rig-archive/RignRoll.pkg` 를 Transporter에 끌어다 놓고 **전달**.
