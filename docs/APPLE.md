@@ -94,6 +94,10 @@ npx tauri ios build --export-method app-store-connect
 
 팀 ID(`M858Q67JFR`)는 앱 설정에 미리 넣어 두었습니다.
 
+> **아이콘 확인**: Transporter에 노란·파란 동그라미(Tauri 기본 아이콘)가 보이면, `npx tauri icon art/app-icon.png` 를 `ios init` **다음에** 한 번 더 하고 다시 빌드합니다.
+>
+> **빌드 번호**: 애플은 같은 빌드 번호를 두 번 받지 않습니다. 다시 올릴 때마다 `src-tauri/tauri.conf.json` 의 `"bundleVersion"` 숫자를 1씩 올립니다(지금 `"2"`). Claude에게 부탁해도 됩니다.
+
 끝나면 `src-tauri/gen/apple/build/arm64/` 안에 `.ipa` 파일이 생깁니다.
 Mac App Store에서 **Transporter** 앱(애플이 만든 무료 앱)을 받아 이 `.ipa`를 끌어다 놓고 "전달"을 누릅니다.
 
