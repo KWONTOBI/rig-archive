@@ -61,7 +61,8 @@ Rig n' Roll은 악기 제조사, 뮤지션, 중고 거래 사이트와 관계가
 
 | 폴더 | 올리는 곳 | 크기 |
 |---|---|---|
-| `iphone-6.3` | iOS 앱 → iPhone 6.3형 (Dynamic Island 탑재, 중형 디스플레이) — **필수** | 1206×2622 |
+| `iphone-1179x2556` | iOS 앱 → Dynamic Island 지원 iPhone (중형 디스플레이) — **필수**. 1206×2622가 "파일 크기가 유효하지 않습니다"로 거절되면 이 폴더를 씀 | 1179×2556 |
+| `iphone-6.3` | iOS 앱 → iPhone 6.3형 (Dynamic Island 탑재, 중형 디스플레이) — 위 폴더 대신 쓸 수 있음 | 1206×2622 |
 | `iphone-6.9` | iOS 앱 → iPhone 6.9형 (Dynamic Island 탑재, 대형 디스플레이) — 선택 | 1320×2868 |
 | `ipad-13` | iOS 앱 → iPad 13형 디스플레이 | 2064×2752 |
 | `mac` | macOS 앱 → 스크린샷 | 2880×1800 |
