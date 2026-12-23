@@ -141,7 +141,7 @@ rm -f RignRoll.pkg && xcrun productbuild --sign "3rd Party Mac Developer Install
 ```
 
 5. `~/rig-archive/RignRoll.pkg` 를 Transporter에 끌어다 놓고 **전달**.
-   다시 올릴 때는 `src-tauri/tauri.conf.json` 의 macOS 쪽 `"bundleVersion"` 을 올려야 합니다(Claude에게 부탁).
+   맥 빌드 번호는 앱 버전(`tauri.conf.json`의 `"version"`)을 그대로 씁니다. 새 버전(예: 1.0.1)이면 그대로 올리면 되고, 같은 버전을 다시 올릴 때만 macOS 쪽 `"bundleVersion"`을 따로 올려야 합니다(Claude에게 부탁).
 
 ## 5단계. 심사 제출 (App Store Connect)
 
