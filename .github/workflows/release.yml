@@ -1,5 +1,6 @@
 # 안드로이드 APK와 윈도우 설치 파일을 만들어 GitHub 릴리스에 올립니다.
 # - 태그(v1.0.0 같은 이름)를 올리면 자동으로 실행되고, 릴리스에 파일이 붙습니다.
+# - main 에 새 버전 번호로 올리면, 그 버전 릴리스가 없을 때 새로 만들어 파일을 붙입니다.
 # - Actions 탭에서 "Run workflow"로 손으로 실행하면 릴리스 없이 결과 파일만 만듭니다.
 # 서명 열쇠는 저장소 Settings > Secrets and variables > Actions 에만 둡니다(파일에 적지 않음).
 name: release
@@ -56,12 +57,16 @@ jobs:
           VER=$(node -p "require('./src-tauri/tauri.conf.json').version")
           echo "ver=$VER" >> "$GITHUB_OUTPUT"
           if [[ "$GITHUB_REF" == refs/tags/* ]]; then echo "tag=$GITHUB_REF_NAME" >> "$GITHUB_OUTPUT"; exit 0; fi
+          FOUND=
           for T in "v$VER" "$VER"; do
             N=$(gh release view "$T" --repo "$GITHUB_REPOSITORY" --json assets --jq "[.assets[].name | select(endswith(env.EXT))] | length" 2>/dev/null) || continue
+            FOUND=1
             echo "release $T has $N $EXT file(s)"
             if [ "$N" = "0" ]; then echo "tag=$T" >> "$GITHUB_OUTPUT"; fi
             break
           done
+          # 이 버전의 릴리스가 아직 없으면 새로 만듭니다(태그 이름은 v 없이 버전 숫자만).
+          if [ -z "$FOUND" ] && [ "$GITHUB_EVENT_NAME" = "push" ]; then echo "tag=$VER" >> "$GITHUB_OUTPUT"; fi
       - name: Attach to release
         if: steps.rel.outputs.tag != ''
         uses: softprops/action-gh-release@v2
@@ -168,12 +173,20 @@ jobs:
           VER=$(node -p "require('./src-tauri/tauri.conf.json').version")
           echo "ver=$VER" >> "$GITHUB_OUTPUT"
           if [[ "$GITHUB_REF" == refs/tags/* ]]; then echo "tag=$GITHUB_REF_NAME" >> "$GITHUB_OUTPUT"; exit 0; fi
+          FOUND=
           for T in "v$VER" "$VER"; do
             N=$(gh release view "$T" --repo "$GITHUB_REPOSITORY" --json assets --jq "[.assets[].name | select(endswith(env.EXT))] | length" 2>/dev/null) || continue
+            FOUND=1
             echo "release $T has $N $EXT file(s)"
             if [ "$N" = "0" ]; then echo "tag=$T" >> "$GITHUB_OUTPUT"; fi
             break
           done
+          # 이 버전의 릴리스가 아직 없으면 새로 만듭니다(태그 이름은 v 없이 버전 숫자만).
+          # 윈도우 쪽이 먼저 만들 수 있으니 잠시 기다렸다가, 그래도 없으면 직접 만듭니다.
+          if [ -z "$FOUND" ] && [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            for i in $(seq 1 40); do gh release view "$VER" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 && break; sleep 30; done
+            echo "tag=$VER" >> "$GITHUB_OUTPUT"
+          fi
       - name: Attach to release
         if: steps.rel.outputs.tag != ''
         uses: softprops/action-gh-release@v2

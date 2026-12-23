@@ -2,7 +2,7 @@
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
   "productName": "Rig n Roll",
   "mainBinaryName": "rig-n-roll",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "identifier": "com.rignroll.app",
   "build": {
     "frontendDist": "../web"
