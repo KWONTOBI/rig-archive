@@ -51,12 +51,13 @@
       }
     },
     "macOS": {
-      "minimumSystemVersion": "11.0"
+      "minimumSystemVersion": "11.0",
+      "bundleVersion": "1.0.2"
     },
     "iOS": {
       "minimumSystemVersion": "15.0",
       "developmentTeam": "M858Q67JFR",
-      "bundleVersion": "3"
+      "bundleVersion": "5"
     },
     "android": {
       "minSdkVersion": 26
