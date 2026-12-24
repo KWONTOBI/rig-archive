@@ -80,6 +80,12 @@ cd ~/rig-archive && npm ci
 
 ## 3단계. 아이폰 앱 만들기
 
+먼저 필요한 도구를 깝니다(안 깔면 `ios init` 중간의 `[y/n]` 질문에서 멈출 수 있음).
+
+```bash
+HOMEBREW_NO_ASK=1 brew install xcodegen libimobiledevice
+```
+
 ```bash
 npx tauri ios init
 ```
